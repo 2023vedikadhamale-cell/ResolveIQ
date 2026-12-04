@@ -1,0 +1,31 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local datasets
+/data/*
+!/data/.gitkeep
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Java build output
+target/
+build/
+.gradle/
+
+# Python environments, caches and experiment output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+
+# Operating system and editor files
+Thumbs.db
+.DS_Store
+.idea/
+*.log

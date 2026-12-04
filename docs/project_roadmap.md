@@ -1,0 +1,20 @@
+# Project roadmap
+
+Proceed one phase at a time and wait for the project owner's instruction before starting the next. Dependencies below identify the earlier outputs each phase uses. The MVP covers the local ticket workflow, core reporting and assisted classification through integration in Phase 8. Phases 9–11 extend capabilities. Module testing belongs in each implementation phase, with integrated release testing in Phase 12.
+
+| Phase | Deliverable | Depends on | Completion criteria |
+| --- | --- | --- | --- |
+| 1. Project setup and business requirements | Repository scaffold and eight requirements documents | Blueprint and project instructions | All roles, processes, priorities, metrics, risks and acceptance criteria are documented. Assumptions are visible for owner review. |
+| 2. Data collection and preprocessing | Attributed source inventory, field mappings, cleaned datasets and quality report | 1 scope and KPI dictionary | Reproduce imports, reconcile row and incident counts, quantify missing fields and isolate synthetic records. |
+| 3. PostgreSQL and SQL analytics | Versioned schema, incident and event views, KPI queries | 2 mappings and validated records | Rebuild the schema and reconcile a sample including a reopened and a carryover ticket. |
+| 4. EDA, statistics and Power BI | Exploratory analysis, distribution summaries and workload dashboard | 3 views and metric definitions | Dashboard totals match SQL for identical filters. Findings state coverage and limitations. |
+| 5. Machine learning models | Baseline intake classifier, split manifest and evaluation report | 2 labelled text and quality checks, 4 exploration | Compare with a simple baseline on held-out examples. Record class-level errors, duplicate checks and model version. |
+| 6. Spring Boot backend | Authenticated ticket, assignment, history and role APIs | 1 role contracts, 3 schema | API tests pass for role boundaries, invalid transitions, concurrent claims and rollback. |
+| 7. React frontend | Employee form, engineer queue, manager view and admin access screen | 6 API contracts, 4 KPI design | Complete each role's MVP workflow and verify keyboard navigation and visible errors. |
+| 8. FastAPI model integration | Private prediction endpoint and engineer review flow | 5 versioned model, 6 backend, 7 queue | Demonstrate accepted, overridden and timed-out suggestions. Manual intake and resolution still succeed during an outage. |
+| 9. RAG knowledge assistant | Approved article collection, retrieval index and cited answers | 6 authorisation, 8 service boundary, permitted articles | Review sample answers for grounded citations. Restricted and unsupported questions pass refusal or insufficient-evidence checks. |
+| 10. Advanced data science | Forecasts, uncertainty estimates and process bottleneck analysis | 2 ordered events, 4 analytical baseline | Backtest on later periods, compare against a simple forecast and trace one bottleneck to event evidence. |
+| 11. Agentic AI and Business Copilot | Manager investigation tools, approval flow and action audit | 6 permissions, 9 retrieval, 10 analytics | Demonstrate a read-only investigation and verify that declining a proposed action prevents execution. |
+| 12. Testing and MLOps | Integrated regression suite, versioned experiments and release report | 5 model lineage and integrated services through 11 | Reproduce a model run, execute role and performance tests and record actual results and unresolved defects. |
+| 13. AWS deployment and CI/CD | Pipeline, deployment configuration, monitoring and teardown plan | 12 tested release, approved budget before paid provisioning | Validate pipeline and configuration. Verify deployment, monitoring and teardown in an approved environment or record deployment as pending. |
+| 14. Portfolio and interview preparation | Demo walkthrough, architecture explanation and evidence-backed case study | Prior deliverables and recorded results | Rehearse a reproducible demo, label synthetic examples and trace every performance or benefit claim to evidence. |

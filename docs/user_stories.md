@@ -1,0 +1,17 @@
+# User stories and acceptance criteria
+
+Each row is a proposed user acceptance test. The requirement IDs map to the [FRD](FRD.md). MoSCoW priorities are relative to the first release. **Must** is essential, **Should** is expected but can be deferred by the owner, **Could** is optional within the release, and **Won't this release** puts the story in future scope.
+
+| Story | Requirement | Role and goal | Priority | Acceptance criteria |
+| --- | --- | --- | --- | --- |
+| US-01 | FR-01 | As an employee, I want a reference so I can follow my issue. | Must | A valid submission returns one ID and an Open event visible on my ticket. An empty description gives a field error and creates no ticket. Asking for another employee's reference denies access. |
+| US-02 | FR-02 | As an engineer, I want to claim work so my team knows who owns it. | Must | When two eligible engineers claim the same open ticket concurrently, exactly one becomes owner. The other sees that it is already claimed. |
+| US-03 | FR-02 | As an engineer, I want a resolution history so I can pick up a recurring issue. | Must | A resolution requires a summary. Reopening requires a reason, returns the ticket to In progress and preserves the prior resolution event. |
+| US-04 | FR-03, FR-06 | As an analyst, I want comparable workload counts so I can explain a queue increase. | Must | For one source and team, a period containing one new incident and three updates to it shows one incident. A ticket opened earlier and still active contributes to backlog. Refresh time and data coverage are visible. |
+| US-05 | FR-04 | As an admin, I want to revoke permissions so access follows job duties. | Must | Removing an engineer role blocks the next queue request with that role. The audit entry identifies administrator, affected user, time and change. A non-admin attempt leaves the role intact. |
+| US-06 | FR-05 | As an engineer, I want a suggested category so I can triage faster. | Should | On success I can accept or replace the suggestion and the model version and decision are saved. On timeout I can save a manual category and continue. |
+| US-07 | FR-03 | As a manager, I want a prior-period comparison so I can spot changes during a review. | Could | With two complete equal-length periods, the optional comparison shows both counts with identical team and source filters. |
+| US-08 | FR-07 | As an engineer, I want supporting articles so I can verify suggested guidance. | Won't this release | An answer links to a permitted supporting passage. When only restricted or irrelevant material is available, the assistant reports insufficient evidence. |
+| US-09 | FR-08, FR-09 | As a manager, I want to investigate forecast demand before approving a response. | Won't this release | A forecast shows its horizon and uncertainty. Declining a proposed action records the decision and causes no operational change. |
+| US-10 | FR-10 | As an employee, I want to rate a closed ticket so the team can learn from my experience. | Won't this release | The requester can submit one rating from 1 to 5 after closure. Duplicate and out-of-range submissions leave the aggregate unchanged. |
+| US-11 | FR-11 | As an analyst, I want to understand staffing and cost alongside automation. | Won't this release | With missing capacity or cost inputs, the affected measure shows unavailable. With complete synthetic inputs, the report displays its synthetic source and agrees with a hand calculation. |
