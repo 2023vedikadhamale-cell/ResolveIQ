@@ -1,0 +1,2230 @@
+id,category_truth,split,validation_fold,evaluation_eligible
+10,Software,train,2,False
+10002,Fileservice,train,3,False
+1001,O365,train,0,False
+10028,Computer-Services,train,3,False
+1003,Support general,train,2,False
+1004,Computer-Services,train,0,False
+1005,Software,train,1,False
+10060,Support general,train,3,False
+10077,Fileservice,train,3,False
+1008,Computer-Services,train,1,False
+1009,O365,train,2,False
+10091,Support general,train,3,False
+10095,Software,train,1,False
+1015,O365,train,0,False
+1017,Software,train,0,False
+10177,Support general,train,3,False
+10178,Active Directory,train,1,False
+1019,Support general,train,0,False
+10198,O365,train,2,False
+1021,Computer-Services,train,2,False
+10211,EOL,train,3,False
+1024,O365,train,0,False
+10249,Fileservice,train,3,False
+1027,Support general,train,0,False
+10270,Software,train,1,False
+10280,Computer-Services,train,2,False
+1029,Support general,train,3,False
+10296,Support general,train,0,False
+1031,Support general,train,0,False
+10321,EOL,train,3,False
+1033,Support general,train,1,False
+1034,O365,train,2,False
+1035,Support general,train,3,False
+1036,Active Directory,train,0,False
+1037,O365,train,2,False
+10374,Fileservice,train,3,False
+1038,Active Directory,train,0,False
+10382,Support general,train,2,False
+1040,Support general,train,2,False
+10403,Support general,train,0,False
+10406,Software,train,0,False
+1041,O365,train,3,False
+10413,Fileservice,train,1,False
+1044,Support general,train,3,False
+10454,Fileservice,train,2,False
+10455,Computer-Services,train,0,False
+1047,Software,train,1,False
+10471,Computer-Services,train,3,False
+10474,Active Directory,train,1,False
+1048,Computer-Services,train,0,False
+10485,Support general,train,1,False
+1050,Fileservice,train,3,False
+10523,Software,train,3,False
+10532,Support general,train,0,False
+10535,Support general,train,2,False
+1056,Support general,train,0,False
+1057,Support general,train,3,False
+1058,Fileservice,train,1,False
+10581,Support general,train,2,False
+1060,Computer-Services,train,2,False
+10600,Support general,train,2,False
+10605,EOL,train,3,False
+1062,Active Directory,train,1,False
+1064,Support general,train,1,False
+10644,Fileservice,train,2,False
+10651,Support general,train,1,False
+10666,EOL,train,3,False
+1067,Active Directory,train,2,False
+10670,Support general,train,0,False
+1068,Active Directory,train,0,False
+1069,Software,train,2,False
+1072,Support general,train,1,False
+10735,Software,train,0,False
+1074,Support general,train,1,False
+10745,Active Directory,train,3,False
+1075,Support general,train,1,False
+10768,EOL,train,3,False
+1077,O365,train,1,False
+1078,O365,train,2,False
+10791,Fileservice,train,2,False
+1081,O365,train,3,False
+10818,Fileservice,train,3,False
+10824,Fileservice,train,2,False
+10829,EOL,train,3,False
+10830,Software,train,3,False
+1086,Support general,train,1,False
+1088,Support general,train,1,False
+10886,Support general,train,0,False
+10887,Support general,train,2,False
+1089,O365,train,1,False
+1091,Support general,train,2,False
+1093,Support general,train,1,False
+1096,Support general,train,0,False
+10966,Support general,train,1,False
+10968,Support general,train,3,False
+10981,Fileservice,train,1,False
+10982,O365,train,2,False
+1099,Support general,train,0,False
+10993,Fileservice,train,3,False
+10996,Software,train,1,False
+1100,Software,train,3,False
+11009,Computer-Services,train,3,False
+1102,Software,train,0,False
+1103,Active Directory,train,2,False
+11038,Computer-Services,train,2,False
+1104,Support general,train,2,False
+1107,Support general,train,0,False
+11074,Computer-Services,train,2,False
+11092,Fileservice,train,2,False
+1110,EOL,train,3,False
+1112,Support general,train,0,False
+11138,Software,train,3,False
+11150,Active Directory,train,3,False
+11156,Support general,train,2,False
+11160,Software,train,3,False
+1119,Fileservice,train,2,False
+11214,Support general,train,0,False
+11258,Computer-Services,train,1,False
+1127,Support general,train,0,False
+11281,Support general,train,3,False
+1130,Fileservice,train,3,False
+11304,Support general,train,3,False
+1131,Computer-Services,train,3,False
+1133,Computer-Services,train,3,False
+11338,EOL,train,3,False
+1134,Software,train,1,False
+1135,Support general,train,1,False
+1136,Support general,train,3,False
+1137,Fileservice,train,2,False
+11372,EOL,train,3,False
+11375,Support general,train,1,False
+11383,Software,train,0,False
+1139,Support general,train,1,False
+1140,Support general,train,3,False
+11400,O365,train,3,False
+11403,Software,train,0,False
+11414,Software,train,2,False
+11419,Support general,train,2,False
+1143,Computer-Services,train,2,False
+11437,Software,train,1,False
+11455,Support general,train,1,False
+1146,Software,train,0,False
+11462,Fileservice,train,1,False
+11479,Software,train,0,False
+1148,Support general,train,0,False
+11480,Support general,train,2,False
+1149,Support general,train,3,False
+1151,Software,train,0,False
+11510,O365,train,1,False
+1152,O365,train,2,False
+11536,Support general,train,0,False
+1154,Support general,train,0,False
+11543,Software,train,2,False
+11546,Software,train,1,False
+11551,Active Directory,train,1,False
+11552,Software,train,0,False
+11559,Support general,train,0,False
+11562,Fileservice,train,3,False
+1157,Software,train,1,False
+1158,O365,train,2,False
+116,O365,train,1,False
+1160,Support general,train,3,False
+11607,EOL,train,3,False
+1161,Software,train,2,False
+1165,Support general,train,2,False
+1171,O365,train,2,False
+1172,Support general,train,1,False
+1175,Support general,train,3,False
+1176,Active Directory,train,2,False
+1178,O365,train,3,False
+1180,Computer-Services,train,1,False
+1181,Active Directory,train,2,False
+1182,Active Directory,train,3,False
+1187,Support general,train,1,False
+1189,Support general,train,3,False
+1190,Computer-Services,train,1,False
+1191,Support general,train,0,False
+1194,Support general,train,0,False
+1198,Computer-Services,train,0,False
+12,O365,train,3,False
+1205,Support general,train,3,False
+1206,Support general,train,1,False
+1210,O365,train,3,False
+1213,Support general,train,0,False
+1214,Support general,train,1,False
+12152,Support general,train,0,False
+1216,Fileservice,train,3,False
+1220,Support general,train,3,False
+1221,Software,train,3,False
+1222,O365,train,1,False
+1224,O365,train,1,False
+1225,Support general,train,2,False
+1226,Software,train,0,False
+1231,Software,train,3,False
+1234,Software,train,3,False
+1235,Support general,train,3,False
+1237,Support general,train,3,False
+1239,Fileservice,train,2,False
+1241,Active Directory,train,2,False
+1244,Support general,train,0,False
+1246,Support general,train,1,False
+1248,Support general,train,3,False
+1249,Support general,train,3,False
+1252,Support general,train,3,False
+1253,Support general,train,3,False
+1254,Fileservice,train,2,False
+1255,Support general,train,0,False
+1257,Support general,train,2,False
+1260,Active Directory,train,2,False
+1263,Fileservice,train,2,False
+1264,Computer-Services,train,1,False
+1267,Fileservice,train,1,False
+1268,Support general,train,1,False
+1271,O365,train,0,False
+1276,Fileservice,train,1,False
+1277,O365,train,3,False
+1278,Support general,train,3,False
+1279,Software,train,2,False
+1281,Support general,train,1,False
+1282,Support general,train,1,False
+1284,Support general,train,3,False
+1286,O365,train,0,False
+1287,Software,train,2,False
+1289,O365,train,0,False
+1292,Support general,train,3,False
+1293,Active Directory,train,0,False
+1296,Computer-Services,train,1,False
+1297,Software,train,3,False
+1298,Software,train,1,False
+1301,Computer-Services,train,1,False
+1308,Software,train,0,False
+1311,Computer-Services,train,0,False
+1312,Software,train,0,False
+1313,Support general,train,0,False
+1314,Active Directory,train,0,False
+1315,Active Directory,train,1,False
+1316,Fileservice,train,2,False
+1319,O365,train,2,False
+1324,Computer-Services,train,2,False
+1329,Support general,train,2,False
+1330,O365,train,3,False
+1333,Software,train,0,False
+1334,Active Directory,train,2,False
+1338,Fileservice,train,1,False
+1340,Fileservice,train,2,False
+1342,O365,train,0,False
+1345,O365,train,1,False
+1346,O365,train,3,False
+1347,O365,train,3,False
+1348,O365,train,2,False
+1349,Software,train,2,False
+1351,Support general,train,3,False
+1352,O365,train,0,False
+1362,Support general,train,2,False
+1363,O365,train,1,False
+1366,O365,train,1,False
+1368,O365,train,2,False
+1370,Support general,train,3,False
+1371,Support general,train,1,False
+13717,Fileservice,train,1,False
+13719,Support general,train,1,False
+13724,Computer-Services,train,0,False
+1374,Support general,train,3,False
+1375,Support general,train,3,False
+13754,Software,train,3,False
+13756,Software,train,3,False
+13762,Fileservice,train,1,False
+13763,Support general,train,1,False
+13764,Active Directory,train,3,False
+13767,Software,train,0,False
+1377,O365,train,2,False
+13809,Fileservice,train,1,False
+1381,Support general,train,1,False
+1382,Support general,train,2,False
+13861,EOL,train,2,False
+1387,Support general,train,0,False
+13877,Software,train,3,False
+1388,O365,train,3,False
+13881,Fileservice,train,2,False
+1389,Support general,train,2,False
+1390,O365,train,1,False
+13919,Support general,train,1,False
+1392,Support general,train,3,False
+13926,Support general,train,3,False
+13927,Active Directory,train,0,False
+1393,Support general,train,2,False
+1395,Support general,train,2,False
+1396,O365,train,1,False
+1397,Support general,train,1,False
+1398,Support general,train,3,False
+13984,Fileservice,train,3,False
+13992,Software,train,2,False
+13996,Software,train,2,False
+13997,O365,train,0,False
+1401,Fileservice,train,2,False
+14010,Support general,train,2,False
+14017,Active Directory,train,3,False
+1402,Fileservice,train,2,False
+14067,Software,train,3,False
+1407,O365,train,2,False
+1408,Active Directory,train,1,False
+1409,Software,train,1,False
+1410,Software,train,1,False
+1411,Active Directory,train,2,False
+14110,Support general,train,1,False
+1413,Active Directory,train,0,False
+14130,Computer-Services,train,3,False
+1414,Active Directory,train,0,False
+14145,Fileservice,train,1,False
+1415,O365,train,2,False
+14184,O365,train,2,False
+1421,Active Directory,train,1,False
+1422,Active Directory,train,1,False
+14236,O365,train,1,False
+1424,Fileservice,train,2,False
+14256,Fileservice,train,2,False
+1427,Active Directory,train,3,False
+1428,Active Directory,train,0,False
+14291,Support general,train,2,False
+14299,EOL,train,3,False
+14302,Fileservice,train,2,False
+1431,Fileservice,train,1,False
+14312,Support general,train,3,False
+1435,O365,train,2,False
+1436,Active Directory,train,2,False
+1439,Active Directory,train,2,False
+1440,O365,train,1,False
+1444,O365,train,3,False
+1445,Active Directory,train,2,False
+1446,Active Directory,train,1,False
+1454,Support general,train,1,False
+1455,Software,train,0,False
+1457,Support general,train,3,False
+1458,Support general,train,1,False
+1461,Software,train,3,False
+1467,Software,train,3,False
+1470,Support general,train,2,False
+1472,Support general,train,0,False
+1473,Fileservice,train,1,False
+1474,Fileservice,train,1,False
+1475,Fileservice,train,1,False
+1476,Fileservice,train,1,False
+1477,Fileservice,train,3,False
+1479,Support general,train,0,False
+1480,Fileservice,train,1,False
+1481,Support general,train,2,False
+1484,Support general,train,2,False
+1485,Fileservice,train,3,False
+1486,Fileservice,train,1,False
+1487,Fileservice,train,3,False
+1488,Fileservice,train,3,False
+1490,Fileservice,train,0,False
+1491,Fileservice,train,2,False
+1492,Fileservice,train,3,False
+1495,Fileservice,train,0,False
+1496,Fileservice,train,2,False
+1497,Fileservice,train,3,False
+1498,Software,train,1,False
+1500,Fileservice,train,0,False
+1501,Support general,train,2,False
+1502,Support general,train,2,False
+1503,Support general,train,2,False
+1504,EOL,train,3,False
+1505,Support general,train,2,False
+1506,Support general,train,2,False
+1507,Support general,train,2,False
+1508,Support general,train,1,False
+1509,Support general,train,2,False
+1510,Support general,train,2,False
+1511,Support general,train,1,False
+1512,Fileservice,train,0,False
+1513,Fileservice,train,3,False
+1514,Support general,train,2,False
+1517,Fileservice,train,0,False
+1518,Fileservice,train,0,False
+1519,Fileservice,train,0,False
+152,Active Directory,train,2,False
+1520,Fileservice,train,0,False
+1521,Fileservice,train,3,False
+1522,Support general,train,2,False
+1523,Fileservice,train,0,False
+1524,Fileservice,train,1,False
+1525,Fileservice,train,1,False
+1527,Support general,train,2,False
+1529,Fileservice,train,0,False
+1530,Fileservice,train,1,False
+1531,Support general,train,0,False
+1532,Support general,train,3,False
+1534,Fileservice,train,1,False
+1535,Fileservice,train,1,False
+1536,Fileservice,train,0,False
+1538,Support general,train,2,False
+1539,Fileservice,train,0,False
+1540,Fileservice,train,0,False
+1541,Fileservice,train,2,False
+1542,Fileservice,train,2,False
+1543,Fileservice,train,1,False
+1544,Fileservice,train,0,False
+1545,Fileservice,train,0,False
+1546,Fileservice,train,0,False
+1547,Fileservice,train,1,False
+1549,Fileservice,train,1,False
+1550,Fileservice,train,2,False
+1551,Fileservice,train,0,False
+1552,Fileservice,train,0,False
+1553,Fileservice,train,0,False
+1554,Fileservice,train,3,False
+1555,Support general,train,1,False
+1556,Support general,train,1,False
+1557,Support general,train,2,False
+1558,Fileservice,train,3,False
+1559,Fileservice,train,0,False
+1561,Fileservice,train,0,False
+1562,Fileservice,train,0,False
+1563,Support general,train,3,False
+1564,Support general,train,3,False
+1565,Fileservice,train,0,False
+1566,Fileservice,train,0,False
+1567,Fileservice,train,3,False
+1568,Fileservice,train,0,False
+1569,Fileservice,train,0,False
+1570,Fileservice,train,0,False
+1572,Fileservice,train,0,False
+1573,Support general,train,1,False
+1574,Fileservice,train,0,False
+1575,Fileservice,train,0,False
+1577,Fileservice,train,0,False
+1578,Fileservice,train,0,False
+1580,Fileservice,train,2,False
+1581,Fileservice,train,3,False
+1583,Fileservice,train,3,False
+1584,Fileservice,train,0,False
+1585,Fileservice,train,3,False
+1586,Fileservice,train,0,False
+1587,Fileservice,train,0,False
+1588,Fileservice,train,0,False
+1589,Fileservice,train,0,False
+1590,Fileservice,train,0,False
+1591,Fileservice,train,1,False
+1592,Support general,train,3,False
+1595,Fileservice,train,1,False
+1598,Fileservice,train,0,False
+1599,Fileservice,train,0,False
+16,Support general,train,2,False
+1600,Support general,train,3,False
+1601,Support general,train,1,False
+1602,Support general,train,1,False
+1603,Support general,train,1,False
+1604,Fileservice,train,0,False
+1606,Fileservice,train,2,False
+1607,Active Directory,train,0,False
+1608,Active Directory,train,2,False
+1609,Active Directory,train,0,False
+1610,Active Directory,train,1,False
+1611,Fileservice,train,0,False
+1612,Fileservice,train,0,False
+1614,Fileservice,train,1,False
+1615,Fileservice,train,1,False
+1617,Fileservice,train,0,False
+1618,Fileservice,train,3,False
+1620,Support general,train,1,False
+1621,Support general,train,1,False
+1622,Support general,train,1,False
+1623,Support general,train,2,False
+1624,Support general,train,1,False
+1625,Support general,train,1,False
+1626,Fileservice,train,1,False
+1627,Support general,train,1,False
+1630,Fileservice,train,0,False
+1631,Support general,train,0,False
+1632,Support general,train,0,False
+1633,Fileservice,train,0,False
+1634,Fileservice,train,2,False
+1635,Fileservice,train,2,False
+1636,Support general,train,3,False
+1640,Fileservice,train,3,False
+1641,Fileservice,train,0,False
+1642,Support general,train,2,False
+1643,Fileservice,train,1,False
+1644,Support general,train,1,False
+1645,Support general,train,2,False
+1646,Fileservice,train,0,False
+1647,Active Directory,train,1,False
+1648,Fileservice,train,1,False
+1649,Fileservice,train,0,False
+1650,Support general,train,1,False
+1651,Fileservice,train,0,False
+1652,Fileservice,train,0,False
+1653,Fileservice,train,0,False
+1654,Fileservice,train,0,False
+1655,Support general,train,2,False
+1656,Fileservice,train,2,False
+1657,Fileservice,train,2,False
+1660,Fileservice,train,0,False
+1661,Fileservice,train,2,False
+1662,Fileservice,train,0,False
+1663,Fileservice,train,0,False
+1666,Fileservice,train,1,False
+1667,Support general,train,1,False
+1668,Fileservice,train,2,False
+1670,Fileservice,train,0,False
+1671,Support general,train,3,False
+1672,Support general,train,2,False
+1673,Fileservice,train,0,False
+1674,Support general,train,1,False
+1675,Support general,train,1,False
+1676,Active Directory,train,3,False
+1677,Support general,train,1,False
+1678,Fileservice,train,0,False
+1679,Fileservice,train,0,False
+1681,Fileservice,train,0,False
+1682,Fileservice,train,3,False
+1683,O365,train,1,False
+1684,Fileservice,train,0,False
+1688,Fileservice,train,0,False
+1689,Fileservice,train,0,False
+1690,Fileservice,train,0,False
+1692,Support general,train,3,False
+1693,Fileservice,train,3,False
+1694,Fileservice,train,2,False
+1695,Fileservice,train,2,False
+1696,Fileservice,train,3,False
+1697,Fileservice,train,1,False
+1698,Support general,train,1,False
+1699,Fileservice,train,3,False
+1700,Support general,train,1,False
+1701,Support general,train,1,False
+1704,Support general,train,3,False
+1705,Support general,train,1,False
+1706,Fileservice,train,1,False
+1707,Fileservice,train,1,False
+1708,Fileservice,train,1,False
+1709,Fileservice,train,0,False
+171,O365,train,0,False
+1710,Support general,train,3,False
+1711,Fileservice,train,0,False
+1712,Fileservice,train,1,False
+1713,Fileservice,train,1,False
+1715,Support general,train,3,False
+1716,Fileservice,train,0,False
+1717,Support general,train,1,False
+1718,Support general,train,2,False
+1719,Support general,train,2,False
+1720,Fileservice,train,0,False
+1721,Fileservice,train,0,False
+1722,Fileservice,train,1,False
+1723,Fileservice,train,1,False
+1724,Support general,train,3,False
+1726,Fileservice,train,3,False
+1727,Fileservice,train,1,False
+1728,Fileservice,train,1,False
+1729,Support general,train,2,False
+1731,Support general,train,3,False
+1732,Fileservice,train,2,False
+1733,Support general,train,0,False
+1734,Support general,train,3,False
+1735,Support general,train,3,False
+1736,Support general,train,3,False
+1737,Fileservice,train,0,False
+1739,Support general,train,3,False
+1740,Support general,train,3,False
+1741,Support general,train,3,False
+1742,Support general,train,0,False
+1743,Support general,train,1,False
+1744,Fileservice,train,2,False
+1745,Fileservice,train,3,False
+1746,Fileservice,train,2,False
+1747,Software,train,0,False
+1748,Support general,train,2,False
+1750,Fileservice,train,1,False
+1751,Fileservice,train,1,False
+1752,Fileservice,train,0,False
+1753,Software,train,2,False
+1754,Fileservice,train,0,False
+1755,Fileservice,train,0,False
+1756,Fileservice,train,0,False
+1757,Fileservice,train,0,False
+1758,Fileservice,train,1,False
+1759,Support general,train,3,False
+1761,Fileservice,train,0,False
+1762,Fileservice,train,0,False
+1763,Support general,train,3,False
+1764,Support general,train,1,False
+1765,Active Directory,train,1,False
+1766,Fileservice,train,1,False
+1767,Fileservice,train,1,False
+1768,Support general,train,2,False
+1769,Support general,train,2,False
+1770,Support general,train,2,False
+1773,Support general,train,1,False
+1774,Support general,train,2,False
+1775,Support general,train,2,False
+1776,Support general,train,2,False
+1777,Support general,train,2,False
+1778,Support general,train,2,False
+1779,Support general,train,2,False
+1780,Support general,train,2,False
+1781,Support general,train,2,False
+1782,Support general,train,3,False
+1784,Fileservice,train,0,False
+1785,Support general,train,1,False
+1786,Support general,train,3,False
+1787,Support general,train,2,False
+1788,Support general,train,0,False
+1789,Support general,train,1,False
+1790,Support general,train,1,False
+1791,Fileservice,train,2,False
+1792,Fileservice,train,0,False
+1793,Fileservice,train,2,False
+1795,Fileservice,train,2,False
+1796,Support general,train,3,False
+1797,Support general,train,1,False
+1798,Support general,train,2,False
+1799,Fileservice,train,3,False
+1800,Fileservice,train,0,False
+1801,Support general,train,1,False
+1802,Fileservice,train,1,False
+1803,Fileservice,train,0,False
+1804,Support general,train,3,False
+1806,Fileservice,train,1,False
+1807,Support general,train,2,False
+1808,Support general,train,2,False
+1809,Support general,train,3,False
+1810,Support general,train,1,False
+1811,Support general,train,1,False
+1812,Support general,train,3,False
+1813,Software,train,1,False
+1814,Software,train,0,False
+1816,Support general,train,3,False
+1817,Support general,train,2,False
+1818,Fileservice,train,0,False
+1819,Fileservice,train,0,False
+1820,Fileservice,train,1,False
+1822,Support general,train,1,False
+1823,Fileservice,train,1,False
+1824,Support general,train,2,False
+1825,Fileservice,train,0,False
+1827,Fileservice,train,0,False
+1828,Support general,train,2,False
+1829,Fileservice,train,1,False
+1830,Support general,train,3,False
+1831,Fileservice,train,0,False
+1833,Fileservice,train,0,False
+1834,Fileservice,train,0,False
+1835,Support general,train,0,False
+1836,Fileservice,train,3,False
+1837,Fileservice,train,0,False
+1838,Support general,train,2,False
+1839,Support general,train,0,False
+1840,Fileservice,train,2,False
+1841,Fileservice,train,1,False
+1842,Support general,train,3,False
+1843,Fileservice,train,2,False
+1844,Fileservice,train,2,False
+1846,Fileservice,train,0,False
+1847,Fileservice,train,0,False
+1848,Fileservice,train,2,False
+1849,Fileservice,train,1,False
+1850,Fileservice,train,0,False
+1851,Fileservice,train,0,False
+1852,Fileservice,train,1,False
+1853,Support general,train,3,False
+1854,Fileservice,train,1,False
+1855,Fileservice,train,0,False
+1857,Fileservice,train,1,False
+1858,Fileservice,train,0,False
+1859,Support general,train,1,False
+1860,Fileservice,train,0,False
+1861,Support general,train,1,False
+1862,Support general,train,2,False
+1863,Fileservice,train,3,False
+1864,Fileservice,train,3,False
+1865,Fileservice,train,3,False
+1866,Fileservice,train,1,False
+1868,Fileservice,train,0,False
+1869,Fileservice,train,2,False
+1870,Support general,train,3,False
+1871,Fileservice,train,0,False
+1873,Support general,train,3,False
+1874,Fileservice,train,0,False
+1875,Fileservice,train,3,False
+1878,Fileservice,train,0,False
+1879,Support general,train,1,False
+1880,Support general,train,3,False
+1881,Support general,train,3,False
+1882,Support general,train,1,False
+1883,Support general,train,2,False
+1884,Support general,train,1,False
+1885,Fileservice,train,1,False
+1886,Support general,train,3,False
+1887,Fileservice,train,0,False
+1889,Fileservice,train,0,False
+189,Support general,train,0,False
+1892,Support general,train,1,False
+1893,Support general,train,1,False
+1895,Fileservice,train,1,False
+1896,Support general,train,0,False
+1897,Support general,train,1,False
+1898,Fileservice,train,0,False
+1900,Fileservice,train,0,False
+1902,Fileservice,train,2,False
+1903,Fileservice,train,0,False
+1904,Fileservice,train,1,False
+1905,Fileservice,train,2,False
+1907,Fileservice,train,0,False
+1908,Fileservice,train,0,False
+1909,Fileservice,train,0,False
+191,Software,train,3,False
+1910,Fileservice,train,0,False
+1913,Fileservice,train,0,False
+1914,Fileservice,train,0,False
+1915,Fileservice,train,2,False
+1916,Fileservice,train,1,False
+1917,Fileservice,train,2,False
+1918,Support general,train,2,False
+1919,Fileservice,train,3,False
+1920,Fileservice,train,0,False
+1923,Fileservice,train,0,False
+1924,Support general,train,3,False
+1925,Fileservice,train,1,False
+1926,Fileservice,train,0,False
+1930,Support general,train,1,False
+1932,Support general,train,3,False
+1934,Fileservice,train,0,False
+1937,Fileservice,train,1,False
+1938,Support general,train,2,False
+1939,Fileservice,train,1,False
+1940,Support general,train,0,False
+1941,Support general,train,3,False
+1946,Fileservice,train,1,False
+1950,Fileservice,train,0,False
+1951,Fileservice,train,0,False
+1952,Software,train,2,False
+1953,Support general,train,3,False
+1957,Software,train,3,False
+1958,Support general,train,2,False
+1959,Support general,train,2,False
+1960,Support general,train,3,False
+1961,Support general,train,3,False
+1966,Support general,train,1,False
+1967,Support general,train,2,False
+1970,Fileservice,train,0,False
+1971,Fileservice,train,0,False
+1973,Fileservice,train,2,False
+1975,Fileservice,train,0,False
+1976,Fileservice,train,0,False
+1977,Fileservice,train,0,False
+1982,Fileservice,train,0,False
+1983,Fileservice,train,0,False
+1984,Fileservice,train,0,False
+1987,Fileservice,train,3,False
+1988,Fileservice,train,0,False
+1990,Support general,train,2,False
+1994,Fileservice,train,3,False
+1995,Software,train,3,False
+1999,Support general,train,2,False
+2000,Support general,train,1,False
+2001,Fileservice,train,3,False
+2002,Fileservice,train,2,False
+2003,Support general,train,2,False
+2004,Fileservice,train,0,False
+2005,Fileservice,train,0,False
+2006,Fileservice,train,0,False
+2007,Support general,train,3,False
+201,Fileservice,train,3,False
+2010,Fileservice,train,0,False
+2014,Fileservice,train,1,False
+2018,Fileservice,train,1,False
+2019,Fileservice,train,0,False
+2020,Support general,train,0,False
+2021,Fileservice,train,3,False
+2022,Fileservice,train,0,False
+2023,Fileservice,train,0,False
+2024,Fileservice,train,0,False
+2025,Fileservice,train,3,False
+2028,Fileservice,train,0,False
+2029,Fileservice,train,0,False
+2030,Fileservice,train,0,False
+2032,Fileservice,train,1,False
+2033,Fileservice,train,1,False
+2035,Fileservice,train,0,False
+2036,Fileservice,train,0,False
+2037,Fileservice,train,0,False
+2038,Fileservice,train,0,False
+2039,Fileservice,train,3,False
+2045,Fileservice,train,0,False
+2046,Support general,train,2,False
+2048,Fileservice,train,0,False
+2049,Support general,train,0,False
+2051,Fileservice,train,2,False
+2053,Support general,train,3,False
+2054,Fileservice,train,0,False
+2055,Fileservice,train,0,False
+2060,Fileservice,train,2,False
+2066,Fileservice,train,2,False
+2068,Support general,train,3,False
+2069,Fileservice,train,0,False
+2070,Fileservice,train,0,False
+2071,Fileservice,train,1,False
+2073,Fileservice,train,1,False
+2074,Fileservice,train,2,False
+2075,Fileservice,train,1,False
+2076,Fileservice,train,0,False
+2077,Fileservice,train,3,False
+2078,Software,train,2,False
+2079,Fileservice,train,0,False
+2080,Support general,train,3,False
+2081,Support general,train,2,False
+2084,Fileservice,train,0,False
+2085,Fileservice,train,0,False
+2086,Support general,train,3,False
+2087,Support general,train,2,False
+2089,Fileservice,train,0,False
+2090,Fileservice,train,1,False
+2092,Fileservice,train,3,False
+2098,Fileservice,train,1,False
+2099,Fileservice,train,1,False
+2100,Fileservice,train,1,False
+2108,Fileservice,train,0,False
+2113,Fileservice,train,3,False
+2114,Fileservice,train,0,False
+2116,Fileservice,train,0,False
+2119,Fileservice,train,1,False
+2120,Support general,train,3,False
+2122,Fileservice,train,3,False
+2124,Support general,train,0,False
+2125,Support general,train,0,False
+2126,Support general,train,0,False
+2127,Support general,train,0,False
+2129,Support general,train,0,False
+2130,Support general,train,0,False
+2131,Support general,train,0,False
+2132,Support general,train,0,False
+2133,Fileservice,train,0,False
+2135,Fileservice,train,1,False
+2137,Support general,train,3,False
+2139,Software,train,0,False
+2141,Fileservice,train,0,False
+2142,Support general,train,2,False
+2143,Fileservice,train,1,False
+2144,Fileservice,train,0,False
+2146,Fileservice,train,0,False
+2147,Fileservice,train,2,False
+2149,Software,train,0,False
+2151,Software,train,3,False
+2152,Software,train,1,False
+2153,Software,train,1,False
+2154,Support general,train,3,False
+2155,Software,train,1,False
+2159,Fileservice,train,0,False
+216,Fileservice,train,2,False
+2160,Support general,train,3,False
+2162,Fileservice,train,0,False
+2164,Support general,train,0,False
+2165,Support general,train,0,False
+2166,Fileservice,train,0,False
+2168,Fileservice,train,2,False
+2173,Fileservice,train,0,False
+2174,Fileservice,train,2,False
+2181,Fileservice,train,3,False
+2182,Fileservice,train,0,False
+2190,Fileservice,train,0,False
+2191,Fileservice,train,0,False
+2192,Support general,train,1,False
+2193,Fileservice,train,0,False
+2195,Fileservice,train,0,False
+2196,Software,train,3,False
+2197,Fileservice,train,0,False
+2198,Fileservice,train,3,False
+2199,Fileservice,train,0,False
+2200,Fileservice,train,1,False
+2202,Fileservice,train,0,False
+2204,Fileservice,train,2,False
+2210,Fileservice,train,1,False
+2211,Fileservice,train,1,False
+2212,O365,train,0,False
+2214,Support general,train,2,False
+2216,Support general,train,2,False
+2217,Support general,train,0,False
+2219,Support general,train,3,False
+2220,Support general,train,3,False
+2221,Support general,train,0,False
+2222,Fileservice,train,1,False
+2223,Fileservice,train,3,False
+2227,Fileservice,train,1,False
+2228,Fileservice,train,1,False
+2230,Fileservice,train,2,False
+2231,Fileservice,train,2,False
+2232,Fileservice,train,2,False
+2233,Fileservice,train,2,False
+2234,Support general,train,0,False
+2238,Fileservice,train,1,False
+2241,Support general,train,2,False
+2242,O365,train,0,False
+2243,Support general,train,2,False
+2245,Fileservice,train,0,False
+2246,Support general,train,3,False
+2248,Fileservice,train,0,False
+2249,Fileservice,train,0,False
+2250,Fileservice,train,0,False
+2253,Fileservice,train,0,False
+2254,Fileservice,train,0,False
+2255,Fileservice,train,0,False
+2256,O365,train,1,False
+2258,Support general,train,3,False
+226,Fileservice,train,2,False
+2260,Fileservice,train,2,False
+2264,Fileservice,train,0,False
+2265,Support general,train,0,False
+2266,Fileservice,train,0,False
+2267,Fileservice,train,3,False
+2268,Fileservice,train,0,False
+227,Support general,train,1,False
+2270,Fileservice,train,1,False
+2271,Fileservice,train,1,False
+2272,Support general,train,1,False
+2273,Fileservice,train,3,False
+2274,Fileservice,train,1,False
+2275,Fileservice,train,1,False
+2280,Fileservice,train,2,False
+2281,Fileservice,train,0,False
+2282,Fileservice,train,0,False
+2283,Active Directory,train,1,False
+2285,Fileservice,train,0,False
+2286,Fileservice,train,0,False
+229,Fileservice,train,3,False
+2291,Fileservice,train,0,False
+2292,Support general,train,2,False
+2293,Fileservice,train,2,False
+2294,Fileservice,train,1,False
+2296,Fileservice,train,1,False
+2297,Fileservice,train,0,False
+2300,Fileservice,train,0,False
+2301,Support general,train,1,False
+2304,Support general,train,1,False
+2305,Fileservice,train,0,False
+2307,Fileservice,train,0,False
+2309,Support general,train,2,False
+2310,Support general,train,1,False
+2311,Fileservice,train,0,False
+2312,Fileservice,train,0,False
+2313,Fileservice,train,0,False
+2314,Fileservice,train,0,False
+2315,Support general,train,3,False
+2316,Support general,train,1,False
+2319,Fileservice,train,0,False
+2330,Support general,train,2,False
+2334,Support general,train,1,False
+2359,Software,train,1,False
+2365,Computer-Services,train,1,False
+2368,Active Directory,train,0,False
+2375,Fileservice,train,3,False
+2382,Fileservice,train,3,False
+240,Support general,train,0,False
+2405,O365,train,1,False
+2411,Active Directory,train,1,False
+2429,Active Directory,train,0,False
+2452,Software,train,1,False
+246,Support general,train,0,False
+2461,O365,train,3,False
+2462,EOL,train,3,False
+2489,Support general,train,2,False
+249,O365,train,0,False
+2499,O365,train,2,False
+2522,EOL,train,3,False
+253,Software,train,0,False
+2530,Fileservice,train,3,False
+254,Support general,train,0,False
+2549,Active Directory,train,0,False
+255,Fileservice,train,1,False
+2567,Active Directory,train,0,False
+2571,Computer-Services,train,2,False
+2579,Support general,train,1,False
+2590,Software,train,0,False
+2625,Fileservice,train,2,False
+2634,Support general,train,2,False
+2637,Computer-Services,train,0,False
+264,Fileservice,train,3,False
+2647,Support general,train,1,False
+266,Computer-Services,train,2,False
+2681,Support general,train,1,False
+2697,Computer-Services,train,3,False
+2711,Active Directory,train,0,False
+2720,Fileservice,train,2,False
+2737,Active Directory,train,0,False
+275,Software,train,0,False
+276,Computer-Services,train,1,False
+2781,Fileservice,train,3,False
+2797,Fileservice,train,2,False
+2802,Fileservice,train,3,False
+2808,Support general,train,1,False
+2850,O365,train,1,False
+2864,Fileservice,train,1,False
+2878,Software,train,0,False
+2881,Support general,train,2,False
+2894,Support general,train,0,False
+2907,Fileservice,train,2,False
+2909,O365,train,0,False
+2931,Fileservice,train,3,False
+2959,Support general,train,1,False
+2969,Support general,train,2,False
+3007,Software,train,1,False
+3008,EOL,train,3,False
+3017,Fileservice,train,3,False
+3019,Support general,train,3,False
+303,O365,train,1,False
+3043,EOL,train,3,False
+3086,Support general,train,0,False
+3092,Support general,train,1,False
+3121,O365,train,1,False
+3131,EOL,train,3,False
+314,Support general,train,2,False
+315,Support general,train,2,False
+3186,EOL,train,3,False
+3205,Computer-Services,train,0,False
+3210,Support general,train,0,False
+3214,Fileservice,train,2,False
+323,Software,train,2,False
+3248,Software,train,0,False
+3257,Fileservice,train,2,False
+3289,O365,train,1,False
+3292,Support general,train,3,False
+3295,Fileservice,train,3,False
+3304,Fileservice,train,1,False
+3332,Fileservice,train,3,False
+341,O365,train,0,False
+3433,EOL,train,3,False
+3456,Support general,train,3,False
+354,Active Directory,train,2,False
+3559,Software,train,3,False
+3567,Software,train,0,False
+3569,Fileservice,train,3,False
+3576,Active Directory,train,2,False
+3580,EOL,train,3,False
+3583,Support general,train,2,False
+3638,Fileservice,train,3,False
+365,Support general,train,3,False
+3661,Support general,train,0,False
+3662,Software,train,0,False
+3663,Support general,train,1,False
+3665,Fileservice,train,1,False
+3678,Support general,train,2,False
+3692,O365,train,0,False
+3695,Support general,train,0,False
+3696,EOL,train,3,False
+3698,Active Directory,train,1,False
+3733,Fileservice,train,1,False
+3742,Fileservice,train,3,False
+3757,Support general,train,0,False
+3761,Fileservice,train,3,False
+3762,EOL,train,3,False
+3774,O365,train,1,False
+378,Support general,train,1,False
+3788,Software,train,3,False
+3806,Computer-Services,train,2,False
+3807,Support general,train,2,False
+3809,EOL,train,3,False
+3817,Fileservice,train,1,False
+3820,O365,train,3,False
+383,Support general,train,3,False
+3830,Software,train,2,False
+3834,Active Directory,train,1,False
+3838,Software,train,1,False
+3844,EOL,train,3,False
+3848,Computer-Services,train,2,False
+3851,Fileservice,train,3,False
+3853,Software,train,2,False
+3883,Fileservice,train,2,False
+39,O365,train,2,False
+3909,O365,train,3,False
+392,Fileservice,train,3,False
+3947,Support general,train,0,False
+3958,Software,train,0,False
+397,O365,train,3,False
+3972,Software,train,0,False
+3988,Software,train,1,False
+4010,Computer-Services,train,2,False
+4044,Software,train,1,False
+4056,Support general,train,3,False
+4057,Support general,train,0,False
+4128,Fileservice,train,3,False
+4129,Active Directory,train,3,False
+4247,Fileservice,train,3,False
+4249,Support general,train,3,False
+4285,Fileservice,train,2,False
+4289,Support general,train,3,False
+4291,Software,train,3,False
+4301,Fileservice,train,2,False
+4313,O365,train,3,False
+4324,Fileservice,train,2,False
+433,Support general,train,2,False
+4352,Fileservice,train,3,False
+4373,Computer-Services,train,3,False
+4392,Fileservice,train,3,False
+4393,Computer-Services,train,0,False
+4434,O365,train,3,False
+4462,Fileservice,train,3,False
+447,Support general,train,0,False
+4494,Software,train,2,False
+4504,O365,train,3,False
+4514,Software,train,1,False
+4530,Fileservice,train,3,False
+4539,Fileservice,train,3,False
+4543,Active Directory,train,3,False
+4572,Software,train,0,False
+4595,Fileservice,train,2,False
+4599,Fileservice,train,1,False
+4614,Fileservice,train,3,False
+4622,Software,train,2,False
+4625,Fileservice,train,2,False
+4641,Support general,train,1,False
+4673,Support general,train,2,False
+4676,Support general,train,2,False
+4699,EOL,train,3,False
+47,Computer-Services,train,1,False
+4758,Fileservice,train,3,False
+4764,Support general,train,0,False
+4772,Active Directory,train,3,False
+4780,Fileservice,train,3,False
+4793,Computer-Services,train,3,False
+4800,Fileservice,train,3,False
+4803,Support general,train,1,False
+4813,Fileservice,train,1,False
+4839,EOL,train,3,False
+488,Support general,train,3,False
+4906,Support general,train,0,False
+4925,EOL,train,3,False
+495,Fileservice,train,2,False
+4980,Fileservice,train,3,False
+4988,Active Directory,train,3,False
+5009,Computer-Services,train,0,False
+5010,Software,train,0,False
+5067,Computer-Services,train,2,False
+507,Active Directory,train,3,False
+5109,Fileservice,train,1,False
+513,EOL,train,3,False
+5154,Fileservice,train,2,False
+5176,O365,train,3,False
+5226,Fileservice,train,2,False
+5246,Fileservice,train,1,False
+5248,Support general,train,3,False
+5254,Active Directory,train,0,False
+5255,Fileservice,train,3,False
+5275,Support general,train,2,False
+5281,Support general,train,0,False
+5288,Fileservice,train,2,False
+5315,EOL,train,3,False
+5330,Fileservice,train,2,False
+5332,O365,train,0,False
+5340,Support general,train,1,False
+540,Support general,train,3,False
+5406,EOL,train,3,False
+5424,Support general,train,1,False
+550,Support general,train,0,False
+5500,Software,train,2,False
+5511,Computer-Services,train,2,False
+553,Fileservice,train,1,False
+5604,Support general,train,0,False
+5626,Active Directory,train,3,False
+563,Support general,train,2,False
+564,Support general,train,1,False
+565,Support general,train,3,False
+5654,Support general,train,1,False
+5671,Support general,train,2,False
+5695,Support general,train,2,False
+5698,O365,train,3,False
+5702,Fileservice,train,2,False
+5708,Software,train,1,False
+5786,Fileservice,train,1,False
+581,Fileservice,train,3,False
+5835,Software,train,2,False
+584,Support general,train,0,False
+586,O365,train,3,False
+5864,O365,train,3,False
+5866,Computer-Services,train,1,False
+5869,Support general,train,3,False
+588,O365,train,0,False
+5888,O365,train,1,False
+5898,Software,train,2,False
+5904,EOL,train,3,False
+5905,Computer-Services,train,3,False
+591,Support general,train,0,False
+5925,Software,train,3,False
+597,O365,train,3,False
+602,O365,train,0,False
+6031,Computer-Services,train,0,False
+6033,Software,train,3,False
+604,Support general,train,0,False
+6042,Fileservice,train,3,False
+605,Support general,train,1,False
+606,O365,train,0,False
+609,Computer-Services,train,0,False
+6097,EOL,train,3,False
+6098,Support general,train,1,False
+610,O365,train,3,False
+6101,Computer-Services,train,1,False
+611,Support general,train,0,False
+612,Support general,train,0,False
+613,Support general,train,3,False
+616,Support general,train,0,False
+617,Fileservice,train,2,False
+618,Fileservice,train,3,False
+6192,Computer-Services,train,2,False
+621,Support general,train,0,False
+623,O365,train,2,False
+624,O365,train,2,False
+6245,Support general,train,3,False
+6246,EOL,train,3,False
+625,Support general,train,0,False
+6258,Active Directory,train,0,False
+627,Software,train,1,False
+6278,Fileservice,train,3,False
+6293,Software,train,1,False
+6301,Fileservice,train,2,False
+634,Support general,train,1,False
+6341,Active Directory,train,2,False
+636,Support general,train,3,False
+638,O365,train,0,False
+6385,Software,train,2,False
+639,O365,train,2,False
+6398,Fileservice,train,3,False
+642,Support general,train,0,False
+644,Support general,train,2,False
+6441,Fileservice,train,2,False
+6443,Support general,train,1,False
+645,Support general,train,0,False
+6456,Software,train,3,False
+646,Support general,train,1,False
+648,O365,train,2,False
+649,Support general,train,0,False
+6495,Support general,train,3,False
+650,Support general,train,0,False
+6511,Fileservice,train,2,False
+6523,Fileservice,train,2,False
+6531,Fileservice,train,2,False
+6532,Support general,train,1,False
+654,Support general,train,0,False
+656,Support general,train,0,False
+6568,Software,train,2,False
+657,Fileservice,train,3,False
+6576,Active Directory,train,1,False
+6580,EOL,train,3,False
+659,O365,train,1,False
+6595,Support general,train,0,False
+660,Support general,train,0,False
+661,O365,train,1,False
+6623,Computer-Services,train,3,False
+664,Support general,train,1,False
+6647,Fileservice,train,3,False
+666,Support general,train,0,False
+6665,EOL,train,3,False
+667,O365,train,3,False
+6671,Software,train,3,False
+668,Support general,train,0,False
+669,Support general,train,0,False
+67,Support general,train,3,False
+6718,Software,train,3,False
+6749,Software,train,2,False
+675,Fileservice,train,2,False
+676,Fileservice,train,3,False
+6767,Fileservice,train,2,False
+678,O365,train,2,False
+6786,Support general,train,3,False
+681,Support general,train,0,False
+6818,Software,train,1,False
+6836,Computer-Services,train,3,False
+684,Support general,train,0,False
+687,Support general,train,1,False
+689,Fileservice,train,2,False
+6909,Support general,train,0,False
+691,Fileservice,train,2,False
+6928,Fileservice,train,2,False
+6932,O365,train,3,False
+695,O365,train,0,False
+6955,Support general,train,0,False
+6959,Support general,train,1,False
+696,Support general,train,0,False
+6964,EOL,train,3,False
+6968,Support general,train,1,False
+698,Support general,train,0,False
+699,Support general,train,3,False
+6993,EOL,train,3,False
+701,Support general,train,0,False
+702,Support general,train,0,False
+7022,Fileservice,train,1,False
+7035,Software,train,2,False
+7051,Fileservice,train,2,False
+7052,Software,train,1,False
+706,O365,train,2,False
+7072,Support general,train,0,False
+708,Support general,train,0,False
+709,Support general,train,2,False
+7098,Fileservice,train,2,False
+7100,Support general,train,0,False
+7112,Fileservice,train,3,False
+713,Fileservice,train,1,False
+715,Support general,train,0,False
+716,Support general,train,1,False
+7160,O365,train,2,False
+7164,Computer-Services,train,3,False
+7165,Fileservice,train,2,False
+7176,Fileservice,train,3,False
+718,Support general,train,2,False
+7186,Fileservice,train,3,False
+721,Support general,train,0,False
+723,Support general,train,0,False
+7237,Computer-Services,train,3,False
+724,Support general,train,0,False
+7244,Fileservice,train,3,False
+726,Support general,train,0,False
+727,Software,train,0,False
+729,Fileservice,train,2,False
+730,Fileservice,train,2,False
+7305,Active Directory,train,3,False
+732,Support general,train,0,False
+733,Fileservice,train,2,False
+7339,O365,train,1,False
+734,Support general,train,0,False
+737,Support general,train,2,False
+7375,Active Directory,train,1,False
+7379,Support general,train,0,False
+7380,Fileservice,train,1,False
+7391,Software,train,2,False
+744,Support general,train,3,False
+7468,Support general,train,2,False
+7480,Fileservice,train,3,False
+7482,Support general,train,2,False
+75,Software,train,0,False
+750,Support general,train,1,False
+7500,Active Directory,train,1,False
+753,Support general,train,1,False
+7533,Fileservice,train,3,False
+755,Support general,train,0,False
+756,Support general,train,3,False
+757,Support general,train,0,False
+7573,Software,train,0,False
+7576,Software,train,2,False
+7579,Fileservice,train,3,False
+7582,Support general,train,2,False
+7588,Software,train,0,False
+759,Support general,train,3,False
+762,O365,train,2,False
+7645,Fileservice,train,2,False
+7672,Software,train,3,False
+7678,Active Directory,train,2,False
+768,Fileservice,train,2,False
+7690,Software,train,1,False
+7695,Support general,train,0,False
+770,O365,train,1,False
+7728,Support general,train,1,False
+773,Support general,train,2,False
+7738,Computer-Services,train,3,False
+775,Support general,train,0,False
+7758,Active Directory,train,3,False
+7767,Support general,train,1,False
+777,Support general,train,1,False
+778,Software,train,2,False
+7780,Fileservice,train,2,False
+7787,Support general,train,1,False
+779,Active Directory,train,3,False
+780,Support general,train,2,False
+781,Software,train,3,False
+785,O365,train,2,False
+7867,O365,train,1,False
+787,O365,train,0,False
+789,Fileservice,train,3,False
+7894,Software,train,3,False
+7895,EOL,train,3,False
+7896,Support general,train,1,False
+791,Active Directory,train,3,False
+792,Active Directory,train,3,False
+794,Support general,train,2,False
+7943,Support general,train,3,False
+7952,Fileservice,train,3,False
+7955,Software,train,2,False
+796,O365,train,0,False
+7962,Active Directory,train,3,False
+797,Software,train,0,False
+7983,Fileservice,train,3,False
+8010,Support general,train,0,False
+8015,Active Directory,train,3,False
+8023,Support general,train,0,False
+8028,Software,train,2,False
+803,Support general,train,2,False
+8058,Software,train,3,False
+809,Support general,train,1,False
+810,Software,train,1,False
+812,Computer-Services,train,1,False
+8146,Support general,train,0,False
+8158,Fileservice,train,3,False
+8165,Fileservice,train,2,False
+818,Support general,train,0,False
+819,Support general,train,2,False
+820,O365,train,2,False
+8214,Software,train,1,False
+824,Software,train,1,False
+8240,EOL,train,3,False
+8254,Support general,train,0,False
+827,Support general,train,2,False
+8277,Support general,train,1,False
+8297,O365,train,1,False
+8300,Support general,train,1,False
+8308,O365,train,1,False
+831,Support general,train,3,False
+833,Software,train,1,False
+8339,Support general,train,0,False
+8347,O365,train,1,False
+8351,O365,train,3,False
+836,Support general,train,2,False
+837,Fileservice,train,3,False
+8397,O365,train,3,False
+840,Computer-Services,train,2,False
+8409,Support general,train,2,False
+841,O365,train,1,False
+842,Fileservice,train,3,False
+8423,Support general,train,2,False
+843,Fileservice,train,2,False
+844,Support general,train,1,False
+8458,Support general,train,2,False
+846,Software,train,2,False
+8471,Fileservice,train,2,False
+8479,Fileservice,train,1,False
+8491,Support general,train,3,False
+8509,Software,train,3,False
+8513,Software,train,2,False
+852,Software,train,1,False
+854,Support general,train,0,False
+855,Support general,train,0,False
+857,Software,train,2,False
+858,Support general,train,1,False
+8606,Support general,train,2,False
+862,Support general,train,1,False
+8621,Support general,train,1,False
+8626,O365,train,0,False
+863,Support general,train,2,False
+8636,Fileservice,train,3,False
+865,Active Directory,train,1,False
+8650,Support general,train,2,False
+8652,Fileservice,train,1,False
+8653,Software,train,3,False
+8655,Software,train,2,False
+866,Computer-Services,train,3,False
+8667,Software,train,3,False
+8672,Support general,train,2,False
+8674,Support general,train,0,False
+8698,Fileservice,train,2,False
+871,Software,train,2,False
+874,O365,train,3,False
+8740,EOL,train,3,False
+8741,Support general,train,0,False
+8758,Support general,train,1,False
+8761,Support general,train,3,False
+8766,Support general,train,0,False
+8769,Support general,train,1,False
+878,Support general,train,3,False
+879,O365,train,0,False
+8793,Computer-Services,train,0,False
+8799,Fileservice,train,3,False
+880,Computer-Services,train,2,False
+881,Software,train,1,False
+886,Support general,train,0,False
+887,Support general,train,0,False
+8887,Support general,train,2,False
+889,O365,train,2,False
+893,Support general,train,3,False
+8934,Support general,train,3,False
+894,Software,train,1,False
+8957,O365,train,1,False
+896,Support general,train,1,False
+897,O365,train,0,False
+8981,Support general,train,2,False
+899,Support general,train,2,False
+9016,Fileservice,train,2,False
+902,Support general,train,2,False
+903,Support general,train,3,False
+905,Fileservice,train,3,False
+9053,Support general,train,3,False
+907,Support general,train,2,False
+9075,Fileservice,train,3,False
+909,Active Directory,train,0,False
+9091,Fileservice,train,1,False
+910,Active Directory,train,2,False
+9128,Fileservice,train,2,False
+913,Software,train,0,False
+9133,Support general,train,3,False
+914,Support general,train,3,False
+9143,Fileservice,train,2,False
+915,Support general,train,1,False
+9150,EOL,train,3,False
+9156,Support general,train,0,False
+916,Support general,train,1,False
+918,Support general,train,2,False
+9186,Software,train,3,False
+919,Software,train,1,False
+9203,EOL,train,3,False
+921,Software,train,3,False
+923,Software,train,0,False
+924,Computer-Services,train,1,False
+925,Software,train,1,False
+926,Fileservice,train,3,False
+9263,Fileservice,train,1,False
+928,Support general,train,1,False
+93,Support general,train,1,False
+930,Software,train,0,False
+931,Software,train,3,False
+932,Fileservice,train,2,False
+9333,Software,train,2,False
+934,Fileservice,train,1,False
+9369,Support general,train,2,False
+937,Support general,train,3,False
+9387,Support general,train,0,False
+939,Active Directory,train,1,False
+940,Software,train,1,False
+941,O365,train,0,False
+942,Support general,train,0,False
+9426,Software,train,3,False
+943,Software,train,3,False
+945,Software,train,2,False
+9454,Support general,train,2,False
+9474,O365,train,3,False
+9475,Support general,train,3,False
+9476,Fileservice,train,1,False
+9480,Support general,train,0,False
+949,Software,train,3,False
+9522,Fileservice,train,3,False
+953,Computer-Services,train,0,False
+9535,Software,train,0,False
+955,Support general,train,3,False
+9550,Fileservice,train,1,False
+9554,Active Directory,train,3,False
+9559,Software,train,0,False
+9561,Fileservice,train,2,False
+957,Software,train,2,False
+958,O365,train,0,False
+9585,Support general,train,1,False
+959,O365,train,2,False
+961,Software,train,2,False
+9616,Support general,train,2,False
+963,Support general,train,3,False
+964,Support general,train,3,False
+9654,Support general,train,3,False
+968,O365,train,2,False
+9692,Fileservice,train,3,False
+9695,Support general,train,3,False
+9697,Fileservice,train,3,False
+971,Computer-Services,train,0,False
+9712,EOL,train,3,False
+972,Support general,train,0,False
+973,Support general,train,0,False
+9734,Support general,train,0,False
+976,Active Directory,train,2,False
+9789,Active Directory,train,2,False
+9791,Fileservice,train,2,False
+9792,Active Directory,train,0,False
+9793,Software,train,2,False
+981,Software,train,2,False
+9831,EOL,train,3,False
+9846,Computer-Services,train,1,False
+986,Active Directory,train,2,False
+987,Software,train,1,False
+988,O365,train,0,False
+9887,Fileservice,train,3,False
+9889,Computer-Services,train,0,False
+990,O365,train,0,False
+991,Support general,train,3,False
+992,Computer-Services,train,1,False
+9934,Fileservice,train,2,False
+9936,Support general,train,1,False
+996,O365,train,3,False
+997,Fileservice,train,2,False
+998,Support general,train,1,False
+9986,Support general,train,3,False
+1002,O365,test,,True
+1006,Support general,test,,True
+10069,EOL,test,,False
+1007,Software,test,,True
+1010,O365,test,,True
+10119,Support general,test,,True
+1012,Support general,test,,True
+1013,Software,test,,True
+1014,Computer-Services,test,,True
+1016,Support general,test,,False
+10169,Support general,test,,True
+1018,Software,test,,True
+10194,Fileservice,test,,True
+1020,Support general,test,,True
+1023,Active Directory,test,,True
+10247,Fileservice,test,,True
+1025,Active Directory,test,,True
+1026,O365,test,,True
+10268,Fileservice,test,,True
+1028,Support general,test,,True
+10282,EOL,test,,False
+1030,Fileservice,test,,True
+10315,Software,test,,True
+10355,Support general,test,,True
+10358,Support general,test,,True
+10379,Fileservice,test,,True
+1039,Computer-Services,test,,True
+1042,Support general,test,,True
+10426,Support general,test,,True
+10439,Support general,test,,True
+1045,Software,test,,True
+1046,Support general,test,,True
+10488,EOL,test,,False
+1049,Fileservice,test,,True
+105,Support general,test,,True
+1051,O365,test,,True
+1052,Support general,test,,True
+1053,Computer-Services,test,,True
+10538,Fileservice,test,,True
+1055,Software,test,,True
+10550,O365,test,,True
+10556,Support general,test,,True
+10572,Support general,test,,True
+1059,Computer-Services,test,,True
+10601,Support general,test,,True
+1061,Support general,test,,True
+10620,Support general,test,,True
+1063,Support general,test,,True
+10643,Software,test,,True
+1066,Support general,test,,True
+10678,EOL,test,,False
+10699,EOL,test,,False
+1071,Fileservice,test,,True
+1073,Software,test,,True
+1079,O365,test,,True
+1080,O365,test,,True
+10806,Fileservice,test,,True
+1082,Active Directory,test,,False
+1083,Software,test,,True
+10835,Support general,test,,True
+1084,Support general,test,,True
+10848,Fileservice,test,,True
+1085,Software,test,,True
+10866,EOL,test,,False
+1090,Fileservice,test,,True
+10905,Software,test,,True
+1092,Support general,test,,True
+10922,Support general,test,,True
+1094,Active Directory,test,,True
+1095,Computer-Services,test,,True
+1097,O365,test,,True
+1101,Software,test,,True
+11019,Computer-Services,test,,True
+1105,Support general,test,,True
+1106,O365,test,,True
+1111,Support general,test,,True
+1113,Support general,test,,True
+11134,Support general,test,,True
+1114,Support general,test,,False
+1115,Support general,test,,True
+1116,Support general,test,,True
+11177,Support general,test,,True
+1118,Support general,test,,True
+1121,Support general,test,,True
+1122,Support general,test,,True
+11224,Support general,test,,True
+1123,Support general,test,,True
+11239,Fileservice,test,,True
+1124,Fileservice,test,,False
+11240,Support general,test,,True
+1125,Software,test,,True
+1126,Support general,test,,True
+11262,Support general,test,,True
+1128,Fileservice,test,,True
+1129,Support general,test,,True
+1132,Support general,test,,True
+11321,Support general,test,,True
+11343,Support general,test,,True
+11374,Fileservice,test,,True
+1138,Support general,test,,True
+1141,Support general,test,,False
+11410,Active Directory,test,,True
+1144,Support general,test,,True
+1145,O365,test,,True
+11453,Fileservice,test,,True
+11459,Support general,test,,True
+1147,Support general,test,,True
+11470,Fileservice,test,,True
+1150,Software,test,,True
+11518,Computer-Services,test,,True
+11527,Support general,test,,True
+11547,Fileservice,test,,False
+1155,Active Directory,test,,True
+11554,Support general,test,,True
+1156,Computer-Services,test,,True
+11565,Support general,test,,True
+1162,O365,test,,True
+1163,Support general,test,,True
+1166,Support general,test,,True
+1167,Support general,test,,True
+1168,Support general,test,,True
+1169,Support general,test,,False
+1170,Software,test,,True
+1173,Support general,test,,True
+1177,Active Directory,test,,False
+1179,Support general,test,,True
+1183,Support general,test,,True
+1184,Software,test,,True
+1186,Support general,test,,False
+1192,Software,test,,True
+1193,Support general,test,,True
+1195,Software,test,,True
+1197,Computer-Services,test,,True
+1199,Active Directory,test,,True
+120,Fileservice,test,,True
+1200,Support general,test,,False
+1201,Software,test,,True
+1202,Support general,test,,False
+1203,Support general,test,,True
+1204,Software,test,,True
+1208,Support general,test,,True
+1209,Computer-Services,test,,True
+1211,Support general,test,,True
+1212,O365,test,,True
+1215,O365,test,,True
+1217,O365,test,,True
+1223,O365,test,,True
+1227,Support general,test,,True
+1228,Support general,test,,True
+12286,EOL,test,,False
+1229,Support general,test,,True
+1232,Computer-Services,test,,True
+1233,Support general,test,,True
+1236,Software,test,,True
+1238,Fileservice,test,,False
+1242,Software,test,,True
+1243,Support general,test,,True
+1245,Fileservice,test,,True
+1247,O365,test,,True
+1251,Support general,test,,False
+1256,Support general,test,,True
+1258,Support general,test,,True
+1259,Support general,test,,True
+1262,Fileservice,test,,True
+1265,Active Directory,test,,True
+1266,O365,test,,True
+1269,Support general,test,,True
+1270,Support general,test,,True
+1273,Software,test,,True
+1274,Software,test,,True
+1275,Computer-Services,test,,True
+128,O365,test,,True
+1280,Computer-Services,test,,True
+1285,Support general,test,,True
+1288,Computer-Services,test,,True
+1290,Support general,test,,True
+1291,Support general,test,,True
+1295,Computer-Services,test,,True
+1299,Support general,test,,True
+1300,Support general,test,,True
+1302,Software,test,,True
+1303,Computer-Services,test,,True
+1304,Computer-Services,test,,True
+1306,O365,test,,True
+1307,Software,test,,True
+1309,Fileservice,test,,True
+1310,Computer-Services,test,,True
+1317,Fileservice,test,,True
+1318,Fileservice,test,,True
+1320,Support general,test,,True
+1321,O365,test,,True
+1322,Support general,test,,True
+1323,Computer-Services,test,,True
+1325,O365,test,,True
+1326,O365,test,,True
+1331,O365,test,,False
+1332,Computer-Services,test,,True
+1335,O365,test,,True
+1336,O365,test,,True
+1337,O365,test,,True
+1341,O365,test,,False
+1343,O365,test,,False
+1344,O365,test,,False
+1353,Support general,test,,True
+1354,O365,test,,True
+1355,O365,test,,True
+1356,O365,test,,True
+1357,O365,test,,True
+1358,O365,test,,True
+1359,O365,test,,True
+1360,Computer-Services,test,,True
+1364,Software,test,,True
+1365,Computer-Services,test,,True
+1367,O365,test,,False
+1369,O365,test,,True
+1373,Support general,test,,True
+13750,EOL,test,,False
+1376,Support general,test,,False
+13779,Fileservice,test,,True
+1378,Fileservice,test,,True
+13784,EOL,test,,False
+1379,Support general,test,,True
+1380,O365,test,,True
+13804,Support general,test,,True
+1384,O365,test,,True
+1385,O365,test,,True
+1386,O365,test,,True
+1391,Support general,test,,True
+13923,EOL,test,,False
+13953,EOL,test,,False
+13969,Support general,test,,True
+1399,Active Directory,test,,True
+13999,Fileservice,test,,True
+1400,Active Directory,test,,True
+14020,Fileservice,test,,True
+1403,Fileservice,test,,True
+1404,Active Directory,test,,True
+14058,O365,test,,True
+1406,Active Directory,test,,True
+14088,O365,test,,True
+14092,Fileservice,test,,True
+14108,Software,test,,True
+1412,Active Directory,test,,True
+14140,Support general,test,,True
+14151,Fileservice,test,,True
+1417,Active Directory,test,,True
+1418,Active Directory,test,,True
+1419,O365,test,,True
+1420,Active Directory,test,,True
+14221,Support general,test,,True
+1423,Active Directory,test,,True
+1425,Active Directory,test,,True
+1429,Active Directory,test,,True
+1430,Active Directory,test,,True
+1432,Active Directory,test,,True
+1433,Active Directory,test,,True
+1434,Active Directory,test,,True
+1441,Active Directory,test,,True
+1442,Active Directory,test,,True
+1443,Fileservice,test,,True
+1447,Active Directory,test,,True
+151,Support general,test,,False
+164,Fileservice,test,,False
+187,EOL,test,,False
+1888,Fileservice,test,,True
+190,Support general,test,,True
+2096,Support general,test,,True
+2118,Support general,test,,True
+2349,Fileservice,test,,True
+237,Fileservice,test,,True
+2436,Fileservice,test,,True
+2480,O365,test,,True
+261,EOL,test,,False
+2618,Active Directory,test,,True
+262,Fileservice,test,,True
+2665,Fileservice,test,,True
+2693,Support general,test,,True
+2786,Fileservice,test,,True
+2817,O365,test,,True
+2824,Support general,test,,True
+2842,Support general,test,,True
+2868,Fileservice,test,,True
+2870,O365,test,,True
+289,Support general,test,,False
+2939,Fileservice,test,,True
+2968,O365,test,,True
+297,Support general,test,,True
+3038,Support general,test,,True
+3180,EOL,test,,False
+3239,Fileservice,test,,True
+3243,Fileservice,test,,True
+329,O365,test,,True
+3346,Fileservice,test,,True
+3375,Fileservice,test,,True
+3450,Fileservice,test,,True
+3479,Support general,test,,True
+348,O365,test,,True
+35,EOL,test,,False
+3500,Fileservice,test,,True
+3503,O365,test,,True
+353,Support general,test,,True
+36,O365,test,,True
+3626,Support general,test,,True
+3683,Fileservice,test,,False
+3688,EOL,test,,False
+3769,Support general,test,,True
+3772,Software,test,,True
+3779,Support general,test,,True
+385,Fileservice,test,,True
+3868,Fileservice,test,,True
+387,Fileservice,test,,True
+388,Fileservice,test,,True
+3893,Fileservice,test,,True
+3940,Fileservice,test,,True
+3964,EOL,test,,False
+4029,Support general,test,,True
+4035,EOL,test,,False
+4059,EOL,test,,False
+4124,EOL,test,,False
+4140,Active Directory,test,,False
+422,O365,test,,True
+4239,O365,test,,True
+4253,Fileservice,test,,True
+4269,Fileservice,test,,True
+4280,EOL,test,,False
+4306,Active Directory,test,,True
+432,EOL,test,,False
+4376,Support general,test,,True
+4448,Support general,test,,True
+4468,Software,test,,True
+4482,O365,test,,True
+456,O365,test,,True
+4561,EOL,test,,False
+4563,Fileservice,test,,True
+457,Support general,test,,False
+4585,Fileservice,test,,True
+468,O365,test,,True
+472,Fileservice,test,,True
+4725,EOL,test,,False
+4885,Software,test,,True
+496,Fileservice,test,,True
+5039,Fileservice,test,,True
+5079,Support general,test,,True
+5095,EOL,test,,False
+5156,Fileservice,test,,True
+518,Support general,test,,False
+5206,Fileservice,test,,True
+5224,Fileservice,test,,True
+5242,Fileservice,test,,True
+5287,EOL,test,,False
+5291,EOL,test,,False
+5316,Active Directory,test,,True
+5331,Support general,test,,True
+539,O365,test,,True
+544,Support general,test,,True
+5445,Fileservice,test,,True
+5570,EOL,test,,False
+5603,Fileservice,test,,True
+5653,Fileservice,test,,True
+5710,O365,test,,True
+5727,Fileservice,test,,True
+573,EOL,test,,False
+5757,Fileservice,test,,True
+5791,Fileservice,test,,True
+5807,Support general,test,,True
+5828,O365,test,,True
+5843,Fileservice,test,,True
+585,O365,test,,True
+5854,Fileservice,test,,True
+587,O365,test,,True
+592,Fileservice,test,,True
+593,Fileservice,test,,True
+594,O365,test,,True
+595,Support general,test,,True
+5950,Support general,test,,True
+5984,Active Directory,test,,True
+599,Support general,test,,False
+60,Support general,test,,True
+600,Support general,test,,True
+6001,Support general,test,,True
+6004,EOL,test,,False
+601,O365,test,,True
+6016,Support general,test,,True
+6023,Fileservice,test,,True
+603,Support general,test,,True
+607,Support general,test,,True
+608,O365,test,,True
+6087,EOL,test,,False
+6128,Fileservice,test,,False
+614,Support general,test,,True
+615,Fileservice,test,,False
+6164,Fileservice,test,,True
+619,Support general,test,,False
+6196,Support general,test,,True
+622,Support general,test,,False
+626,Fileservice,test,,False
+628,O365,test,,True
+6285,O365,test,,True
+630,Support general,test,,True
+631,Support general,test,,True
+632,O365,test,,True
+633,Software,test,,True
+6336,Active Directory,test,,True
+635,Support general,test,,False
+637,O365,test,,True
+641,Support general,test,,True
+6429,Support general,test,,True
+643,Support general,test,,True
+647,O365,test,,True
+6486,Fileservice,test,,True
+652,O365,test,,True
+6528,Fileservice,test,,False
+653,O365,test,,True
+655,Software,test,,True
+658,Fileservice,test,,True
+662,Fileservice,test,,True
+663,Fileservice,test,,False
+665,O365,test,,True
+6661,Computer-Services,test,,True
+6681,Support general,test,,True
+6694,Fileservice,test,,True
+6698,Active Directory,test,,True
+672,O365,test,,True
+673,Fileservice,test,,False
+674,Fileservice,test,,True
+677,Support general,test,,False
+679,Support general,test,,False
+680,Support general,test,,True
+6823,Support general,test,,True
+683,Support general,test,,False
+685,Support general,test,,True
+6851,EOL,test,,False
+686,Support general,test,,True
+6861,Support general,test,,True
+688,Fileservice,test,,False
+690,Fileservice,test,,False
+6901,Fileservice,test,,True
+692,Fileservice,test,,True
+6936,EOL,test,,False
+694,Support general,test,,False
+6952,Fileservice,test,,True
+6957,Fileservice,test,,True
+6961,EOL,test,,False
+697,Support general,test,,False
+6996,EOL,test,,False
+700,O365,test,,True
+703,O365,test,,True
+7032,Fileservice,test,,True
+705,Software,test,,True
+7065,Fileservice,test,,True
+707,O365,test,,True
+710,Software,test,,True
+7104,Fileservice,test,,True
+711,Fileservice,test,,False
+712,Support general,test,,False
+714,Fileservice,test,,True
+719,Fileservice,test,,False
+720,Support general,test,,False
+722,O365,test,,True
+7236,Support general,test,,True
+725,Fileservice,test,,False
+731,Fileservice,test,,True
+7332,Support general,test,,True
+735,Support general,test,,True
+736,Support general,test,,True
+7362,Support general,test,,True
+7364,Fileservice,test,,False
+738,Support general,test,,True
+7384,EOL,test,,False
+740,Support general,test,,True
+741,Fileservice,test,,False
+742,Support general,test,,True
+7428,Fileservice,test,,True
+743,Support general,test,,False
+745,Support general,test,,True
+746,Software,test,,True
+747,Support general,test,,False
+748,Support general,test,,False
+7507,Fileservice,test,,True
+751,O365,test,,True
+7519,Fileservice,test,,True
+752,Support general,test,,True
+7531,EOL,test,,False
+754,Support general,test,,True
+7548,Fileservice,test,,True
+7551,EOL,test,,False
+758,Support general,test,,False
+761,Support general,test,,False
+7617,Fileservice,test,,True
+7620,Fileservice,test,,True
+763,Support general,test,,False
+764,Fileservice,test,,False
+765,Support general,test,,False
+766,Support general,test,,True
+767,Support general,test,,False
+769,Support general,test,,True
+772,O365,test,,True
+774,Support general,test,,True
+776,Support general,test,,True
+782,Active Directory,test,,True
+7828,Fileservice,test,,True
+7832,EOL,test,,False
+7847,Support general,test,,True
+786,O365,test,,True
+788,Active Directory,test,,True
+7892,Support general,test,,True
+790,Support general,test,,True
+793,Active Directory,test,,False
+798,Computer-Services,test,,True
+799,Support general,test,,True
+800,Support general,test,,True
+8008,Fileservice,test,,True
+801,Support general,test,,True
+802,Support general,test,,True
+8045,EOL,test,,False
+805,Computer-Services,test,,True
+806,Active Directory,test,,True
+8060,EOL,test,,False
+807,Support general,test,,True
+808,Computer-Services,test,,True
+811,Software,test,,True
+813,Support general,test,,True
+814,Support general,test,,True
+816,Support general,test,,True
+817,Support general,test,,False
+8170,Active Directory,test,,True
+8181,EOL,test,,False
+821,Software,test,,True
+822,Software,test,,True
+823,Computer-Services,test,,True
+825,Active Directory,test,,True
+8278,O365,test,,True
+828,Software,test,,True
+829,Active Directory,test,,True
+830,Support general,test,,True
+8316,Fileservice,test,,True
+832,O365,test,,True
+8320,Fileservice,test,,True
+834,Software,test,,True
+8348,Fileservice,test,,True
+835,Support general,test,,True
+8380,Support general,test,,True
+839,Software,test,,True
+8406,Active Directory,test,,True
+8407,Fileservice,test,,True
+845,Computer-Services,test,,True
+8456,Support general,test,,True
+847,O365,test,,True
+8474,Support general,test,,True
+848,Support general,test,,True
+850,Software,test,,True
+851,Support general,test,,False
+853,Support general,test,,True
+856,Support general,test,,True
+8571,Fileservice,test,,True
+859,Computer-Services,test,,True
+8599,EOL,test,,False
+8604,Fileservice,test,,True
+861,Software,test,,True
+864,Support general,test,,True
+867,Computer-Services,test,,True
+8676,EOL,test,,False
+868,Support general,test,,True
+8682,Active Directory,test,,True
+870,Software,test,,True
+8705,EOL,test,,False
+872,O365,test,,True
+8722,Fileservice,test,,True
+873,Software,test,,True
+8733,Fileservice,test,,True
+875,O365,test,,True
+876,Computer-Services,test,,True
+877,O365,test,,True
+8802,EOL,test,,False
+8817,Support general,test,,True
+882,Computer-Services,test,,True
+8825,O365,test,,True
+883,O365,test,,True
+884,Support general,test,,False
+885,Support general,test,,False
+888,Active Directory,test,,False
+892,Active Directory,test,,False
+8933,Fileservice,test,,True
+895,Software,test,,True
+8960,EOL,test,,False
+8961,Support general,test,,True
+8966,Fileservice,test,,True
+8977,Fileservice,test,,True
+8978,O365,test,,True
+898,Computer-Services,test,,True
+8983,Support general,test,,True
+8990,Fileservice,test,,True
+900,Support general,test,,True
+9020,EOL,test,,False
+9029,Fileservice,test,,False
+904,Fileservice,test,,True
+906,Software,test,,True
+9066,Support general,test,,True
+908,Software,test,,True
+911,Support general,test,,True
+912,Fileservice,test,,True
+9139,Fileservice,test,,True
+917,Computer-Services,test,,True
+920,Support general,test,,True
+922,Support general,test,,True
+927,Computer-Services,test,,True
+9275,EOL,test,,False
+929,Software,test,,True
+9297,Fileservice,test,,False
+933,Software,test,,True
+9335,Fileservice,test,,True
+9344,EOL,test,,False
+936,Support general,test,,True
+938,Support general,test,,True
+9400,Fileservice,test,,True
+9439,Support general,test,,True
+944,Support general,test,,True
+947,Software,test,,True
+948,Support general,test,,True
+950,Software,test,,True
+9508,O365,test,,True
+951,Software,test,,True
+952,Support general,test,,True
+9523,EOL,test,,False
+9531,EOL,test,,False
+954,Fileservice,test,,True
+9569,Software,test,,True
+960,Computer-Services,test,,True
+9617,Fileservice,test,,True
+962,Active Directory,test,,True
+9636,Support general,test,,True
+965,Computer-Services,test,,True
+9656,EOL,test,,False
+966,O365,test,,True
+969,Support general,test,,True
+970,Active Directory,test,,True
+9724,Fileservice,test,,True
+9735,Fileservice,test,,True
+974,Support general,test,,False
+975,Computer-Services,test,,True
+9766,Support general,test,,True
+9767,Active Directory,test,,True
+977,Support general,test,,True
+979,Active Directory,test,,True
+980,Software,test,,True
+9800,EOL,test,,False
+9819,EOL,test,,False
+982,Software,test,,True
+985,Software,test,,True
+9872,Support general,test,,True
+9883,Support general,test,,True
+9921,EOL,test,,False
+993,Computer-Services,test,,True
+994,Computer-Services,test,,True
+995,Computer-Services,test,,True
+9955,EOL,test,,False
+9996,EOL,test,,False

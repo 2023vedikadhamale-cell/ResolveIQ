@@ -1,0 +1,5433 @@
+{
+  "incident_count": [
+    {
+      "unique_incidents": 24918
+    }
+  ],
+  "event_count": [
+    {
+      "event_records": 141712
+    }
+  ],
+  "monthly_intake": [
+    {
+      "month": "2016-02",
+      "incidents": 207
+    },
+    {
+      "month": "2016-03",
+      "incidents": 8995
+    },
+    {
+      "month": "2016-04",
+      "incidents": 7934
+    },
+    {
+      "month": "2016-05",
+      "incidents": 7508
+    },
+    {
+      "month": "2016-06",
+      "incidents": 5
+    },
+    {
+      "month": "2016-07",
+      "incidents": 14
+    },
+    {
+      "month": "2016-08",
+      "incidents": 15
+    },
+    {
+      "month": "2016-09",
+      "incidents": 12
+    },
+    {
+      "month": "2016-10",
+      "incidents": 16
+    },
+    {
+      "month": "2016-11",
+      "incidents": 26
+    },
+    {
+      "month": "2016-12",
+      "incidents": 37
+    },
+    {
+      "month": "2017-01",
+      "incidents": 94
+    },
+    {
+      "month": "2017-02",
+      "incidents": 55
+    }
+  ],
+  "daily_intake": [
+    {
+      "day": "2016-02-29",
+      "incidents": 207
+    },
+    {
+      "day": "2016-03-01",
+      "incidents": 315
+    },
+    {
+      "day": "2016-03-02",
+      "incidents": 465
+    },
+    {
+      "day": "2016-03-03",
+      "incidents": 392
+    },
+    {
+      "day": "2016-03-04",
+      "incidents": 388
+    },
+    {
+      "day": "2016-03-05",
+      "incidents": 35
+    },
+    {
+      "day": "2016-03-06",
+      "incidents": 56
+    },
+    {
+      "day": "2016-03-07",
+      "incidents": 607
+    },
+    {
+      "day": "2016-03-08",
+      "incidents": 434
+    },
+    {
+      "day": "2016-03-09",
+      "incidents": 340
+    },
+    {
+      "day": "2016-03-10",
+      "incidents": 312
+    },
+    {
+      "day": "2016-03-11",
+      "incidents": 329
+    },
+    {
+      "day": "2016-03-12",
+      "incidents": 29
+    },
+    {
+      "day": "2016-03-13",
+      "incidents": 22
+    },
+    {
+      "day": "2016-03-14",
+      "incidents": 459
+    },
+    {
+      "day": "2016-03-15",
+      "incidents": 382
+    },
+    {
+      "day": "2016-03-16",
+      "incidents": 372
+    },
+    {
+      "day": "2016-03-17",
+      "incidents": 334
+    },
+    {
+      "day": "2016-03-18",
+      "incidents": 334
+    },
+    {
+      "day": "2016-03-19",
+      "incidents": 44
+    },
+    {
+      "day": "2016-03-20",
+      "incidents": 50
+    },
+    {
+      "day": "2016-03-21",
+      "incidents": 438
+    },
+    {
+      "day": "2016-03-22",
+      "incidents": 325
+    },
+    {
+      "day": "2016-03-23",
+      "incidents": 364
+    },
+    {
+      "day": "2016-03-24",
+      "incidents": 379
+    },
+    {
+      "day": "2016-03-25",
+      "incidents": 55
+    },
+    {
+      "day": "2016-03-26",
+      "incidents": 73
+    },
+    {
+      "day": "2016-03-27",
+      "incidents": 52
+    },
+    {
+      "day": "2016-03-28",
+      "incidents": 497
+    },
+    {
+      "day": "2016-03-29",
+      "incidents": 376
+    },
+    {
+      "day": "2016-03-30",
+      "incidents": 372
+    },
+    {
+      "day": "2016-03-31",
+      "incidents": 365
+    },
+    {
+      "day": "2016-04-01",
+      "incidents": 444
+    },
+    {
+      "day": "2016-04-02",
+      "incidents": 64
+    },
+    {
+      "day": "2016-04-03",
+      "incidents": 56
+    },
+    {
+      "day": "2016-04-04",
+      "incidents": 456
+    },
+    {
+      "day": "2016-04-05",
+      "incidents": 406
+    },
+    {
+      "day": "2016-04-06",
+      "incidents": 373
+    },
+    {
+      "day": "2016-04-07",
+      "incidents": 357
+    },
+    {
+      "day": "2016-04-08",
+      "incidents": 338
+    },
+    {
+      "day": "2016-04-09",
+      "incidents": 39
+    },
+    {
+      "day": "2016-04-10",
+      "incidents": 39
+    },
+    {
+      "day": "2016-04-11",
+      "incidents": 383
+    },
+    {
+      "day": "2016-04-12",
+      "incidents": 397
+    },
+    {
+      "day": "2016-04-13",
+      "incidents": 377
+    },
+    {
+      "day": "2016-04-14",
+      "incidents": 371
+    },
+    {
+      "day": "2016-04-15",
+      "incidents": 396
+    },
+    {
+      "day": "2016-04-16",
+      "incidents": 42
+    },
+    {
+      "day": "2016-04-17",
+      "incidents": 29
+    },
+    {
+      "day": "2016-04-18",
+      "incidents": 424
+    },
+    {
+      "day": "2016-04-19",
+      "incidents": 328
+    },
+    {
+      "day": "2016-04-20",
+      "incidents": 434
+    },
+    {
+      "day": "2016-04-21",
+      "incidents": 43
+    },
+    {
+      "day": "2016-04-22",
+      "incidents": 100
+    },
+    {
+      "day": "2016-04-23",
+      "incidents": 51
+    },
+    {
+      "day": "2016-04-24",
+      "incidents": 21
+    },
+    {
+      "day": "2016-04-25",
+      "incidents": 445
+    },
+    {
+      "day": "2016-04-26",
+      "incidents": 333
+    },
+    {
+      "day": "2016-04-27",
+      "incidents": 361
+    },
+    {
+      "day": "2016-04-28",
+      "incidents": 401
+    },
+    {
+      "day": "2016-04-29",
+      "incidents": 363
+    },
+    {
+      "day": "2016-04-30",
+      "incidents": 63
+    },
+    {
+      "day": "2016-05-01",
+      "incidents": 80
+    },
+    {
+      "day": "2016-05-02",
+      "incidents": 478
+    },
+    {
+      "day": "2016-05-03",
+      "incidents": 353
+    },
+    {
+      "day": "2016-05-04",
+      "incidents": 368
+    },
+    {
+      "day": "2016-05-05",
+      "incidents": 403
+    },
+    {
+      "day": "2016-05-06",
+      "incidents": 350
+    },
+    {
+      "day": "2016-05-07",
+      "incidents": 70
+    },
+    {
+      "day": "2016-05-08",
+      "incidents": 42
+    },
+    {
+      "day": "2016-05-09",
+      "incidents": 345
+    },
+    {
+      "day": "2016-05-10",
+      "incidents": 308
+    },
+    {
+      "day": "2016-05-11",
+      "incidents": 359
+    },
+    {
+      "day": "2016-05-12",
+      "incidents": 335
+    },
+    {
+      "day": "2016-05-13",
+      "incidents": 302
+    },
+    {
+      "day": "2016-05-14",
+      "incidents": 45
+    },
+    {
+      "day": "2016-05-15",
+      "incidents": 42
+    },
+    {
+      "day": "2016-05-16",
+      "incidents": 399
+    },
+    {
+      "day": "2016-05-17",
+      "incidents": 363
+    },
+    {
+      "day": "2016-05-18",
+      "incidents": 353
+    },
+    {
+      "day": "2016-05-19",
+      "incidents": 284
+    },
+    {
+      "day": "2016-05-20",
+      "incidents": 312
+    },
+    {
+      "day": "2016-05-21",
+      "incidents": 40
+    },
+    {
+      "day": "2016-05-22",
+      "incidents": 28
+    },
+    {
+      "day": "2016-05-23",
+      "incidents": 386
+    },
+    {
+      "day": "2016-05-24",
+      "incidents": 271
+    },
+    {
+      "day": "2016-05-25",
+      "incidents": 287
+    },
+    {
+      "day": "2016-05-26",
+      "incidents": 73
+    },
+    {
+      "day": "2016-05-27",
+      "incidents": 81
+    },
+    {
+      "day": "2016-05-28",
+      "incidents": 41
+    },
+    {
+      "day": "2016-05-29",
+      "incidents": 38
+    },
+    {
+      "day": "2016-05-30",
+      "incidents": 372
+    },
+    {
+      "day": "2016-05-31",
+      "incidents": 300
+    },
+    {
+      "day": "2016-06-01",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-02",
+      "incidents": 1
+    },
+    {
+      "day": "2016-06-03",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-04",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-05",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-06",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-07",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-08",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-09",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-10",
+      "incidents": 1
+    },
+    {
+      "day": "2016-06-11",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-12",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-13",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-14",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-15",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-16",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-17",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-18",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-19",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-20",
+      "incidents": 1
+    },
+    {
+      "day": "2016-06-21",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-22",
+      "incidents": 1
+    },
+    {
+      "day": "2016-06-23",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-24",
+      "incidents": 1
+    },
+    {
+      "day": "2016-06-25",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-26",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-27",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-28",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-29",
+      "incidents": 0
+    },
+    {
+      "day": "2016-06-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-01",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-02",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-03",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-04",
+      "incidents": 2
+    },
+    {
+      "day": "2016-07-05",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-06",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-07",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-08",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-09",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-10",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-11",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-12",
+      "incidents": 2
+    },
+    {
+      "day": "2016-07-13",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-14",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-15",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-16",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-17",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-18",
+      "incidents": 2
+    },
+    {
+      "day": "2016-07-19",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-20",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-21",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-22",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-23",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-24",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-25",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-26",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-27",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-28",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-29",
+      "incidents": 1
+    },
+    {
+      "day": "2016-07-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-07-31",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-01",
+      "incidents": 3
+    },
+    {
+      "day": "2016-08-02",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-03",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-04",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-05",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-06",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-07",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-08",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-09",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-10",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-11",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-12",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-13",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-14",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-15",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-16",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-17",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-18",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-19",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-20",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-21",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-22",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-23",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-24",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-25",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-26",
+      "incidents": 1
+    },
+    {
+      "day": "2016-08-27",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-28",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-29",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-08-31",
+      "incidents": 1
+    },
+    {
+      "day": "2016-09-01",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-02",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-03",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-04",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-05",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-06",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-07",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-08",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-09",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-10",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-11",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-12",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-13",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-14",
+      "incidents": 1
+    },
+    {
+      "day": "2016-09-15",
+      "incidents": 2
+    },
+    {
+      "day": "2016-09-16",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-17",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-18",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-19",
+      "incidents": 1
+    },
+    {
+      "day": "2016-09-20",
+      "incidents": 1
+    },
+    {
+      "day": "2016-09-21",
+      "incidents": 2
+    },
+    {
+      "day": "2016-09-22",
+      "incidents": 1
+    },
+    {
+      "day": "2016-09-23",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-24",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-25",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-26",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-27",
+      "incidents": 3
+    },
+    {
+      "day": "2016-09-28",
+      "incidents": 0
+    },
+    {
+      "day": "2016-09-29",
+      "incidents": 1
+    },
+    {
+      "day": "2016-09-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-01",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-02",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-03",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-04",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-05",
+      "incidents": 2
+    },
+    {
+      "day": "2016-10-06",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-07",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-08",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-09",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-10",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-11",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-12",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-13",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-14",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-15",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-16",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-17",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-18",
+      "incidents": 3
+    },
+    {
+      "day": "2016-10-19",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-20",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-21",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-22",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-23",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-24",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-25",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-26",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-27",
+      "incidents": 2
+    },
+    {
+      "day": "2016-10-28",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-29",
+      "incidents": 1
+    },
+    {
+      "day": "2016-10-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-10-31",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-01",
+      "incidents": 3
+    },
+    {
+      "day": "2016-11-02",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-03",
+      "incidents": 4
+    },
+    {
+      "day": "2016-11-04",
+      "incidents": 2
+    },
+    {
+      "day": "2016-11-05",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-06",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-07",
+      "incidents": 1
+    },
+    {
+      "day": "2016-11-08",
+      "incidents": 4
+    },
+    {
+      "day": "2016-11-09",
+      "incidents": 1
+    },
+    {
+      "day": "2016-11-10",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-11",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-12",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-13",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-14",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-15",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-16",
+      "incidents": 1
+    },
+    {
+      "day": "2016-11-17",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-18",
+      "incidents": 2
+    },
+    {
+      "day": "2016-11-19",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-20",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-21",
+      "incidents": 3
+    },
+    {
+      "day": "2016-11-22",
+      "incidents": 2
+    },
+    {
+      "day": "2016-11-23",
+      "incidents": 2
+    },
+    {
+      "day": "2016-11-24",
+      "incidents": 1
+    },
+    {
+      "day": "2016-11-25",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-26",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-27",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-28",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-29",
+      "incidents": 0
+    },
+    {
+      "day": "2016-11-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-01",
+      "incidents": 1
+    },
+    {
+      "day": "2016-12-02",
+      "incidents": 1
+    },
+    {
+      "day": "2016-12-03",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-04",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-05",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-06",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-07",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-08",
+      "incidents": 3
+    },
+    {
+      "day": "2016-12-09",
+      "incidents": 1
+    },
+    {
+      "day": "2016-12-10",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-11",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-12",
+      "incidents": 2
+    },
+    {
+      "day": "2016-12-13",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-14",
+      "incidents": 2
+    },
+    {
+      "day": "2016-12-15",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-16",
+      "incidents": 1
+    },
+    {
+      "day": "2016-12-17",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-18",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-19",
+      "incidents": 5
+    },
+    {
+      "day": "2016-12-20",
+      "incidents": 3
+    },
+    {
+      "day": "2016-12-21",
+      "incidents": 3
+    },
+    {
+      "day": "2016-12-22",
+      "incidents": 3
+    },
+    {
+      "day": "2016-12-23",
+      "incidents": 3
+    },
+    {
+      "day": "2016-12-24",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-25",
+      "incidents": 1
+    },
+    {
+      "day": "2016-12-26",
+      "incidents": 2
+    },
+    {
+      "day": "2016-12-27",
+      "incidents": 1
+    },
+    {
+      "day": "2016-12-28",
+      "incidents": 2
+    },
+    {
+      "day": "2016-12-29",
+      "incidents": 3
+    },
+    {
+      "day": "2016-12-30",
+      "incidents": 0
+    },
+    {
+      "day": "2016-12-31",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-01",
+      "incidents": 6
+    },
+    {
+      "day": "2017-01-02",
+      "incidents": 4
+    },
+    {
+      "day": "2017-01-03",
+      "incidents": 9
+    },
+    {
+      "day": "2017-01-04",
+      "incidents": 3
+    },
+    {
+      "day": "2017-01-05",
+      "incidents": 5
+    },
+    {
+      "day": "2017-01-06",
+      "incidents": 1
+    },
+    {
+      "day": "2017-01-07",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-08",
+      "incidents": 1
+    },
+    {
+      "day": "2017-01-09",
+      "incidents": 4
+    },
+    {
+      "day": "2017-01-10",
+      "incidents": 7
+    },
+    {
+      "day": "2017-01-11",
+      "incidents": 8
+    },
+    {
+      "day": "2017-01-12",
+      "incidents": 2
+    },
+    {
+      "day": "2017-01-13",
+      "incidents": 3
+    },
+    {
+      "day": "2017-01-14",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-15",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-16",
+      "incidents": 3
+    },
+    {
+      "day": "2017-01-17",
+      "incidents": 6
+    },
+    {
+      "day": "2017-01-18",
+      "incidents": 3
+    },
+    {
+      "day": "2017-01-19",
+      "incidents": 2
+    },
+    {
+      "day": "2017-01-20",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-21",
+      "incidents": 1
+    },
+    {
+      "day": "2017-01-22",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-23",
+      "incidents": 1
+    },
+    {
+      "day": "2017-01-24",
+      "incidents": 2
+    },
+    {
+      "day": "2017-01-25",
+      "incidents": 4
+    },
+    {
+      "day": "2017-01-26",
+      "incidents": 5
+    },
+    {
+      "day": "2017-01-27",
+      "incidents": 5
+    },
+    {
+      "day": "2017-01-28",
+      "incidents": 1
+    },
+    {
+      "day": "2017-01-29",
+      "incidents": 0
+    },
+    {
+      "day": "2017-01-30",
+      "incidents": 3
+    },
+    {
+      "day": "2017-01-31",
+      "incidents": 5
+    },
+    {
+      "day": "2017-02-01",
+      "incidents": 13
+    },
+    {
+      "day": "2017-02-02",
+      "incidents": 8
+    },
+    {
+      "day": "2017-02-03",
+      "incidents": 2
+    },
+    {
+      "day": "2017-02-04",
+      "incidents": 0
+    },
+    {
+      "day": "2017-02-05",
+      "incidents": 0
+    },
+    {
+      "day": "2017-02-06",
+      "incidents": 2
+    },
+    {
+      "day": "2017-02-07",
+      "incidents": 0
+    },
+    {
+      "day": "2017-02-08",
+      "incidents": 3
+    },
+    {
+      "day": "2017-02-09",
+      "incidents": 5
+    },
+    {
+      "day": "2017-02-10",
+      "incidents": 8
+    },
+    {
+      "day": "2017-02-11",
+      "incidents": 0
+    },
+    {
+      "day": "2017-02-12",
+      "incidents": 0
+    },
+    {
+      "day": "2017-02-13",
+      "incidents": 5
+    },
+    {
+      "day": "2017-02-14",
+      "incidents": 3
+    },
+    {
+      "day": "2017-02-15",
+      "incidents": 4
+    },
+    {
+      "day": "2017-02-16",
+      "incidents": 2
+    }
+  ],
+  "priority_distribution": [
+    {
+      "opening_priority": "1 - Critical",
+      "incidents": 185
+    },
+    {
+      "opening_priority": "2 - High",
+      "incidents": 311
+    },
+    {
+      "opening_priority": "3 - Moderate",
+      "incidents": 23676
+    },
+    {
+      "opening_priority": "4 - Low",
+      "incidents": 740
+    },
+    {
+      "opening_priority": "Unknown",
+      "incidents": 6
+    }
+  ],
+  "category_distribution": [
+    {
+      "opening_category": "Category 42",
+      "incidents": 3629
+    },
+    {
+      "opening_category": "Category 26",
+      "incidents": 3268
+    },
+    {
+      "opening_category": "Category 53",
+      "incidents": 2654
+    },
+    {
+      "opening_category": "Category 46",
+      "incidents": 2243
+    },
+    {
+      "opening_category": "Category 32",
+      "incidents": 1493
+    },
+    {
+      "opening_category": "Category 9",
+      "incidents": 1141
+    },
+    {
+      "opening_category": "Category 37",
+      "incidents": 1135
+    },
+    {
+      "opening_category": "Category 23",
+      "incidents": 1071
+    },
+    {
+      "opening_category": "Category 20",
+      "incidents": 1067
+    },
+    {
+      "opening_category": "Category 57",
+      "incidents": 916
+    },
+    {
+      "opening_category": "Category 61",
+      "incidents": 804
+    },
+    {
+      "opening_category": "Category 40",
+      "incidents": 686
+    },
+    {
+      "opening_category": "Category 24",
+      "incidents": 638
+    },
+    {
+      "opening_category": "Category 45",
+      "incidents": 624
+    },
+    {
+      "opening_category": "Category 51",
+      "incidents": 545
+    },
+    {
+      "opening_category": "Category 28",
+      "incidents": 522
+    },
+    {
+      "opening_category": "Category 35",
+      "incidents": 512
+    },
+    {
+      "opening_category": "Category 34",
+      "incidents": 498
+    },
+    {
+      "opening_category": "Category 44",
+      "incidents": 331
+    },
+    {
+      "opening_category": "Category 19",
+      "incidents": 220
+    },
+    {
+      "opening_category": "Category 43",
+      "incidents": 172
+    },
+    {
+      "opening_category": "Category 13",
+      "incidents": 119
+    },
+    {
+      "opening_category": "Category 55",
+      "incidents": 99
+    },
+    {
+      "opening_category": "Category 17",
+      "incidents": 72
+    },
+    {
+      "opening_category": "Category 8",
+      "incidents": 52
+    },
+    {
+      "opening_category": "Category 22",
+      "incidents": 47
+    },
+    {
+      "opening_category": "Unknown",
+      "incidents": 45
+    },
+    {
+      "opening_category": "Category 38",
+      "incidents": 37
+    },
+    {
+      "opening_category": "Category 41",
+      "incidents": 36
+    },
+    {
+      "opening_category": "Category 56",
+      "incidents": 35
+    },
+    {
+      "opening_category": "Category 7",
+      "incidents": 31
+    },
+    {
+      "opening_category": "Category 54",
+      "incidents": 29
+    },
+    {
+      "opening_category": "Category 50",
+      "incidents": 23
+    },
+    {
+      "opening_category": "Category 31",
+      "incidents": 18
+    },
+    {
+      "opening_category": "Category 33",
+      "incidents": 14
+    },
+    {
+      "opening_category": "Category 63",
+      "incidents": 11
+    },
+    {
+      "opening_category": "Category 5",
+      "incidents": 10
+    },
+    {
+      "opening_category": "Category 21",
+      "incidents": 8
+    },
+    {
+      "opening_category": "Category 29",
+      "incidents": 6
+    },
+    {
+      "opening_category": "Category 4",
+      "incidents": 6
+    },
+    {
+      "opening_category": "Category 47",
+      "incidents": 6
+    },
+    {
+      "opening_category": "Category 59",
+      "incidents": 6
+    },
+    {
+      "opening_category": "Category 2",
+      "incidents": 5
+    },
+    {
+      "opening_category": "Category 25",
+      "incidents": 5
+    },
+    {
+      "opening_category": "Category 30",
+      "incidents": 5
+    },
+    {
+      "opening_category": "Category 52",
+      "incidents": 5
+    },
+    {
+      "opening_category": "Category 62",
+      "incidents": 4
+    },
+    {
+      "opening_category": "Category 10",
+      "incidents": 3
+    },
+    {
+      "opening_category": "Category 16",
+      "incidents": 2
+    },
+    {
+      "opening_category": "Category 6",
+      "incidents": 2
+    },
+    {
+      "opening_category": "Category 12",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 14",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 15",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 27",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 3",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 36",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 48",
+      "incidents": 1
+    },
+    {
+      "opening_category": "Category 49",
+      "incidents": 1
+    }
+  ],
+  "support_group_workload": [
+    {
+      "opening_group": "Group 70",
+      "incidents": 12788
+    },
+    {
+      "opening_group": "Group 20",
+      "incidents": 1367
+    },
+    {
+      "opening_group": "Unknown",
+      "incidents": 912
+    },
+    {
+      "opening_group": "Group 25",
+      "incidents": 764
+    },
+    {
+      "opening_group": "Group 24",
+      "incidents": 698
+    },
+    {
+      "opening_group": "Group 64",
+      "incidents": 622
+    },
+    {
+      "opening_group": "Group 65",
+      "incidents": 501
+    },
+    {
+      "opening_group": "Group 55",
+      "incidents": 416
+    },
+    {
+      "opening_group": "Group 66",
+      "incidents": 388
+    },
+    {
+      "opening_group": "Group 39",
+      "incidents": 375
+    },
+    {
+      "opening_group": "Group 9",
+      "incidents": 344
+    },
+    {
+      "opening_group": "Group 57",
+      "incidents": 341
+    },
+    {
+      "opening_group": "Group 73",
+      "incidents": 331
+    },
+    {
+      "opening_group": "Group 10",
+      "incidents": 324
+    },
+    {
+      "opening_group": "Group 28",
+      "incidents": 304
+    },
+    {
+      "opening_group": "Group 76",
+      "incidents": 298
+    },
+    {
+      "opening_group": "Group 27",
+      "incidents": 297
+    },
+    {
+      "opening_group": "Group 5",
+      "incidents": 294
+    },
+    {
+      "opening_group": "Group 22",
+      "incidents": 291
+    },
+    {
+      "opening_group": "Group 23",
+      "incidents": 273
+    },
+    {
+      "opening_group": "Group 29",
+      "incidents": 243
+    },
+    {
+      "opening_group": "Group 54",
+      "incidents": 164
+    },
+    {
+      "opening_group": "Group 31",
+      "incidents": 157
+    },
+    {
+      "opening_group": "Group 33",
+      "incidents": 156
+    },
+    {
+      "opening_group": "Group 58",
+      "incidents": 154
+    },
+    {
+      "opening_group": "Group 6",
+      "incidents": 151
+    },
+    {
+      "opening_group": "Group 72",
+      "incidents": 147
+    },
+    {
+      "opening_group": "Group 30",
+      "incidents": 133
+    },
+    {
+      "opening_group": "Group 51",
+      "incidents": 126
+    },
+    {
+      "opening_group": "Group 46",
+      "incidents": 124
+    },
+    {
+      "opening_group": "Group 37",
+      "incidents": 121
+    },
+    {
+      "opening_group": "Group 69",
+      "incidents": 120
+    },
+    {
+      "opening_group": "Group 56",
+      "incidents": 113
+    },
+    {
+      "opening_group": "Group 3",
+      "incidents": 93
+    },
+    {
+      "opening_group": "Group 48",
+      "incidents": 92
+    },
+    {
+      "opening_group": "Group 12",
+      "incidents": 91
+    },
+    {
+      "opening_group": "Group 49",
+      "incidents": 78
+    },
+    {
+      "opening_group": "Group 19",
+      "incidents": 76
+    },
+    {
+      "opening_group": "Group 74",
+      "incidents": 73
+    },
+    {
+      "opening_group": "Group 75",
+      "incidents": 63
+    },
+    {
+      "opening_group": "Group 53",
+      "incidents": 61
+    },
+    {
+      "opening_group": "Group 34",
+      "incidents": 53
+    },
+    {
+      "opening_group": "Group 50",
+      "incidents": 49
+    },
+    {
+      "opening_group": "Group 15",
+      "incidents": 37
+    },
+    {
+      "opening_group": "Group 21",
+      "incidents": 35
+    },
+    {
+      "opening_group": "Group 82",
+      "incidents": 35
+    },
+    {
+      "opening_group": "Group 47",
+      "incidents": 31
+    },
+    {
+      "opening_group": "Group 81",
+      "incidents": 30
+    },
+    {
+      "opening_group": "Group 67",
+      "incidents": 27
+    },
+    {
+      "opening_group": "Group 68",
+      "incidents": 22
+    },
+    {
+      "opening_group": "Group 35",
+      "incidents": 17
+    },
+    {
+      "opening_group": "Group 44",
+      "incidents": 15
+    },
+    {
+      "opening_group": "Group 59",
+      "incidents": 13
+    },
+    {
+      "opening_group": "Group 78",
+      "incidents": 11
+    },
+    {
+      "opening_group": "Group 26",
+      "incidents": 10
+    },
+    {
+      "opening_group": "Group 62",
+      "incidents": 10
+    },
+    {
+      "opening_group": "Group 45",
+      "incidents": 9
+    },
+    {
+      "opening_group": "Group 61",
+      "incidents": 8
+    },
+    {
+      "opening_group": "Group 77",
+      "incidents": 8
+    },
+    {
+      "opening_group": "Group 80",
+      "incidents": 8
+    },
+    {
+      "opening_group": "Group 17",
+      "incidents": 6
+    },
+    {
+      "opening_group": "Group 43",
+      "incidents": 6
+    },
+    {
+      "opening_group": "Group 14",
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 60",
+      "incidents": 3
+    },
+    {
+      "opening_group": "Group 63",
+      "incidents": 2
+    },
+    {
+      "opening_group": "Group 13",
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 2",
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 32",
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 36",
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 41",
+      "incidents": 1
+    }
+  ],
+  "mean_resolution": [
+    {
+      "measured": 23362,
+      "hours": 178.1715820563308
+    }
+  ],
+  "median_resolution": [
+    {
+      "median_resolution_hours": 22.1
+    }
+  ],
+  "duration_by_priority": [
+    {
+      "opening_priority": "1 - Critical",
+      "incidents": 185,
+      "measured": 185,
+      "mean_hours": 189.9254954954955
+    },
+    {
+      "opening_priority": "2 - High",
+      "incidents": 311,
+      "measured": 311,
+      "mean_hours": 162.79844587352625
+    },
+    {
+      "opening_priority": "3 - Moderate",
+      "incidents": 23676,
+      "measured": 22220,
+      "mean_hours": 175.57989798979898
+    },
+    {
+      "opening_priority": "4 - Low",
+      "incidents": 740,
+      "measured": 640,
+      "mean_hours": 273.4275260416667
+    },
+    {
+      "opening_priority": "Unknown",
+      "incidents": 6,
+      "measured": 6,
+      "mean_hours": 49.83611111111111
+    }
+  ],
+  "duration_by_category": [
+    {
+      "opening_category": "Category 10",
+      "incidents": 3,
+      "measured": 3,
+      "mean_hours": 93.43333333333334
+    },
+    {
+      "opening_category": "Category 12",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 53.43333333333333
+    },
+    {
+      "opening_category": "Category 13",
+      "incidents": 119,
+      "measured": 114,
+      "mean_hours": 96.10058479532164
+    },
+    {
+      "opening_category": "Category 14",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 87.76666666666667
+    },
+    {
+      "opening_category": "Category 15",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 0.36666666666666664
+    },
+    {
+      "opening_category": "Category 16",
+      "incidents": 2,
+      "measured": 2,
+      "mean_hours": 2.966666666666667
+    },
+    {
+      "opening_category": "Category 17",
+      "incidents": 72,
+      "measured": 72,
+      "mean_hours": 115.54328703703703
+    },
+    {
+      "opening_category": "Category 19",
+      "incidents": 220,
+      "measured": 219,
+      "mean_hours": 243.97130898021308
+    },
+    {
+      "opening_category": "Category 2",
+      "incidents": 5,
+      "measured": 5,
+      "mean_hours": 148.50333333333333
+    },
+    {
+      "opening_category": "Category 20",
+      "incidents": 1067,
+      "measured": 951,
+      "mean_hours": 64.328899404136
+    },
+    {
+      "opening_category": "Category 21",
+      "incidents": 8,
+      "measured": 8,
+      "mean_hours": 62.079166666666666
+    },
+    {
+      "opening_category": "Category 22",
+      "incidents": 47,
+      "measured": 45,
+      "mean_hours": 446.9555555555556
+    },
+    {
+      "opening_category": "Category 23",
+      "incidents": 1071,
+      "measured": 1063,
+      "mean_hours": 157.79294449670743
+    },
+    {
+      "opening_category": "Category 24",
+      "incidents": 638,
+      "measured": 632,
+      "mean_hours": 275.2967299578059
+    },
+    {
+      "opening_category": "Category 25",
+      "incidents": 5,
+      "measured": 5,
+      "mean_hours": 656.15
+    },
+    {
+      "opening_category": "Category 26",
+      "incidents": 3268,
+      "measured": 2975,
+      "mean_hours": 81.04085154061625
+    },
+    {
+      "opening_category": "Category 27",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 1.5833333333333333
+    },
+    {
+      "opening_category": "Category 28",
+      "incidents": 522,
+      "measured": 456,
+      "mean_hours": 97.20577485380117
+    },
+    {
+      "opening_category": "Category 29",
+      "incidents": 6,
+      "measured": 6,
+      "mean_hours": 921.8555555555555
+    },
+    {
+      "opening_category": "Category 3",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 21.233333333333334
+    },
+    {
+      "opening_category": "Category 30",
+      "incidents": 5,
+      "measured": 5,
+      "mean_hours": 176.40333333333334
+    },
+    {
+      "opening_category": "Category 31",
+      "incidents": 18,
+      "measured": 18,
+      "mean_hours": 158.59907407407408
+    },
+    {
+      "opening_category": "Category 32",
+      "incidents": 1493,
+      "measured": 1239,
+      "mean_hours": 63.3541969330105
+    },
+    {
+      "opening_category": "Category 33",
+      "incidents": 14,
+      "measured": 14,
+      "mean_hours": 1217.9238095238095
+    },
+    {
+      "opening_category": "Category 34",
+      "incidents": 498,
+      "measured": 496,
+      "mean_hours": 1327.8703629032257
+    },
+    {
+      "opening_category": "Category 35",
+      "incidents": 512,
+      "measured": 452,
+      "mean_hours": 21.92853982300885
+    },
+    {
+      "opening_category": "Category 36",
+      "incidents": 1,
+      "measured": 0,
+      "mean_hours": null
+    },
+    {
+      "opening_category": "Category 37",
+      "incidents": 1135,
+      "measured": 1089,
+      "mean_hours": 123.96711049892869
+    },
+    {
+      "opening_category": "Category 38",
+      "incidents": 37,
+      "measured": 35,
+      "mean_hours": 202.93619047619046
+    },
+    {
+      "opening_category": "Category 4",
+      "incidents": 6,
+      "measured": 6,
+      "mean_hours": 219.72777777777776
+    },
+    {
+      "opening_category": "Category 40",
+      "incidents": 686,
+      "measured": 664,
+      "mean_hours": 196.01814759036145
+    },
+    {
+      "opening_category": "Category 41",
+      "incidents": 36,
+      "measured": 36,
+      "mean_hours": 188.675
+    },
+    {
+      "opening_category": "Category 42",
+      "incidents": 3629,
+      "measured": 3209,
+      "mean_hours": 105.640344863405
+    },
+    {
+      "opening_category": "Category 43",
+      "incidents": 172,
+      "measured": 163,
+      "mean_hours": 160.2050102249489
+    },
+    {
+      "opening_category": "Category 44",
+      "incidents": 331,
+      "measured": 325,
+      "mean_hours": 152.1330769230769
+    },
+    {
+      "opening_category": "Category 45",
+      "incidents": 624,
+      "measured": 611,
+      "mean_hours": 543.886906710311
+    },
+    {
+      "opening_category": "Category 46",
+      "incidents": 2243,
+      "measured": 2167,
+      "mean_hours": 293.6234271650515
+    },
+    {
+      "opening_category": "Category 47",
+      "incidents": 6,
+      "measured": 6,
+      "mean_hours": 296.5611111111111
+    },
+    {
+      "opening_category": "Category 48",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 257.78333333333336
+    },
+    {
+      "opening_category": "Category 49",
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 434.21666666666664
+    },
+    {
+      "opening_category": "Category 5",
+      "incidents": 10,
+      "measured": 10,
+      "mean_hours": 0.17166666666666666
+    },
+    {
+      "opening_category": "Category 50",
+      "incidents": 23,
+      "measured": 14,
+      "mean_hours": 64.80357142857143
+    },
+    {
+      "opening_category": "Category 51",
+      "incidents": 545,
+      "measured": 544,
+      "mean_hours": 45.56332720588235
+    },
+    {
+      "opening_category": "Category 52",
+      "incidents": 5,
+      "measured": 5,
+      "mean_hours": 25.68333333333333
+    },
+    {
+      "opening_category": "Category 53",
+      "incidents": 2654,
+      "measured": 2563,
+      "mean_hours": 131.0492001560671
+    },
+    {
+      "opening_category": "Category 54",
+      "incidents": 29,
+      "measured": 29,
+      "mean_hours": 182.6373563218391
+    },
+    {
+      "opening_category": "Category 55",
+      "incidents": 99,
+      "measured": 99,
+      "mean_hours": 778.0850168350169
+    },
+    {
+      "opening_category": "Category 56",
+      "incidents": 35,
+      "measured": 35,
+      "mean_hours": 464.56714285714287
+    },
+    {
+      "opening_category": "Category 57",
+      "incidents": 916,
+      "measured": 906,
+      "mean_hours": 154.5795621780721
+    },
+    {
+      "opening_category": "Category 59",
+      "incidents": 6,
+      "measured": 5,
+      "mean_hours": 233.8
+    },
+    {
+      "opening_category": "Category 6",
+      "incidents": 2,
+      "measured": 2,
+      "mean_hours": 116.69166666666668
+    },
+    {
+      "opening_category": "Category 61",
+      "incidents": 804,
+      "measured": 802,
+      "mean_hours": 180.51832917705738
+    },
+    {
+      "opening_category": "Category 62",
+      "incidents": 4,
+      "measured": 4,
+      "mean_hours": 420.73333333333335
+    },
+    {
+      "opening_category": "Category 63",
+      "incidents": 11,
+      "measured": 11,
+      "mean_hours": 103.57121212121211
+    },
+    {
+      "opening_category": "Category 7",
+      "incidents": 31,
+      "measured": 31,
+      "mean_hours": 292.69354838709677
+    },
+    {
+      "opening_category": "Category 8",
+      "incidents": 52,
+      "measured": 52,
+      "mean_hours": 92.60416666666667
+    },
+    {
+      "opening_category": "Category 9",
+      "incidents": 1141,
+      "measured": 1107,
+      "mean_hours": 149.26565793435714
+    },
+    {
+      "opening_category": "Unknown",
+      "incidents": 45,
+      "measured": 45,
+      "mean_hours": 189.4774074074074
+    }
+  ],
+  "recorded_sla_distribution": [
+    {
+      "recorded_flag": 0,
+      "incidents": 9115
+    },
+    {
+      "recorded_flag": 1,
+      "incidents": 15803
+    }
+  ],
+  "recorded_sla_by_priority": [
+    {
+      "opening_priority": "1 - Critical",
+      "recorded_flag": 0,
+      "incidents": 149
+    },
+    {
+      "opening_priority": "1 - Critical",
+      "recorded_flag": 1,
+      "incidents": 36
+    },
+    {
+      "opening_priority": "2 - High",
+      "recorded_flag": 0,
+      "incidents": 302
+    },
+    {
+      "opening_priority": "2 - High",
+      "recorded_flag": 1,
+      "incidents": 9
+    },
+    {
+      "opening_priority": "3 - Moderate",
+      "recorded_flag": 0,
+      "incidents": 8555
+    },
+    {
+      "opening_priority": "3 - Moderate",
+      "recorded_flag": 1,
+      "incidents": 15121
+    },
+    {
+      "opening_priority": "4 - Low",
+      "recorded_flag": 0,
+      "incidents": 109
+    },
+    {
+      "opening_priority": "4 - Low",
+      "recorded_flag": 1,
+      "incidents": 631
+    },
+    {
+      "opening_priority": "Unknown",
+      "recorded_flag": 1,
+      "incidents": 6
+    }
+  ],
+  "recorded_sla_by_opening_group": [
+    {
+      "opening_group": "Group 10",
+      "recorded_flag": 0,
+      "incidents": 243
+    },
+    {
+      "opening_group": "Group 10",
+      "recorded_flag": 1,
+      "incidents": 81
+    },
+    {
+      "opening_group": "Group 12",
+      "recorded_flag": 0,
+      "incidents": 68
+    },
+    {
+      "opening_group": "Group 12",
+      "recorded_flag": 1,
+      "incidents": 23
+    },
+    {
+      "opening_group": "Group 13",
+      "recorded_flag": 1,
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 14",
+      "recorded_flag": 0,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 15",
+      "recorded_flag": 0,
+      "incidents": 29
+    },
+    {
+      "opening_group": "Group 15",
+      "recorded_flag": 1,
+      "incidents": 8
+    },
+    {
+      "opening_group": "Group 17",
+      "recorded_flag": 0,
+      "incidents": 6
+    },
+    {
+      "opening_group": "Group 19",
+      "recorded_flag": 0,
+      "incidents": 12
+    },
+    {
+      "opening_group": "Group 19",
+      "recorded_flag": 1,
+      "incidents": 64
+    },
+    {
+      "opening_group": "Group 2",
+      "recorded_flag": 1,
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 20",
+      "recorded_flag": 0,
+      "incidents": 685
+    },
+    {
+      "opening_group": "Group 20",
+      "recorded_flag": 1,
+      "incidents": 682
+    },
+    {
+      "opening_group": "Group 21",
+      "recorded_flag": 0,
+      "incidents": 22
+    },
+    {
+      "opening_group": "Group 21",
+      "recorded_flag": 1,
+      "incidents": 13
+    },
+    {
+      "opening_group": "Group 22",
+      "recorded_flag": 0,
+      "incidents": 148
+    },
+    {
+      "opening_group": "Group 22",
+      "recorded_flag": 1,
+      "incidents": 143
+    },
+    {
+      "opening_group": "Group 23",
+      "recorded_flag": 0,
+      "incidents": 66
+    },
+    {
+      "opening_group": "Group 23",
+      "recorded_flag": 1,
+      "incidents": 207
+    },
+    {
+      "opening_group": "Group 24",
+      "recorded_flag": 0,
+      "incidents": 203
+    },
+    {
+      "opening_group": "Group 24",
+      "recorded_flag": 1,
+      "incidents": 495
+    },
+    {
+      "opening_group": "Group 25",
+      "recorded_flag": 0,
+      "incidents": 402
+    },
+    {
+      "opening_group": "Group 25",
+      "recorded_flag": 1,
+      "incidents": 362
+    },
+    {
+      "opening_group": "Group 26",
+      "recorded_flag": 0,
+      "incidents": 6
+    },
+    {
+      "opening_group": "Group 26",
+      "recorded_flag": 1,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 27",
+      "recorded_flag": 0,
+      "incidents": 116
+    },
+    {
+      "opening_group": "Group 27",
+      "recorded_flag": 1,
+      "incidents": 181
+    },
+    {
+      "opening_group": "Group 28",
+      "recorded_flag": 0,
+      "incidents": 157
+    },
+    {
+      "opening_group": "Group 28",
+      "recorded_flag": 1,
+      "incidents": 147
+    },
+    {
+      "opening_group": "Group 29",
+      "recorded_flag": 0,
+      "incidents": 145
+    },
+    {
+      "opening_group": "Group 29",
+      "recorded_flag": 1,
+      "incidents": 98
+    },
+    {
+      "opening_group": "Group 3",
+      "recorded_flag": 0,
+      "incidents": 60
+    },
+    {
+      "opening_group": "Group 3",
+      "recorded_flag": 1,
+      "incidents": 33
+    },
+    {
+      "opening_group": "Group 30",
+      "recorded_flag": 0,
+      "incidents": 47
+    },
+    {
+      "opening_group": "Group 30",
+      "recorded_flag": 1,
+      "incidents": 86
+    },
+    {
+      "opening_group": "Group 31",
+      "recorded_flag": 0,
+      "incidents": 110
+    },
+    {
+      "opening_group": "Group 31",
+      "recorded_flag": 1,
+      "incidents": 47
+    },
+    {
+      "opening_group": "Group 32",
+      "recorded_flag": 1,
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 33",
+      "recorded_flag": 0,
+      "incidents": 101
+    },
+    {
+      "opening_group": "Group 33",
+      "recorded_flag": 1,
+      "incidents": 55
+    },
+    {
+      "opening_group": "Group 34",
+      "recorded_flag": 0,
+      "incidents": 21
+    },
+    {
+      "opening_group": "Group 34",
+      "recorded_flag": 1,
+      "incidents": 32
+    },
+    {
+      "opening_group": "Group 35",
+      "recorded_flag": 0,
+      "incidents": 12
+    },
+    {
+      "opening_group": "Group 35",
+      "recorded_flag": 1,
+      "incidents": 5
+    },
+    {
+      "opening_group": "Group 36",
+      "recorded_flag": 1,
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 37",
+      "recorded_flag": 0,
+      "incidents": 84
+    },
+    {
+      "opening_group": "Group 37",
+      "recorded_flag": 1,
+      "incidents": 37
+    },
+    {
+      "opening_group": "Group 39",
+      "recorded_flag": 0,
+      "incidents": 178
+    },
+    {
+      "opening_group": "Group 39",
+      "recorded_flag": 1,
+      "incidents": 197
+    },
+    {
+      "opening_group": "Group 41",
+      "recorded_flag": 1,
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 43",
+      "recorded_flag": 0,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 43",
+      "recorded_flag": 1,
+      "incidents": 2
+    },
+    {
+      "opening_group": "Group 44",
+      "recorded_flag": 0,
+      "incidents": 2
+    },
+    {
+      "opening_group": "Group 44",
+      "recorded_flag": 1,
+      "incidents": 13
+    },
+    {
+      "opening_group": "Group 45",
+      "recorded_flag": 0,
+      "incidents": 3
+    },
+    {
+      "opening_group": "Group 45",
+      "recorded_flag": 1,
+      "incidents": 6
+    },
+    {
+      "opening_group": "Group 46",
+      "recorded_flag": 0,
+      "incidents": 34
+    },
+    {
+      "opening_group": "Group 46",
+      "recorded_flag": 1,
+      "incidents": 90
+    },
+    {
+      "opening_group": "Group 47",
+      "recorded_flag": 0,
+      "incidents": 12
+    },
+    {
+      "opening_group": "Group 47",
+      "recorded_flag": 1,
+      "incidents": 19
+    },
+    {
+      "opening_group": "Group 48",
+      "recorded_flag": 0,
+      "incidents": 32
+    },
+    {
+      "opening_group": "Group 48",
+      "recorded_flag": 1,
+      "incidents": 60
+    },
+    {
+      "opening_group": "Group 49",
+      "recorded_flag": 0,
+      "incidents": 17
+    },
+    {
+      "opening_group": "Group 49",
+      "recorded_flag": 1,
+      "incidents": 61
+    },
+    {
+      "opening_group": "Group 5",
+      "recorded_flag": 0,
+      "incidents": 141
+    },
+    {
+      "opening_group": "Group 5",
+      "recorded_flag": 1,
+      "incidents": 153
+    },
+    {
+      "opening_group": "Group 50",
+      "recorded_flag": 0,
+      "incidents": 22
+    },
+    {
+      "opening_group": "Group 50",
+      "recorded_flag": 1,
+      "incidents": 27
+    },
+    {
+      "opening_group": "Group 51",
+      "recorded_flag": 0,
+      "incidents": 53
+    },
+    {
+      "opening_group": "Group 51",
+      "recorded_flag": 1,
+      "incidents": 73
+    },
+    {
+      "opening_group": "Group 53",
+      "recorded_flag": 0,
+      "incidents": 27
+    },
+    {
+      "opening_group": "Group 53",
+      "recorded_flag": 1,
+      "incidents": 34
+    },
+    {
+      "opening_group": "Group 54",
+      "recorded_flag": 0,
+      "incidents": 83
+    },
+    {
+      "opening_group": "Group 54",
+      "recorded_flag": 1,
+      "incidents": 81
+    },
+    {
+      "opening_group": "Group 55",
+      "recorded_flag": 0,
+      "incidents": 210
+    },
+    {
+      "opening_group": "Group 55",
+      "recorded_flag": 1,
+      "incidents": 206
+    },
+    {
+      "opening_group": "Group 56",
+      "recorded_flag": 0,
+      "incidents": 45
+    },
+    {
+      "opening_group": "Group 56",
+      "recorded_flag": 1,
+      "incidents": 68
+    },
+    {
+      "opening_group": "Group 57",
+      "recorded_flag": 0,
+      "incidents": 199
+    },
+    {
+      "opening_group": "Group 57",
+      "recorded_flag": 1,
+      "incidents": 142
+    },
+    {
+      "opening_group": "Group 58",
+      "recorded_flag": 0,
+      "incidents": 58
+    },
+    {
+      "opening_group": "Group 58",
+      "recorded_flag": 1,
+      "incidents": 96
+    },
+    {
+      "opening_group": "Group 59",
+      "recorded_flag": 0,
+      "incidents": 5
+    },
+    {
+      "opening_group": "Group 59",
+      "recorded_flag": 1,
+      "incidents": 8
+    },
+    {
+      "opening_group": "Group 6",
+      "recorded_flag": 0,
+      "incidents": 85
+    },
+    {
+      "opening_group": "Group 6",
+      "recorded_flag": 1,
+      "incidents": 66
+    },
+    {
+      "opening_group": "Group 60",
+      "recorded_flag": 1,
+      "incidents": 3
+    },
+    {
+      "opening_group": "Group 61",
+      "recorded_flag": 0,
+      "incidents": 6
+    },
+    {
+      "opening_group": "Group 61",
+      "recorded_flag": 1,
+      "incidents": 2
+    },
+    {
+      "opening_group": "Group 62",
+      "recorded_flag": 0,
+      "incidents": 5
+    },
+    {
+      "opening_group": "Group 62",
+      "recorded_flag": 1,
+      "incidents": 5
+    },
+    {
+      "opening_group": "Group 63",
+      "recorded_flag": 0,
+      "incidents": 2
+    },
+    {
+      "opening_group": "Group 64",
+      "recorded_flag": 0,
+      "incidents": 71
+    },
+    {
+      "opening_group": "Group 64",
+      "recorded_flag": 1,
+      "incidents": 551
+    },
+    {
+      "opening_group": "Group 65",
+      "recorded_flag": 0,
+      "incidents": 235
+    },
+    {
+      "opening_group": "Group 65",
+      "recorded_flag": 1,
+      "incidents": 266
+    },
+    {
+      "opening_group": "Group 66",
+      "recorded_flag": 0,
+      "incidents": 231
+    },
+    {
+      "opening_group": "Group 66",
+      "recorded_flag": 1,
+      "incidents": 157
+    },
+    {
+      "opening_group": "Group 67",
+      "recorded_flag": 0,
+      "incidents": 23
+    },
+    {
+      "opening_group": "Group 67",
+      "recorded_flag": 1,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 68",
+      "recorded_flag": 0,
+      "incidents": 18
+    },
+    {
+      "opening_group": "Group 68",
+      "recorded_flag": 1,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 69",
+      "recorded_flag": 0,
+      "incidents": 53
+    },
+    {
+      "opening_group": "Group 69",
+      "recorded_flag": 1,
+      "incidents": 67
+    },
+    {
+      "opening_group": "Group 70",
+      "recorded_flag": 0,
+      "incidents": 3216
+    },
+    {
+      "opening_group": "Group 70",
+      "recorded_flag": 1,
+      "incidents": 9572
+    },
+    {
+      "opening_group": "Group 72",
+      "recorded_flag": 0,
+      "incidents": 92
+    },
+    {
+      "opening_group": "Group 72",
+      "recorded_flag": 1,
+      "incidents": 55
+    },
+    {
+      "opening_group": "Group 73",
+      "recorded_flag": 0,
+      "incidents": 109
+    },
+    {
+      "opening_group": "Group 73",
+      "recorded_flag": 1,
+      "incidents": 222
+    },
+    {
+      "opening_group": "Group 74",
+      "recorded_flag": 0,
+      "incidents": 44
+    },
+    {
+      "opening_group": "Group 74",
+      "recorded_flag": 1,
+      "incidents": 29
+    },
+    {
+      "opening_group": "Group 75",
+      "recorded_flag": 0,
+      "incidents": 51
+    },
+    {
+      "opening_group": "Group 75",
+      "recorded_flag": 1,
+      "incidents": 12
+    },
+    {
+      "opening_group": "Group 76",
+      "recorded_flag": 0,
+      "incidents": 164
+    },
+    {
+      "opening_group": "Group 76",
+      "recorded_flag": 1,
+      "incidents": 134
+    },
+    {
+      "opening_group": "Group 77",
+      "recorded_flag": 0,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 77",
+      "recorded_flag": 1,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 78",
+      "recorded_flag": 0,
+      "incidents": 10
+    },
+    {
+      "opening_group": "Group 78",
+      "recorded_flag": 1,
+      "incidents": 1
+    },
+    {
+      "opening_group": "Group 80",
+      "recorded_flag": 0,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 80",
+      "recorded_flag": 1,
+      "incidents": 4
+    },
+    {
+      "opening_group": "Group 81",
+      "recorded_flag": 0,
+      "incidents": 22
+    },
+    {
+      "opening_group": "Group 81",
+      "recorded_flag": 1,
+      "incidents": 8
+    },
+    {
+      "opening_group": "Group 82",
+      "recorded_flag": 0,
+      "incidents": 12
+    },
+    {
+      "opening_group": "Group 82",
+      "recorded_flag": 1,
+      "incidents": 23
+    },
+    {
+      "opening_group": "Group 9",
+      "recorded_flag": 0,
+      "incidents": 303
+    },
+    {
+      "opening_group": "Group 9",
+      "recorded_flag": 1,
+      "incidents": 41
+    },
+    {
+      "opening_group": "Unknown",
+      "recorded_flag": 0,
+      "incidents": 483
+    },
+    {
+      "opening_group": "Unknown",
+      "recorded_flag": 1,
+      "incidents": 429
+    }
+  ],
+  "reassignment_frequency": [
+    {
+      "reassignments": 0,
+      "incidents": 13549
+    },
+    {
+      "reassignments": 1,
+      "incidents": 6238
+    },
+    {
+      "reassignments": 2,
+      "incidents": 2283
+    },
+    {
+      "reassignments": 3,
+      "incidents": 1234
+    },
+    {
+      "reassignments": 4,
+      "incidents": 695
+    },
+    {
+      "reassignments": 5,
+      "incidents": 381
+    },
+    {
+      "reassignments": 6,
+      "incidents": 183
+    },
+    {
+      "reassignments": 7,
+      "incidents": 143
+    },
+    {
+      "reassignments": 8,
+      "incidents": 70
+    },
+    {
+      "reassignments": 9,
+      "incidents": 52
+    },
+    {
+      "reassignments": 10,
+      "incidents": 31
+    },
+    {
+      "reassignments": 11,
+      "incidents": 18
+    },
+    {
+      "reassignments": 12,
+      "incidents": 17
+    },
+    {
+      "reassignments": 13,
+      "incidents": 7
+    },
+    {
+      "reassignments": 14,
+      "incidents": 5
+    },
+    {
+      "reassignments": 15,
+      "incidents": 3
+    },
+    {
+      "reassignments": 16,
+      "incidents": 1
+    },
+    {
+      "reassignments": 17,
+      "incidents": 1
+    },
+    {
+      "reassignments": 18,
+      "incidents": 2
+    },
+    {
+      "reassignments": 20,
+      "incidents": 3
+    },
+    {
+      "reassignments": 22,
+      "incidents": 1
+    },
+    {
+      "reassignments": 27,
+      "incidents": 1
+    }
+  ],
+  "reopen_frequency": [
+    {
+      "reopens": 0,
+      "incidents": 24643
+    },
+    {
+      "reopens": 1,
+      "incidents": 245
+    },
+    {
+      "reopens": 2,
+      "incidents": 19
+    },
+    {
+      "reopens": 3,
+      "incidents": 4
+    },
+    {
+      "reopens": 4,
+      "incidents": 4
+    },
+    {
+      "reopens": 6,
+      "incidents": 2
+    },
+    {
+      "reopens": 8,
+      "incidents": 1
+    }
+  ],
+  "high_volume_opening_groups": [
+    {
+      "opening_group": "Group 70",
+      "incidents": 12788
+    },
+    {
+      "opening_group": "Group 20",
+      "incidents": 1367
+    },
+    {
+      "opening_group": "Group 25",
+      "incidents": 764
+    },
+    {
+      "opening_group": "Group 24",
+      "incidents": 698
+    },
+    {
+      "opening_group": "Group 64",
+      "incidents": 622
+    },
+    {
+      "opening_group": "Group 65",
+      "incidents": 501
+    }
+  ],
+  "peak_reporting_hours": [
+    {
+      "hour": 9,
+      "incidents": 3014
+    },
+    {
+      "hour": 10,
+      "incidents": 2893
+    },
+    {
+      "hour": 8,
+      "incidents": 2547
+    },
+    {
+      "hour": 11,
+      "incidents": 2469
+    },
+    {
+      "hour": 14,
+      "incidents": 2255
+    },
+    {
+      "hour": 15,
+      "incidents": 2131
+    },
+    {
+      "hour": 16,
+      "incidents": 1867
+    },
+    {
+      "hour": 13,
+      "incidents": 1645
+    },
+    {
+      "hour": 12,
+      "incidents": 1342
+    },
+    {
+      "hour": 17,
+      "incidents": 1075
+    },
+    {
+      "hour": 7,
+      "incidents": 573
+    },
+    {
+      "hour": 18,
+      "incidents": 466
+    },
+    {
+      "hour": 21,
+      "incidents": 359
+    },
+    {
+      "hour": 6,
+      "incidents": 320
+    },
+    {
+      "hour": 19,
+      "incidents": 296
+    },
+    {
+      "hour": 0,
+      "incidents": 269
+    },
+    {
+      "hour": 22,
+      "incidents": 245
+    },
+    {
+      "hour": 20,
+      "incidents": 226
+    },
+    {
+      "hour": 1,
+      "incidents": 222
+    },
+    {
+      "hour": 23,
+      "incidents": 172
+    },
+    {
+      "hour": 2,
+      "incidents": 149
+    },
+    {
+      "hour": 5,
+      "incidents": 132
+    },
+    {
+      "hour": 4,
+      "incidents": 128
+    },
+    {
+      "hour": 3,
+      "incidents": 123
+    }
+  ],
+  "recurring_categories": [
+    {
+      "opening_category": "Category 42",
+      "incidents": 3629,
+      "volume_rank": 1
+    },
+    {
+      "opening_category": "Category 26",
+      "incidents": 3268,
+      "volume_rank": 2
+    },
+    {
+      "opening_category": "Category 53",
+      "incidents": 2654,
+      "volume_rank": 3
+    },
+    {
+      "opening_category": "Category 46",
+      "incidents": 2243,
+      "volume_rank": 4
+    },
+    {
+      "opening_category": "Category 32",
+      "incidents": 1493,
+      "volume_rank": 5
+    },
+    {
+      "opening_category": "Category 9",
+      "incidents": 1141,
+      "volume_rank": 6
+    },
+    {
+      "opening_category": "Category 37",
+      "incidents": 1135,
+      "volume_rank": 7
+    },
+    {
+      "opening_category": "Category 23",
+      "incidents": 1071,
+      "volume_rank": 8
+    },
+    {
+      "opening_category": "Category 20",
+      "incidents": 1067,
+      "volume_rank": 9
+    },
+    {
+      "opening_category": "Category 57",
+      "incidents": 916,
+      "volume_rank": 10
+    }
+  ],
+  "reassignments_and_duration": [
+    {
+      "reassignments": 0,
+      "incidents": 13549,
+      "measured": 12003,
+      "mean_hours": 94.983898469827
+    },
+    {
+      "reassignments": 1,
+      "incidents": 6238,
+      "measured": 6228,
+      "mean_hours": 173.31584510811388
+    },
+    {
+      "reassignments": 2,
+      "incidents": 2283,
+      "measured": 2283,
+      "mean_hours": 315.6270258431888
+    },
+    {
+      "reassignments": 3,
+      "incidents": 1234,
+      "measured": 1234,
+      "mean_hours": 372.6025391680173
+    },
+    {
+      "reassignments": 4,
+      "incidents": 695,
+      "measured": 695,
+      "mean_hours": 418.61328537170266
+    },
+    {
+      "reassignments": 5,
+      "incidents": 381,
+      "measured": 381,
+      "mean_hours": 449.42554680664915
+    },
+    {
+      "reassignments": 6,
+      "incidents": 183,
+      "measured": 183,
+      "mean_hours": 580.1066484517304
+    },
+    {
+      "reassignments": 7,
+      "incidents": 143,
+      "measured": 143,
+      "mean_hours": 485.91503496503503
+    },
+    {
+      "reassignments": 8,
+      "incidents": 70,
+      "measured": 70,
+      "mean_hours": 521.4909523809524
+    },
+    {
+      "reassignments": 9,
+      "incidents": 52,
+      "measured": 52,
+      "mean_hours": 644.9820512820513
+    },
+    {
+      "reassignments": 10,
+      "incidents": 31,
+      "measured": 31,
+      "mean_hours": 558.9279569892473
+    },
+    {
+      "reassignments": 11,
+      "incidents": 18,
+      "measured": 18,
+      "mean_hours": 495.27037037037036
+    },
+    {
+      "reassignments": 12,
+      "incidents": 17,
+      "measured": 17,
+      "mean_hours": 694.9147058823529
+    },
+    {
+      "reassignments": 13,
+      "incidents": 7,
+      "measured": 7,
+      "mean_hours": 503.8047619047619
+    },
+    {
+      "reassignments": 14,
+      "incidents": 5,
+      "measured": 5,
+      "mean_hours": 886.0733333333334
+    },
+    {
+      "reassignments": 15,
+      "incidents": 3,
+      "measured": 3,
+      "mean_hours": 459.99444444444447
+    },
+    {
+      "reassignments": 16,
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 549.2833333333333
+    },
+    {
+      "reassignments": 17,
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 239.13333333333333
+    },
+    {
+      "reassignments": 18,
+      "incidents": 2,
+      "measured": 2,
+      "mean_hours": 1610.2166666666667
+    },
+    {
+      "reassignments": 20,
+      "incidents": 3,
+      "measured": 3,
+      "mean_hours": 473.2944444444445
+    },
+    {
+      "reassignments": 22,
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 722.3833333333333
+    },
+    {
+      "reassignments": 27,
+      "incidents": 1,
+      "measured": 1,
+      "mean_hours": 1174.2
+    }
+  ],
+  "rolling_weekly_intake": [
+    {
+      "day": "2016-02-29",
+      "incidents": 207,
+      "seven_day_mean": null
+    },
+    {
+      "day": "2016-03-01",
+      "incidents": 315,
+      "seven_day_mean": null
+    },
+    {
+      "day": "2016-03-02",
+      "incidents": 465,
+      "seven_day_mean": null
+    },
+    {
+      "day": "2016-03-03",
+      "incidents": 392,
+      "seven_day_mean": null
+    },
+    {
+      "day": "2016-03-04",
+      "incidents": 388,
+      "seven_day_mean": null
+    },
+    {
+      "day": "2016-03-05",
+      "incidents": 35,
+      "seven_day_mean": null
+    },
+    {
+      "day": "2016-03-06",
+      "incidents": 56,
+      "seven_day_mean": 265.42857142857144
+    },
+    {
+      "day": "2016-03-07",
+      "incidents": 607,
+      "seven_day_mean": 322.57142857142856
+    },
+    {
+      "day": "2016-03-08",
+      "incidents": 434,
+      "seven_day_mean": 339.57142857142856
+    },
+    {
+      "day": "2016-03-09",
+      "incidents": 340,
+      "seven_day_mean": 321.7142857142857
+    },
+    {
+      "day": "2016-03-10",
+      "incidents": 312,
+      "seven_day_mean": 310.2857142857143
+    },
+    {
+      "day": "2016-03-11",
+      "incidents": 329,
+      "seven_day_mean": 301.85714285714283
+    },
+    {
+      "day": "2016-03-12",
+      "incidents": 29,
+      "seven_day_mean": 301.0
+    },
+    {
+      "day": "2016-03-13",
+      "incidents": 22,
+      "seven_day_mean": 296.14285714285717
+    },
+    {
+      "day": "2016-03-14",
+      "incidents": 459,
+      "seven_day_mean": 275.0
+    },
+    {
+      "day": "2016-03-15",
+      "incidents": 382,
+      "seven_day_mean": 267.57142857142856
+    },
+    {
+      "day": "2016-03-16",
+      "incidents": 372,
+      "seven_day_mean": 272.14285714285717
+    },
+    {
+      "day": "2016-03-17",
+      "incidents": 334,
+      "seven_day_mean": 275.2857142857143
+    },
+    {
+      "day": "2016-03-18",
+      "incidents": 334,
+      "seven_day_mean": 276.0
+    },
+    {
+      "day": "2016-03-19",
+      "incidents": 44,
+      "seven_day_mean": 278.14285714285717
+    },
+    {
+      "day": "2016-03-20",
+      "incidents": 50,
+      "seven_day_mean": 282.14285714285717
+    },
+    {
+      "day": "2016-03-21",
+      "incidents": 438,
+      "seven_day_mean": 279.14285714285717
+    },
+    {
+      "day": "2016-03-22",
+      "incidents": 325,
+      "seven_day_mean": 271.0
+    },
+    {
+      "day": "2016-03-23",
+      "incidents": 364,
+      "seven_day_mean": 269.85714285714283
+    },
+    {
+      "day": "2016-03-24",
+      "incidents": 379,
+      "seven_day_mean": 276.2857142857143
+    },
+    {
+      "day": "2016-03-25",
+      "incidents": 55,
+      "seven_day_mean": 236.42857142857142
+    },
+    {
+      "day": "2016-03-26",
+      "incidents": 73,
+      "seven_day_mean": 240.57142857142858
+    },
+    {
+      "day": "2016-03-27",
+      "incidents": 52,
+      "seven_day_mean": 240.85714285714286
+    },
+    {
+      "day": "2016-03-28",
+      "incidents": 497,
+      "seven_day_mean": 249.28571428571428
+    },
+    {
+      "day": "2016-03-29",
+      "incidents": 376,
+      "seven_day_mean": 256.57142857142856
+    },
+    {
+      "day": "2016-03-30",
+      "incidents": 372,
+      "seven_day_mean": 257.7142857142857
+    },
+    {
+      "day": "2016-03-31",
+      "incidents": 365,
+      "seven_day_mean": 255.71428571428572
+    },
+    {
+      "day": "2016-04-01",
+      "incidents": 444,
+      "seven_day_mean": 311.2857142857143
+    },
+    {
+      "day": "2016-04-02",
+      "incidents": 64,
+      "seven_day_mean": 310.0
+    },
+    {
+      "day": "2016-04-03",
+      "incidents": 56,
+      "seven_day_mean": 310.57142857142856
+    },
+    {
+      "day": "2016-04-04",
+      "incidents": 456,
+      "seven_day_mean": 304.7142857142857
+    },
+    {
+      "day": "2016-04-05",
+      "incidents": 406,
+      "seven_day_mean": 309.0
+    },
+    {
+      "day": "2016-04-06",
+      "incidents": 373,
+      "seven_day_mean": 309.14285714285717
+    },
+    {
+      "day": "2016-04-07",
+      "incidents": 357,
+      "seven_day_mean": 308.0
+    },
+    {
+      "day": "2016-04-08",
+      "incidents": 338,
+      "seven_day_mean": 292.85714285714283
+    },
+    {
+      "day": "2016-04-09",
+      "incidents": 39,
+      "seven_day_mean": 289.2857142857143
+    },
+    {
+      "day": "2016-04-10",
+      "incidents": 39,
+      "seven_day_mean": 286.85714285714283
+    },
+    {
+      "day": "2016-04-11",
+      "incidents": 383,
+      "seven_day_mean": 276.42857142857144
+    },
+    {
+      "day": "2016-04-12",
+      "incidents": 397,
+      "seven_day_mean": 275.14285714285717
+    },
+    {
+      "day": "2016-04-13",
+      "incidents": 377,
+      "seven_day_mean": 275.7142857142857
+    },
+    {
+      "day": "2016-04-14",
+      "incidents": 371,
+      "seven_day_mean": 277.7142857142857
+    },
+    {
+      "day": "2016-04-15",
+      "incidents": 396,
+      "seven_day_mean": 286.0
+    },
+    {
+      "day": "2016-04-16",
+      "incidents": 42,
+      "seven_day_mean": 286.42857142857144
+    },
+    {
+      "day": "2016-04-17",
+      "incidents": 29,
+      "seven_day_mean": 285.0
+    },
+    {
+      "day": "2016-04-18",
+      "incidents": 424,
+      "seven_day_mean": 290.85714285714283
+    },
+    {
+      "day": "2016-04-19",
+      "incidents": 328,
+      "seven_day_mean": 281.0
+    },
+    {
+      "day": "2016-04-20",
+      "incidents": 434,
+      "seven_day_mean": 289.14285714285717
+    },
+    {
+      "day": "2016-04-21",
+      "incidents": 43,
+      "seven_day_mean": 242.28571428571428
+    },
+    {
+      "day": "2016-04-22",
+      "incidents": 100,
+      "seven_day_mean": 200.0
+    },
+    {
+      "day": "2016-04-23",
+      "incidents": 51,
+      "seven_day_mean": 201.28571428571428
+    },
+    {
+      "day": "2016-04-24",
+      "incidents": 21,
+      "seven_day_mean": 200.14285714285714
+    },
+    {
+      "day": "2016-04-25",
+      "incidents": 445,
+      "seven_day_mean": 203.14285714285714
+    },
+    {
+      "day": "2016-04-26",
+      "incidents": 333,
+      "seven_day_mean": 203.85714285714286
+    },
+    {
+      "day": "2016-04-27",
+      "incidents": 361,
+      "seven_day_mean": 193.42857142857142
+    },
+    {
+      "day": "2016-04-28",
+      "incidents": 401,
+      "seven_day_mean": 244.57142857142858
+    },
+    {
+      "day": "2016-04-29",
+      "incidents": 363,
+      "seven_day_mean": 282.14285714285717
+    },
+    {
+      "day": "2016-04-30",
+      "incidents": 63,
+      "seven_day_mean": 283.85714285714283
+    },
+    {
+      "day": "2016-05-01",
+      "incidents": 80,
+      "seven_day_mean": 292.2857142857143
+    },
+    {
+      "day": "2016-05-02",
+      "incidents": 478,
+      "seven_day_mean": 297.0
+    },
+    {
+      "day": "2016-05-03",
+      "incidents": 353,
+      "seven_day_mean": 299.85714285714283
+    },
+    {
+      "day": "2016-05-04",
+      "incidents": 368,
+      "seven_day_mean": 300.85714285714283
+    },
+    {
+      "day": "2016-05-05",
+      "incidents": 403,
+      "seven_day_mean": 301.14285714285717
+    },
+    {
+      "day": "2016-05-06",
+      "incidents": 350,
+      "seven_day_mean": 299.2857142857143
+    },
+    {
+      "day": "2016-05-07",
+      "incidents": 70,
+      "seven_day_mean": 300.2857142857143
+    },
+    {
+      "day": "2016-05-08",
+      "incidents": 42,
+      "seven_day_mean": 294.85714285714283
+    },
+    {
+      "day": "2016-05-09",
+      "incidents": 345,
+      "seven_day_mean": 275.85714285714283
+    },
+    {
+      "day": "2016-05-10",
+      "incidents": 308,
+      "seven_day_mean": 269.42857142857144
+    },
+    {
+      "day": "2016-05-11",
+      "incidents": 359,
+      "seven_day_mean": 268.14285714285717
+    },
+    {
+      "day": "2016-05-12",
+      "incidents": 335,
+      "seven_day_mean": 258.42857142857144
+    },
+    {
+      "day": "2016-05-13",
+      "incidents": 302,
+      "seven_day_mean": 251.57142857142858
+    },
+    {
+      "day": "2016-05-14",
+      "incidents": 45,
+      "seven_day_mean": 248.0
+    },
+    {
+      "day": "2016-05-15",
+      "incidents": 42,
+      "seven_day_mean": 248.0
+    },
+    {
+      "day": "2016-05-16",
+      "incidents": 399,
+      "seven_day_mean": 255.71428571428572
+    },
+    {
+      "day": "2016-05-17",
+      "incidents": 363,
+      "seven_day_mean": 263.57142857142856
+    },
+    {
+      "day": "2016-05-18",
+      "incidents": 353,
+      "seven_day_mean": 262.7142857142857
+    },
+    {
+      "day": "2016-05-19",
+      "incidents": 284,
+      "seven_day_mean": 255.42857142857142
+    },
+    {
+      "day": "2016-05-20",
+      "incidents": 312,
+      "seven_day_mean": 256.85714285714283
+    },
+    {
+      "day": "2016-05-21",
+      "incidents": 40,
+      "seven_day_mean": 256.14285714285717
+    },
+    {
+      "day": "2016-05-22",
+      "incidents": 28,
+      "seven_day_mean": 254.14285714285714
+    },
+    {
+      "day": "2016-05-23",
+      "incidents": 386,
+      "seven_day_mean": 252.28571428571428
+    },
+    {
+      "day": "2016-05-24",
+      "incidents": 271,
+      "seven_day_mean": 239.14285714285714
+    },
+    {
+      "day": "2016-05-25",
+      "incidents": 287,
+      "seven_day_mean": 229.71428571428572
+    },
+    {
+      "day": "2016-05-26",
+      "incidents": 73,
+      "seven_day_mean": 199.57142857142858
+    },
+    {
+      "day": "2016-05-27",
+      "incidents": 81,
+      "seven_day_mean": 166.57142857142858
+    },
+    {
+      "day": "2016-05-28",
+      "incidents": 41,
+      "seven_day_mean": 166.71428571428572
+    },
+    {
+      "day": "2016-05-29",
+      "incidents": 38,
+      "seven_day_mean": 168.14285714285714
+    },
+    {
+      "day": "2016-05-30",
+      "incidents": 372,
+      "seven_day_mean": 166.14285714285714
+    },
+    {
+      "day": "2016-05-31",
+      "incidents": 300,
+      "seven_day_mean": 170.28571428571428
+    },
+    {
+      "day": "2016-06-01",
+      "incidents": 0,
+      "seven_day_mean": 129.28571428571428
+    },
+    {
+      "day": "2016-06-02",
+      "incidents": 1,
+      "seven_day_mean": 119.0
+    },
+    {
+      "day": "2016-06-03",
+      "incidents": 0,
+      "seven_day_mean": 107.42857142857143
+    },
+    {
+      "day": "2016-06-04",
+      "incidents": 0,
+      "seven_day_mean": 101.57142857142857
+    },
+    {
+      "day": "2016-06-05",
+      "incidents": 0,
+      "seven_day_mean": 96.14285714285714
+    },
+    {
+      "day": "2016-06-06",
+      "incidents": 0,
+      "seven_day_mean": 43.0
+    },
+    {
+      "day": "2016-06-07",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-08",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-09",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-06-10",
+      "incidents": 1,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-11",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-12",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-13",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-14",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-15",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-16",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-17",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-06-18",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-06-19",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-06-20",
+      "incidents": 1,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-21",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-22",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-06-23",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-06-24",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-06-25",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-06-26",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-06-27",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-06-28",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-06-29",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-06-30",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-07-01",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-07-02",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-07-03",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-07-04",
+      "incidents": 2,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-07-05",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-07-06",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-07",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-08",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-09",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-10",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-11",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-07-12",
+      "incidents": 2,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-13",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-07-14",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-15",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-16",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-17",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-18",
+      "incidents": 2,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-07-19",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-20",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-21",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-22",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-23",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-24",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-07-25",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-07-26",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-07-27",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-07-28",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-07-29",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-07-30",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-07-31",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-01",
+      "incidents": 3,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-08-02",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-08-03",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-08-04",
+      "incidents": 1,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-08-05",
+      "incidents": 1,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-08-06",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-08-07",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-08-08",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-08-09",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-08-10",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-08-11",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-08-12",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-08-13",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-08-14",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-08-15",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-08-16",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-08-17",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-18",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-08-19",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-08-20",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-08-21",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-08-22",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-23",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-24",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-25",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-26",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-08-27",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-08-28",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-08-29",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-08-30",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-08-31",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-09-01",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-09-02",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-09-03",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-09-04",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-09-05",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-09-06",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-09-07",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-08",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-09",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-10",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-11",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-12",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-13",
+      "incidents": 0,
+      "seven_day_mean": 0.0
+    },
+    {
+      "day": "2016-09-14",
+      "incidents": 1,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-09-15",
+      "incidents": 2,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-09-16",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-09-17",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-09-18",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-09-19",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-09-20",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-09-21",
+      "incidents": 2,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-09-22",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-09-23",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-09-24",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-09-25",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-09-26",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-09-27",
+      "incidents": 3,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-09-28",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-09-29",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-09-30",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-01",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-02",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-03",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-04",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-10-05",
+      "incidents": 2,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-06",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-07",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-08",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-09",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-10",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-11",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-12",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-10-13",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-10-14",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-15",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-16",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-17",
+      "incidents": 1,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-10-18",
+      "incidents": 3,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-10-19",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-10-20",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-21",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-22",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-23",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-24",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-25",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-10-26",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-10-27",
+      "incidents": 2,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-28",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-10-29",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-30",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-10-31",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-11-01",
+      "incidents": 3,
+      "seven_day_mean": 1.0
+    },
+    {
+      "day": "2016-11-02",
+      "incidents": 0,
+      "seven_day_mean": 1.0
+    },
+    {
+      "day": "2016-11-03",
+      "incidents": 4,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2016-11-04",
+      "incidents": 2,
+      "seven_day_mean": 1.4285714285714286
+    },
+    {
+      "day": "2016-11-05",
+      "incidents": 0,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2016-11-06",
+      "incidents": 0,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2016-11-07",
+      "incidents": 1,
+      "seven_day_mean": 1.4285714285714286
+    },
+    {
+      "day": "2016-11-08",
+      "incidents": 4,
+      "seven_day_mean": 1.5714285714285714
+    },
+    {
+      "day": "2016-11-09",
+      "incidents": 1,
+      "seven_day_mean": 1.7142857142857142
+    },
+    {
+      "day": "2016-11-10",
+      "incidents": 0,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-11-11",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-11-12",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-11-13",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-11-14",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-11-15",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-11-16",
+      "incidents": 1,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-11-17",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-11-18",
+      "incidents": 2,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-11-19",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-11-20",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-11-21",
+      "incidents": 3,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-11-22",
+      "incidents": 2,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-11-23",
+      "incidents": 2,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2016-11-24",
+      "incidents": 1,
+      "seven_day_mean": 1.4285714285714286
+    },
+    {
+      "day": "2016-11-25",
+      "incidents": 0,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-11-26",
+      "incidents": 0,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-11-27",
+      "incidents": 0,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-11-28",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-11-29",
+      "incidents": 0,
+      "seven_day_mean": 0.42857142857142855
+    },
+    {
+      "day": "2016-11-30",
+      "incidents": 0,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-12-01",
+      "incidents": 1,
+      "seven_day_mean": 0.14285714285714285
+    },
+    {
+      "day": "2016-12-02",
+      "incidents": 1,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-12-03",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-12-04",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-12-05",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-12-06",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-12-07",
+      "incidents": 0,
+      "seven_day_mean": 0.2857142857142857
+    },
+    {
+      "day": "2016-12-08",
+      "incidents": 3,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-12-09",
+      "incidents": 1,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-12-10",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-12-11",
+      "incidents": 0,
+      "seven_day_mean": 0.5714285714285714
+    },
+    {
+      "day": "2016-12-12",
+      "incidents": 2,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-12-13",
+      "incidents": 0,
+      "seven_day_mean": 0.8571428571428571
+    },
+    {
+      "day": "2016-12-14",
+      "incidents": 2,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-12-15",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-12-16",
+      "incidents": 1,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-12-17",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-12-18",
+      "incidents": 0,
+      "seven_day_mean": 0.7142857142857143
+    },
+    {
+      "day": "2016-12-19",
+      "incidents": 5,
+      "seven_day_mean": 1.1428571428571428
+    },
+    {
+      "day": "2016-12-20",
+      "incidents": 3,
+      "seven_day_mean": 1.5714285714285714
+    },
+    {
+      "day": "2016-12-21",
+      "incidents": 3,
+      "seven_day_mean": 1.7142857142857142
+    },
+    {
+      "day": "2016-12-22",
+      "incidents": 3,
+      "seven_day_mean": 2.142857142857143
+    },
+    {
+      "day": "2016-12-23",
+      "incidents": 3,
+      "seven_day_mean": 2.4285714285714284
+    },
+    {
+      "day": "2016-12-24",
+      "incidents": 0,
+      "seven_day_mean": 2.4285714285714284
+    },
+    {
+      "day": "2016-12-25",
+      "incidents": 1,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2016-12-26",
+      "incidents": 2,
+      "seven_day_mean": 2.142857142857143
+    },
+    {
+      "day": "2016-12-27",
+      "incidents": 1,
+      "seven_day_mean": 1.8571428571428572
+    },
+    {
+      "day": "2016-12-28",
+      "incidents": 2,
+      "seven_day_mean": 1.7142857142857142
+    },
+    {
+      "day": "2016-12-29",
+      "incidents": 3,
+      "seven_day_mean": 1.7142857142857142
+    },
+    {
+      "day": "2016-12-30",
+      "incidents": 0,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2016-12-31",
+      "incidents": 0,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2017-01-01",
+      "incidents": 6,
+      "seven_day_mean": 2.0
+    },
+    {
+      "day": "2017-01-02",
+      "incidents": 4,
+      "seven_day_mean": 2.2857142857142856
+    },
+    {
+      "day": "2017-01-03",
+      "incidents": 9,
+      "seven_day_mean": 3.4285714285714284
+    },
+    {
+      "day": "2017-01-04",
+      "incidents": 3,
+      "seven_day_mean": 3.5714285714285716
+    },
+    {
+      "day": "2017-01-05",
+      "incidents": 5,
+      "seven_day_mean": 3.857142857142857
+    },
+    {
+      "day": "2017-01-06",
+      "incidents": 1,
+      "seven_day_mean": 4.0
+    },
+    {
+      "day": "2017-01-07",
+      "incidents": 0,
+      "seven_day_mean": 4.0
+    },
+    {
+      "day": "2017-01-08",
+      "incidents": 1,
+      "seven_day_mean": 3.2857142857142856
+    },
+    {
+      "day": "2017-01-09",
+      "incidents": 4,
+      "seven_day_mean": 3.2857142857142856
+    },
+    {
+      "day": "2017-01-10",
+      "incidents": 7,
+      "seven_day_mean": 3.0
+    },
+    {
+      "day": "2017-01-11",
+      "incidents": 8,
+      "seven_day_mean": 3.7142857142857144
+    },
+    {
+      "day": "2017-01-12",
+      "incidents": 2,
+      "seven_day_mean": 3.2857142857142856
+    },
+    {
+      "day": "2017-01-13",
+      "incidents": 3,
+      "seven_day_mean": 3.5714285714285716
+    },
+    {
+      "day": "2017-01-14",
+      "incidents": 0,
+      "seven_day_mean": 3.5714285714285716
+    },
+    {
+      "day": "2017-01-15",
+      "incidents": 0,
+      "seven_day_mean": 3.4285714285714284
+    },
+    {
+      "day": "2017-01-16",
+      "incidents": 3,
+      "seven_day_mean": 3.2857142857142856
+    },
+    {
+      "day": "2017-01-17",
+      "incidents": 6,
+      "seven_day_mean": 3.142857142857143
+    },
+    {
+      "day": "2017-01-18",
+      "incidents": 3,
+      "seven_day_mean": 2.4285714285714284
+    },
+    {
+      "day": "2017-01-19",
+      "incidents": 2,
+      "seven_day_mean": 2.4285714285714284
+    },
+    {
+      "day": "2017-01-20",
+      "incidents": 0,
+      "seven_day_mean": 2.0
+    },
+    {
+      "day": "2017-01-21",
+      "incidents": 1,
+      "seven_day_mean": 2.142857142857143
+    },
+    {
+      "day": "2017-01-22",
+      "incidents": 0,
+      "seven_day_mean": 2.142857142857143
+    },
+    {
+      "day": "2017-01-23",
+      "incidents": 1,
+      "seven_day_mean": 1.8571428571428572
+    },
+    {
+      "day": "2017-01-24",
+      "incidents": 2,
+      "seven_day_mean": 1.2857142857142858
+    },
+    {
+      "day": "2017-01-25",
+      "incidents": 4,
+      "seven_day_mean": 1.4285714285714286
+    },
+    {
+      "day": "2017-01-26",
+      "incidents": 5,
+      "seven_day_mean": 1.8571428571428572
+    },
+    {
+      "day": "2017-01-27",
+      "incidents": 5,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2017-01-28",
+      "incidents": 1,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2017-01-29",
+      "incidents": 0,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2017-01-30",
+      "incidents": 3,
+      "seven_day_mean": 2.857142857142857
+    },
+    {
+      "day": "2017-01-31",
+      "incidents": 5,
+      "seven_day_mean": 3.2857142857142856
+    },
+    {
+      "day": "2017-02-01",
+      "incidents": 13,
+      "seven_day_mean": 4.571428571428571
+    },
+    {
+      "day": "2017-02-02",
+      "incidents": 8,
+      "seven_day_mean": 5.0
+    },
+    {
+      "day": "2017-02-03",
+      "incidents": 2,
+      "seven_day_mean": 4.571428571428571
+    },
+    {
+      "day": "2017-02-04",
+      "incidents": 0,
+      "seven_day_mean": 4.428571428571429
+    },
+    {
+      "day": "2017-02-05",
+      "incidents": 0,
+      "seven_day_mean": 4.428571428571429
+    },
+    {
+      "day": "2017-02-06",
+      "incidents": 2,
+      "seven_day_mean": 4.285714285714286
+    },
+    {
+      "day": "2017-02-07",
+      "incidents": 0,
+      "seven_day_mean": 3.5714285714285716
+    },
+    {
+      "day": "2017-02-08",
+      "incidents": 3,
+      "seven_day_mean": 2.142857142857143
+    },
+    {
+      "day": "2017-02-09",
+      "incidents": 5,
+      "seven_day_mean": 1.7142857142857142
+    },
+    {
+      "day": "2017-02-10",
+      "incidents": 8,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2017-02-11",
+      "incidents": 0,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2017-02-12",
+      "incidents": 0,
+      "seven_day_mean": 2.5714285714285716
+    },
+    {
+      "day": "2017-02-13",
+      "incidents": 5,
+      "seven_day_mean": 3.0
+    },
+    {
+      "day": "2017-02-14",
+      "incidents": 3,
+      "seven_day_mean": 3.4285714285714284
+    },
+    {
+      "day": "2017-02-15",
+      "incidents": 4,
+      "seven_day_mean": 3.5714285714285716
+    },
+    {
+      "day": "2017-02-16",
+      "incidents": 2,
+      "seven_day_mean": 3.142857142857143
+    }
+  ],
+  "ticket_class_mix": [
+    {
+      "category_truth": "Active Directory",
+      "split": "test",
+      "tickets": 49,
+      "eligible": 43
+    },
+    {
+      "category_truth": "Active Directory",
+      "split": "train",
+      "tickets": 84,
+      "eligible": 0
+    },
+    {
+      "category_truth": "Computer-Services",
+      "split": "test",
+      "tickets": 41,
+      "eligible": 41
+    },
+    {
+      "category_truth": "Computer-Services",
+      "split": "train",
+      "tickets": 65,
+      "eligible": 0
+    },
+    {
+      "category_truth": "EOL",
+      "split": "test",
+      "tickets": 58,
+      "eligible": 0
+    },
+    {
+      "category_truth": "EOL",
+      "split": "train",
+      "tickets": 45,
+      "eligible": 0
+    },
+    {
+      "category_truth": "Fileservice",
+      "split": "test",
+      "tickets": 138,
+      "eligible": 117
+    },
+    {
+      "category_truth": "Fileservice",
+      "split": "train",
+      "tickets": 546,
+      "eligible": 0
+    },
+    {
+      "category_truth": "O365",
+      "split": "test",
+      "tickets": 92,
+      "eligible": 87
+    },
+    {
+      "category_truth": "O365",
+      "split": "train",
+      "tickets": 127,
+      "eligible": 0
+    },
+    {
+      "category_truth": "Software",
+      "split": "test",
+      "tickets": 58,
+      "eligible": 58
+    },
+    {
+      "category_truth": "Software",
+      "split": "train",
+      "tickets": 164,
+      "eligible": 0
+    },
+    {
+      "category_truth": "Support general",
+      "split": "test",
+      "tickets": 221,
+      "eligible": 184
+    },
+    {
+      "category_truth": "Support general",
+      "split": "train",
+      "tickets": 541,
+      "eligible": 0
+    }
+  ],
+  "synthetic_labor": [
+    {
+      "currency": "INR",
+      "costed_tickets": 12,
+      "total_labor_cost": 14250.0,
+      "average_labor_cost": 1187.5
+    }
+  ],
+  "synthetic_requester_feedback": [
+    {
+      "closed_tickets": 12,
+      "responses": 8,
+      "mean_rating": 3.125,
+      "favorable_share": 0.5
+    }
+  ]
+}

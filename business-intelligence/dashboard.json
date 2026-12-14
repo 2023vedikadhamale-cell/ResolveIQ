@@ -1,0 +1,2149 @@
+{
+  "historical": {
+    "source": "uci_498",
+    "cohort": "all historical incidents",
+    "summary": {
+      "total_incidents": 24918,
+      "total_events": 141712,
+      "measured_resolutions": 23362,
+      "average_resolution_hours": 178.1715820563308,
+      "median_resolution_hours": 22.1,
+      "known_sla_flags": 24918,
+      "recorded_true": 15803,
+      "recorded_true_rate": 0.6342001765791797,
+      "known_reopen_counts": 24918,
+      "ever_reopened": 275,
+      "ever_reopened_rate": 0.011036198731840436,
+      "known_reassignment_counts": 24918,
+      "average_reassignments": 0.9396420258447709
+    },
+    "monthly_intake": [
+      {
+        "month": "2016-02",
+        "incidents": 207
+      },
+      {
+        "month": "2016-03",
+        "incidents": 8995
+      },
+      {
+        "month": "2016-04",
+        "incidents": 7934
+      },
+      {
+        "month": "2016-05",
+        "incidents": 7508
+      },
+      {
+        "month": "2016-06",
+        "incidents": 5
+      },
+      {
+        "month": "2016-07",
+        "incidents": 14
+      },
+      {
+        "month": "2016-08",
+        "incidents": 15
+      },
+      {
+        "month": "2016-09",
+        "incidents": 12
+      },
+      {
+        "month": "2016-10",
+        "incidents": 16
+      },
+      {
+        "month": "2016-11",
+        "incidents": 26
+      },
+      {
+        "month": "2016-12",
+        "incidents": 37
+      },
+      {
+        "month": "2017-01",
+        "incidents": 94
+      },
+      {
+        "month": "2017-02",
+        "incidents": 55
+      }
+    ],
+    "daily_intake": [
+      {
+        "day": "2016-02-29",
+        "incidents": 207
+      },
+      {
+        "day": "2016-03-01",
+        "incidents": 315
+      },
+      {
+        "day": "2016-03-02",
+        "incidents": 465
+      },
+      {
+        "day": "2016-03-03",
+        "incidents": 392
+      },
+      {
+        "day": "2016-03-04",
+        "incidents": 388
+      },
+      {
+        "day": "2016-03-05",
+        "incidents": 35
+      },
+      {
+        "day": "2016-03-06",
+        "incidents": 56
+      },
+      {
+        "day": "2016-03-07",
+        "incidents": 607
+      },
+      {
+        "day": "2016-03-08",
+        "incidents": 434
+      },
+      {
+        "day": "2016-03-09",
+        "incidents": 340
+      },
+      {
+        "day": "2016-03-10",
+        "incidents": 312
+      },
+      {
+        "day": "2016-03-11",
+        "incidents": 329
+      },
+      {
+        "day": "2016-03-12",
+        "incidents": 29
+      },
+      {
+        "day": "2016-03-13",
+        "incidents": 22
+      },
+      {
+        "day": "2016-03-14",
+        "incidents": 459
+      },
+      {
+        "day": "2016-03-15",
+        "incidents": 382
+      },
+      {
+        "day": "2016-03-16",
+        "incidents": 372
+      },
+      {
+        "day": "2016-03-17",
+        "incidents": 334
+      },
+      {
+        "day": "2016-03-18",
+        "incidents": 334
+      },
+      {
+        "day": "2016-03-19",
+        "incidents": 44
+      },
+      {
+        "day": "2016-03-20",
+        "incidents": 50
+      },
+      {
+        "day": "2016-03-21",
+        "incidents": 438
+      },
+      {
+        "day": "2016-03-22",
+        "incidents": 325
+      },
+      {
+        "day": "2016-03-23",
+        "incidents": 364
+      },
+      {
+        "day": "2016-03-24",
+        "incidents": 379
+      },
+      {
+        "day": "2016-03-25",
+        "incidents": 55
+      },
+      {
+        "day": "2016-03-26",
+        "incidents": 73
+      },
+      {
+        "day": "2016-03-27",
+        "incidents": 52
+      },
+      {
+        "day": "2016-03-28",
+        "incidents": 497
+      },
+      {
+        "day": "2016-03-29",
+        "incidents": 376
+      },
+      {
+        "day": "2016-03-30",
+        "incidents": 372
+      },
+      {
+        "day": "2016-03-31",
+        "incidents": 365
+      },
+      {
+        "day": "2016-04-01",
+        "incidents": 444
+      },
+      {
+        "day": "2016-04-02",
+        "incidents": 64
+      },
+      {
+        "day": "2016-04-03",
+        "incidents": 56
+      },
+      {
+        "day": "2016-04-04",
+        "incidents": 456
+      },
+      {
+        "day": "2016-04-05",
+        "incidents": 406
+      },
+      {
+        "day": "2016-04-06",
+        "incidents": 373
+      },
+      {
+        "day": "2016-04-07",
+        "incidents": 357
+      },
+      {
+        "day": "2016-04-08",
+        "incidents": 338
+      },
+      {
+        "day": "2016-04-09",
+        "incidents": 39
+      },
+      {
+        "day": "2016-04-10",
+        "incidents": 39
+      },
+      {
+        "day": "2016-04-11",
+        "incidents": 383
+      },
+      {
+        "day": "2016-04-12",
+        "incidents": 397
+      },
+      {
+        "day": "2016-04-13",
+        "incidents": 377
+      },
+      {
+        "day": "2016-04-14",
+        "incidents": 371
+      },
+      {
+        "day": "2016-04-15",
+        "incidents": 396
+      },
+      {
+        "day": "2016-04-16",
+        "incidents": 42
+      },
+      {
+        "day": "2016-04-17",
+        "incidents": 29
+      },
+      {
+        "day": "2016-04-18",
+        "incidents": 424
+      },
+      {
+        "day": "2016-04-19",
+        "incidents": 328
+      },
+      {
+        "day": "2016-04-20",
+        "incidents": 434
+      },
+      {
+        "day": "2016-04-21",
+        "incidents": 43
+      },
+      {
+        "day": "2016-04-22",
+        "incidents": 100
+      },
+      {
+        "day": "2016-04-23",
+        "incidents": 51
+      },
+      {
+        "day": "2016-04-24",
+        "incidents": 21
+      },
+      {
+        "day": "2016-04-25",
+        "incidents": 445
+      },
+      {
+        "day": "2016-04-26",
+        "incidents": 333
+      },
+      {
+        "day": "2016-04-27",
+        "incidents": 361
+      },
+      {
+        "day": "2016-04-28",
+        "incidents": 401
+      },
+      {
+        "day": "2016-04-29",
+        "incidents": 363
+      },
+      {
+        "day": "2016-04-30",
+        "incidents": 63
+      },
+      {
+        "day": "2016-05-01",
+        "incidents": 80
+      },
+      {
+        "day": "2016-05-02",
+        "incidents": 478
+      },
+      {
+        "day": "2016-05-03",
+        "incidents": 353
+      },
+      {
+        "day": "2016-05-04",
+        "incidents": 368
+      },
+      {
+        "day": "2016-05-05",
+        "incidents": 403
+      },
+      {
+        "day": "2016-05-06",
+        "incidents": 350
+      },
+      {
+        "day": "2016-05-07",
+        "incidents": 70
+      },
+      {
+        "day": "2016-05-08",
+        "incidents": 42
+      },
+      {
+        "day": "2016-05-09",
+        "incidents": 345
+      },
+      {
+        "day": "2016-05-10",
+        "incidents": 308
+      },
+      {
+        "day": "2016-05-11",
+        "incidents": 359
+      },
+      {
+        "day": "2016-05-12",
+        "incidents": 335
+      },
+      {
+        "day": "2016-05-13",
+        "incidents": 302
+      },
+      {
+        "day": "2016-05-14",
+        "incidents": 45
+      },
+      {
+        "day": "2016-05-15",
+        "incidents": 42
+      },
+      {
+        "day": "2016-05-16",
+        "incidents": 399
+      },
+      {
+        "day": "2016-05-17",
+        "incidents": 363
+      },
+      {
+        "day": "2016-05-18",
+        "incidents": 353
+      },
+      {
+        "day": "2016-05-19",
+        "incidents": 284
+      },
+      {
+        "day": "2016-05-20",
+        "incidents": 312
+      },
+      {
+        "day": "2016-05-21",
+        "incidents": 40
+      },
+      {
+        "day": "2016-05-22",
+        "incidents": 28
+      },
+      {
+        "day": "2016-05-23",
+        "incidents": 386
+      },
+      {
+        "day": "2016-05-24",
+        "incidents": 271
+      },
+      {
+        "day": "2016-05-25",
+        "incidents": 287
+      },
+      {
+        "day": "2016-05-26",
+        "incidents": 73
+      },
+      {
+        "day": "2016-05-27",
+        "incidents": 81
+      },
+      {
+        "day": "2016-05-28",
+        "incidents": 41
+      },
+      {
+        "day": "2016-05-29",
+        "incidents": 38
+      },
+      {
+        "day": "2016-05-30",
+        "incidents": 372
+      },
+      {
+        "day": "2016-05-31",
+        "incidents": 300
+      },
+      {
+        "day": "2016-06-01",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-02",
+        "incidents": 1
+      },
+      {
+        "day": "2016-06-03",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-04",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-05",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-06",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-07",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-08",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-09",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-10",
+        "incidents": 1
+      },
+      {
+        "day": "2016-06-11",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-12",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-13",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-14",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-15",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-16",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-17",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-18",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-19",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-20",
+        "incidents": 1
+      },
+      {
+        "day": "2016-06-21",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-22",
+        "incidents": 1
+      },
+      {
+        "day": "2016-06-23",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-24",
+        "incidents": 1
+      },
+      {
+        "day": "2016-06-25",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-26",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-27",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-28",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-29",
+        "incidents": 0
+      },
+      {
+        "day": "2016-06-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-01",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-02",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-03",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-04",
+        "incidents": 2
+      },
+      {
+        "day": "2016-07-05",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-06",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-07",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-08",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-09",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-10",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-11",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-12",
+        "incidents": 2
+      },
+      {
+        "day": "2016-07-13",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-14",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-15",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-16",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-17",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-18",
+        "incidents": 2
+      },
+      {
+        "day": "2016-07-19",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-20",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-21",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-22",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-23",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-24",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-25",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-26",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-27",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-28",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-29",
+        "incidents": 1
+      },
+      {
+        "day": "2016-07-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-07-31",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-01",
+        "incidents": 3
+      },
+      {
+        "day": "2016-08-02",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-03",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-04",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-05",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-06",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-07",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-08",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-09",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-10",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-11",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-12",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-13",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-14",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-15",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-16",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-17",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-18",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-19",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-20",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-21",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-22",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-23",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-24",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-25",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-26",
+        "incidents": 1
+      },
+      {
+        "day": "2016-08-27",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-28",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-29",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-08-31",
+        "incidents": 1
+      },
+      {
+        "day": "2016-09-01",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-02",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-03",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-04",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-05",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-06",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-07",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-08",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-09",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-10",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-11",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-12",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-13",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-14",
+        "incidents": 1
+      },
+      {
+        "day": "2016-09-15",
+        "incidents": 2
+      },
+      {
+        "day": "2016-09-16",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-17",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-18",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-19",
+        "incidents": 1
+      },
+      {
+        "day": "2016-09-20",
+        "incidents": 1
+      },
+      {
+        "day": "2016-09-21",
+        "incidents": 2
+      },
+      {
+        "day": "2016-09-22",
+        "incidents": 1
+      },
+      {
+        "day": "2016-09-23",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-24",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-25",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-26",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-27",
+        "incidents": 3
+      },
+      {
+        "day": "2016-09-28",
+        "incidents": 0
+      },
+      {
+        "day": "2016-09-29",
+        "incidents": 1
+      },
+      {
+        "day": "2016-09-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-01",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-02",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-03",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-04",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-05",
+        "incidents": 2
+      },
+      {
+        "day": "2016-10-06",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-07",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-08",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-09",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-10",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-11",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-12",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-13",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-14",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-15",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-16",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-17",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-18",
+        "incidents": 3
+      },
+      {
+        "day": "2016-10-19",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-20",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-21",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-22",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-23",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-24",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-25",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-26",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-27",
+        "incidents": 2
+      },
+      {
+        "day": "2016-10-28",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-29",
+        "incidents": 1
+      },
+      {
+        "day": "2016-10-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-10-31",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-01",
+        "incidents": 3
+      },
+      {
+        "day": "2016-11-02",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-03",
+        "incidents": 4
+      },
+      {
+        "day": "2016-11-04",
+        "incidents": 2
+      },
+      {
+        "day": "2016-11-05",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-06",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-07",
+        "incidents": 1
+      },
+      {
+        "day": "2016-11-08",
+        "incidents": 4
+      },
+      {
+        "day": "2016-11-09",
+        "incidents": 1
+      },
+      {
+        "day": "2016-11-10",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-11",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-12",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-13",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-14",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-15",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-16",
+        "incidents": 1
+      },
+      {
+        "day": "2016-11-17",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-18",
+        "incidents": 2
+      },
+      {
+        "day": "2016-11-19",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-20",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-21",
+        "incidents": 3
+      },
+      {
+        "day": "2016-11-22",
+        "incidents": 2
+      },
+      {
+        "day": "2016-11-23",
+        "incidents": 2
+      },
+      {
+        "day": "2016-11-24",
+        "incidents": 1
+      },
+      {
+        "day": "2016-11-25",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-26",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-27",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-28",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-29",
+        "incidents": 0
+      },
+      {
+        "day": "2016-11-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-01",
+        "incidents": 1
+      },
+      {
+        "day": "2016-12-02",
+        "incidents": 1
+      },
+      {
+        "day": "2016-12-03",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-04",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-05",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-06",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-07",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-08",
+        "incidents": 3
+      },
+      {
+        "day": "2016-12-09",
+        "incidents": 1
+      },
+      {
+        "day": "2016-12-10",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-11",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-12",
+        "incidents": 2
+      },
+      {
+        "day": "2016-12-13",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-14",
+        "incidents": 2
+      },
+      {
+        "day": "2016-12-15",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-16",
+        "incidents": 1
+      },
+      {
+        "day": "2016-12-17",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-18",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-19",
+        "incidents": 5
+      },
+      {
+        "day": "2016-12-20",
+        "incidents": 3
+      },
+      {
+        "day": "2016-12-21",
+        "incidents": 3
+      },
+      {
+        "day": "2016-12-22",
+        "incidents": 3
+      },
+      {
+        "day": "2016-12-23",
+        "incidents": 3
+      },
+      {
+        "day": "2016-12-24",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-25",
+        "incidents": 1
+      },
+      {
+        "day": "2016-12-26",
+        "incidents": 2
+      },
+      {
+        "day": "2016-12-27",
+        "incidents": 1
+      },
+      {
+        "day": "2016-12-28",
+        "incidents": 2
+      },
+      {
+        "day": "2016-12-29",
+        "incidents": 3
+      },
+      {
+        "day": "2016-12-30",
+        "incidents": 0
+      },
+      {
+        "day": "2016-12-31",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-01",
+        "incidents": 6
+      },
+      {
+        "day": "2017-01-02",
+        "incidents": 4
+      },
+      {
+        "day": "2017-01-03",
+        "incidents": 9
+      },
+      {
+        "day": "2017-01-04",
+        "incidents": 3
+      },
+      {
+        "day": "2017-01-05",
+        "incidents": 5
+      },
+      {
+        "day": "2017-01-06",
+        "incidents": 1
+      },
+      {
+        "day": "2017-01-07",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-08",
+        "incidents": 1
+      },
+      {
+        "day": "2017-01-09",
+        "incidents": 4
+      },
+      {
+        "day": "2017-01-10",
+        "incidents": 7
+      },
+      {
+        "day": "2017-01-11",
+        "incidents": 8
+      },
+      {
+        "day": "2017-01-12",
+        "incidents": 2
+      },
+      {
+        "day": "2017-01-13",
+        "incidents": 3
+      },
+      {
+        "day": "2017-01-14",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-15",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-16",
+        "incidents": 3
+      },
+      {
+        "day": "2017-01-17",
+        "incidents": 6
+      },
+      {
+        "day": "2017-01-18",
+        "incidents": 3
+      },
+      {
+        "day": "2017-01-19",
+        "incidents": 2
+      },
+      {
+        "day": "2017-01-20",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-21",
+        "incidents": 1
+      },
+      {
+        "day": "2017-01-22",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-23",
+        "incidents": 1
+      },
+      {
+        "day": "2017-01-24",
+        "incidents": 2
+      },
+      {
+        "day": "2017-01-25",
+        "incidents": 4
+      },
+      {
+        "day": "2017-01-26",
+        "incidents": 5
+      },
+      {
+        "day": "2017-01-27",
+        "incidents": 5
+      },
+      {
+        "day": "2017-01-28",
+        "incidents": 1
+      },
+      {
+        "day": "2017-01-29",
+        "incidents": 0
+      },
+      {
+        "day": "2017-01-30",
+        "incidents": 3
+      },
+      {
+        "day": "2017-01-31",
+        "incidents": 5
+      },
+      {
+        "day": "2017-02-01",
+        "incidents": 13
+      },
+      {
+        "day": "2017-02-02",
+        "incidents": 8
+      },
+      {
+        "day": "2017-02-03",
+        "incidents": 2
+      },
+      {
+        "day": "2017-02-04",
+        "incidents": 0
+      },
+      {
+        "day": "2017-02-05",
+        "incidents": 0
+      },
+      {
+        "day": "2017-02-06",
+        "incidents": 2
+      },
+      {
+        "day": "2017-02-07",
+        "incidents": 0
+      },
+      {
+        "day": "2017-02-08",
+        "incidents": 3
+      },
+      {
+        "day": "2017-02-09",
+        "incidents": 5
+      },
+      {
+        "day": "2017-02-10",
+        "incidents": 8
+      },
+      {
+        "day": "2017-02-11",
+        "incidents": 0
+      },
+      {
+        "day": "2017-02-12",
+        "incidents": 0
+      },
+      {
+        "day": "2017-02-13",
+        "incidents": 5
+      },
+      {
+        "day": "2017-02-14",
+        "incidents": 3
+      },
+      {
+        "day": "2017-02-15",
+        "incidents": 4
+      },
+      {
+        "day": "2017-02-16",
+        "incidents": 2
+      }
+    ],
+    "priority_distribution": [
+      {
+        "opening_priority": "1 - Critical",
+        "incidents": 185
+      },
+      {
+        "opening_priority": "2 - High",
+        "incidents": 311
+      },
+      {
+        "opening_priority": "3 - Moderate",
+        "incidents": 23676
+      },
+      {
+        "opening_priority": "4 - Low",
+        "incidents": 740
+      },
+      {
+        "opening_priority": "Unknown",
+        "incidents": 6
+      }
+    ],
+    "category_distribution": [
+      {
+        "opening_category": "Category 42",
+        "incidents": 3629
+      },
+      {
+        "opening_category": "Category 26",
+        "incidents": 3268
+      },
+      {
+        "opening_category": "Category 53",
+        "incidents": 2654
+      },
+      {
+        "opening_category": "Category 46",
+        "incidents": 2243
+      },
+      {
+        "opening_category": "Category 32",
+        "incidents": 1493
+      },
+      {
+        "opening_category": "Category 9",
+        "incidents": 1141
+      },
+      {
+        "opening_category": "Category 37",
+        "incidents": 1135
+      },
+      {
+        "opening_category": "Category 23",
+        "incidents": 1071
+      },
+      {
+        "opening_category": "Category 20",
+        "incidents": 1067
+      },
+      {
+        "opening_category": "Category 57",
+        "incidents": 916
+      },
+      {
+        "opening_category": "Category 61",
+        "incidents": 804
+      },
+      {
+        "opening_category": "Category 40",
+        "incidents": 686
+      },
+      {
+        "opening_category": "Category 24",
+        "incidents": 638
+      },
+      {
+        "opening_category": "Category 45",
+        "incidents": 624
+      },
+      {
+        "opening_category": "Category 51",
+        "incidents": 545
+      },
+      {
+        "opening_category": "Category 28",
+        "incidents": 522
+      },
+      {
+        "opening_category": "Category 35",
+        "incidents": 512
+      },
+      {
+        "opening_category": "Category 34",
+        "incidents": 498
+      },
+      {
+        "opening_category": "Category 44",
+        "incidents": 331
+      },
+      {
+        "opening_category": "Category 19",
+        "incidents": 220
+      },
+      {
+        "opening_category": "Category 43",
+        "incidents": 172
+      },
+      {
+        "opening_category": "Category 13",
+        "incidents": 119
+      },
+      {
+        "opening_category": "Category 55",
+        "incidents": 99
+      },
+      {
+        "opening_category": "Category 17",
+        "incidents": 72
+      },
+      {
+        "opening_category": "Category 8",
+        "incidents": 52
+      },
+      {
+        "opening_category": "Category 22",
+        "incidents": 47
+      },
+      {
+        "opening_category": "Unknown",
+        "incidents": 45
+      },
+      {
+        "opening_category": "Category 38",
+        "incidents": 37
+      },
+      {
+        "opening_category": "Category 41",
+        "incidents": 36
+      },
+      {
+        "opening_category": "Category 56",
+        "incidents": 35
+      },
+      {
+        "opening_category": "Category 7",
+        "incidents": 31
+      },
+      {
+        "opening_category": "Category 54",
+        "incidents": 29
+      },
+      {
+        "opening_category": "Category 50",
+        "incidents": 23
+      },
+      {
+        "opening_category": "Category 31",
+        "incidents": 18
+      },
+      {
+        "opening_category": "Category 33",
+        "incidents": 14
+      },
+      {
+        "opening_category": "Category 63",
+        "incidents": 11
+      },
+      {
+        "opening_category": "Category 5",
+        "incidents": 10
+      },
+      {
+        "opening_category": "Category 21",
+        "incidents": 8
+      },
+      {
+        "opening_category": "Category 29",
+        "incidents": 6
+      },
+      {
+        "opening_category": "Category 4",
+        "incidents": 6
+      },
+      {
+        "opening_category": "Category 47",
+        "incidents": 6
+      },
+      {
+        "opening_category": "Category 59",
+        "incidents": 6
+      },
+      {
+        "opening_category": "Category 2",
+        "incidents": 5
+      },
+      {
+        "opening_category": "Category 25",
+        "incidents": 5
+      },
+      {
+        "opening_category": "Category 30",
+        "incidents": 5
+      },
+      {
+        "opening_category": "Category 52",
+        "incidents": 5
+      },
+      {
+        "opening_category": "Category 62",
+        "incidents": 4
+      },
+      {
+        "opening_category": "Category 10",
+        "incidents": 3
+      },
+      {
+        "opening_category": "Category 16",
+        "incidents": 2
+      },
+      {
+        "opening_category": "Category 6",
+        "incidents": 2
+      },
+      {
+        "opening_category": "Category 12",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 14",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 15",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 27",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 3",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 36",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 48",
+        "incidents": 1
+      },
+      {
+        "opening_category": "Category 49",
+        "incidents": 1
+      }
+    ],
+    "support_group_workload": [
+      {
+        "opening_group": "Group 70",
+        "incidents": 12788
+      },
+      {
+        "opening_group": "Group 20",
+        "incidents": 1367
+      },
+      {
+        "opening_group": "Unknown",
+        "incidents": 912
+      },
+      {
+        "opening_group": "Group 25",
+        "incidents": 764
+      },
+      {
+        "opening_group": "Group 24",
+        "incidents": 698
+      },
+      {
+        "opening_group": "Group 64",
+        "incidents": 622
+      },
+      {
+        "opening_group": "Group 65",
+        "incidents": 501
+      },
+      {
+        "opening_group": "Group 55",
+        "incidents": 416
+      },
+      {
+        "opening_group": "Group 66",
+        "incidents": 388
+      },
+      {
+        "opening_group": "Group 39",
+        "incidents": 375
+      },
+      {
+        "opening_group": "Group 9",
+        "incidents": 344
+      },
+      {
+        "opening_group": "Group 57",
+        "incidents": 341
+      },
+      {
+        "opening_group": "Group 73",
+        "incidents": 331
+      },
+      {
+        "opening_group": "Group 10",
+        "incidents": 324
+      },
+      {
+        "opening_group": "Group 28",
+        "incidents": 304
+      },
+      {
+        "opening_group": "Group 76",
+        "incidents": 298
+      },
+      {
+        "opening_group": "Group 27",
+        "incidents": 297
+      },
+      {
+        "opening_group": "Group 5",
+        "incidents": 294
+      },
+      {
+        "opening_group": "Group 22",
+        "incidents": 291
+      },
+      {
+        "opening_group": "Group 23",
+        "incidents": 273
+      },
+      {
+        "opening_group": "Group 29",
+        "incidents": 243
+      },
+      {
+        "opening_group": "Group 54",
+        "incidents": 164
+      },
+      {
+        "opening_group": "Group 31",
+        "incidents": 157
+      },
+      {
+        "opening_group": "Group 33",
+        "incidents": 156
+      },
+      {
+        "opening_group": "Group 58",
+        "incidents": 154
+      },
+      {
+        "opening_group": "Group 6",
+        "incidents": 151
+      },
+      {
+        "opening_group": "Group 72",
+        "incidents": 147
+      },
+      {
+        "opening_group": "Group 30",
+        "incidents": 133
+      },
+      {
+        "opening_group": "Group 51",
+        "incidents": 126
+      },
+      {
+        "opening_group": "Group 46",
+        "incidents": 124
+      },
+      {
+        "opening_group": "Group 37",
+        "incidents": 121
+      },
+      {
+        "opening_group": "Group 69",
+        "incidents": 120
+      },
+      {
+        "opening_group": "Group 56",
+        "incidents": 113
+      },
+      {
+        "opening_group": "Group 3",
+        "incidents": 93
+      },
+      {
+        "opening_group": "Group 48",
+        "incidents": 92
+      },
+      {
+        "opening_group": "Group 12",
+        "incidents": 91
+      },
+      {
+        "opening_group": "Group 49",
+        "incidents": 78
+      },
+      {
+        "opening_group": "Group 19",
+        "incidents": 76
+      },
+      {
+        "opening_group": "Group 74",
+        "incidents": 73
+      },
+      {
+        "opening_group": "Group 75",
+        "incidents": 63
+      },
+      {
+        "opening_group": "Group 53",
+        "incidents": 61
+      },
+      {
+        "opening_group": "Group 34",
+        "incidents": 53
+      },
+      {
+        "opening_group": "Group 50",
+        "incidents": 49
+      },
+      {
+        "opening_group": "Group 15",
+        "incidents": 37
+      },
+      {
+        "opening_group": "Group 21",
+        "incidents": 35
+      },
+      {
+        "opening_group": "Group 82",
+        "incidents": 35
+      },
+      {
+        "opening_group": "Group 47",
+        "incidents": 31
+      },
+      {
+        "opening_group": "Group 81",
+        "incidents": 30
+      },
+      {
+        "opening_group": "Group 67",
+        "incidents": 27
+      },
+      {
+        "opening_group": "Group 68",
+        "incidents": 22
+      },
+      {
+        "opening_group": "Group 35",
+        "incidents": 17
+      },
+      {
+        "opening_group": "Group 44",
+        "incidents": 15
+      },
+      {
+        "opening_group": "Group 59",
+        "incidents": 13
+      },
+      {
+        "opening_group": "Group 78",
+        "incidents": 11
+      },
+      {
+        "opening_group": "Group 26",
+        "incidents": 10
+      },
+      {
+        "opening_group": "Group 62",
+        "incidents": 10
+      },
+      {
+        "opening_group": "Group 45",
+        "incidents": 9
+      },
+      {
+        "opening_group": "Group 61",
+        "incidents": 8
+      },
+      {
+        "opening_group": "Group 77",
+        "incidents": 8
+      },
+      {
+        "opening_group": "Group 80",
+        "incidents": 8
+      },
+      {
+        "opening_group": "Group 17",
+        "incidents": 6
+      },
+      {
+        "opening_group": "Group 43",
+        "incidents": 6
+      },
+      {
+        "opening_group": "Group 14",
+        "incidents": 4
+      },
+      {
+        "opening_group": "Group 60",
+        "incidents": 3
+      },
+      {
+        "opening_group": "Group 63",
+        "incidents": 2
+      },
+      {
+        "opening_group": "Group 13",
+        "incidents": 1
+      },
+      {
+        "opening_group": "Group 2",
+        "incidents": 1
+      },
+      {
+        "opening_group": "Group 32",
+        "incidents": 1
+      },
+      {
+        "opening_group": "Group 36",
+        "incidents": 1
+      },
+      {
+        "opening_group": "Group 41",
+        "incidents": 1
+      }
+    ],
+    "recorded_sla_distribution": [
+      {
+        "recorded_flag": 0,
+        "incidents": 9115
+      },
+      {
+        "recorded_flag": 1,
+        "incidents": 15803
+      }
+    ]
+  },
+  "text_tickets": {
+    "source": "zenodo_7648117",
+    "classes": [
+      {
+        "category_truth": "Active Directory",
+        "split": "test",
+        "tickets": 49,
+        "eligible": 43
+      },
+      {
+        "category_truth": "Active Directory",
+        "split": "train",
+        "tickets": 84,
+        "eligible": 0
+      },
+      {
+        "category_truth": "Computer-Services",
+        "split": "test",
+        "tickets": 41,
+        "eligible": 41
+      },
+      {
+        "category_truth": "Computer-Services",
+        "split": "train",
+        "tickets": 65,
+        "eligible": 0
+      },
+      {
+        "category_truth": "EOL",
+        "split": "test",
+        "tickets": 58,
+        "eligible": 0
+      },
+      {
+        "category_truth": "EOL",
+        "split": "train",
+        "tickets": 45,
+        "eligible": 0
+      },
+      {
+        "category_truth": "Fileservice",
+        "split": "test",
+        "tickets": 138,
+        "eligible": 117
+      },
+      {
+        "category_truth": "Fileservice",
+        "split": "train",
+        "tickets": 546,
+        "eligible": 0
+      },
+      {
+        "category_truth": "O365",
+        "split": "test",
+        "tickets": 92,
+        "eligible": 87
+      },
+      {
+        "category_truth": "O365",
+        "split": "train",
+        "tickets": 127,
+        "eligible": 0
+      },
+      {
+        "category_truth": "Software",
+        "split": "test",
+        "tickets": 58,
+        "eligible": 58
+      },
+      {
+        "category_truth": "Software",
+        "split": "train",
+        "tickets": 164,
+        "eligible": 0
+      },
+      {
+        "category_truth": "Support general",
+        "split": "test",
+        "tickets": 221,
+        "eligible": 184
+      },
+      {
+        "category_truth": "Support general",
+        "split": "train",
+        "tickets": 541,
+        "eligible": 0
+      }
+    ]
+  },
+  "demo": {
+    "source": "synthetic_demo",
+    "labor": [
+      {
+        "currency": "INR",
+        "costed_tickets": 12,
+        "total_labor_cost": 14250.0,
+        "average_labor_cost": 1187.5
+      }
+    ],
+    "requester_feedback": [
+      {
+        "closed_tickets": 12,
+        "responses": 8,
+        "mean_rating": 3.125,
+        "favorable_share": 0.5
+      }
+    ]
+  }
+}

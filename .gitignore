@@ -34,3 +34,7 @@ Thumbs.db
 .DS_Store
 .idea/
 *.log
+
+# Generated SQLite analytics snapshot
+/database/resolveiq.db*
+/data-science/models/*.joblib

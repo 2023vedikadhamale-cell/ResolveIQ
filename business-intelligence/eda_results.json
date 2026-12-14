@@ -1,0 +1,169 @@
+{
+  "numeric_summary": {
+    "final_resolution_hours": {
+      "count": 23362.0,
+      "mean": 178.1715820563308,
+      "std": 532.787772401608,
+      "min": 0.0,
+      "25%": 0.4166666666666667,
+      "50%": 22.1,
+      "75%": 148.47916666666666,
+      "90%": 381.54833333333335,
+      "95%": 710.5175000000048,
+      "99%": 2843.4006666666587,
+      "max": 8070.166666666667
+    },
+    "final_closure_hours": {
+      "count": 24918.0,
+      "mean": 315.3286339192552,
+      "std": 533.1750880367997,
+      "min": 0.0,
+      "25%": 120.98333333333333,
+      "50%": 145.86666666666667,
+      "75%": 319.65833333333336,
+      "90%": 532.4666666666666,
+      "95%": 867.1199999999998,
+      "99%": 2926.6578333333237,
+      "max": 8190.616666666667
+    },
+    "final_reassignment_count": {
+      "count": 24918.0,
+      "mean": 0.9396420258447709,
+      "std": 1.5720348465890752,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "90%": 3.0,
+      "95%": 4.0,
+      "99%": 7.0,
+      "max": 27.0
+    },
+    "final_reopen_count": {
+      "count": 24918.0,
+      "mean": 0.01328357010996067,
+      "std": 0.14892197850083688,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "90%": 0.0,
+      "95%": 0.0,
+      "99%": 1.0,
+      "max": 8.0
+    }
+  },
+  "missing_by_incident_column": {
+    "number": 0,
+    "source": 0,
+    "opened_at": 0,
+    "order_uncertain": 0,
+    "initial_snapshot_available": 0,
+    "initial_opening_hour": 0,
+    "initial_day_of_week": 0,
+    "initial_month": 0,
+    "initial_priority": 6,
+    "initial_urgency": 6,
+    "initial_impact": 6,
+    "final_resolved_at": 1556,
+    "final_closed_at": 0,
+    "final_reassignment_count": 0,
+    "final_reopen_count": 0,
+    "final_recorded_sla_indicator": 0,
+    "final_resolution_hours": 1556,
+    "final_closure_hours": 0,
+    "opening_category": 0,
+    "opening_group": 0,
+    "opening_priority": 0
+  },
+  "unknown_opening_dimensions": {
+    "opening_category": 45,
+    "opening_group": 912,
+    "opening_priority": 6
+  },
+  "opening_priority_counts": {
+    "3 - Moderate": 23676,
+    "4 - Low": 740,
+    "2 - High": 311,
+    "1 - Critical": 185,
+    "Unknown": 6
+  },
+  "resolution_upper_iqr_fence_hours": 370.57291666666663,
+  "resolutions_above_fence": 2383,
+  "spearman_correlations": {
+    "final_resolution_hours": {
+      "final_resolution_hours": 1.0,
+      "final_closure_hours": 0.9022575336692028,
+      "final_reassignment_count": 0.527812876361427,
+      "final_reopen_count": 0.10530377640516844
+    },
+    "final_closure_hours": {
+      "final_resolution_hours": 0.9022575336692028,
+      "final_closure_hours": 1.0,
+      "final_reassignment_count": 0.4892930317619387,
+      "final_reopen_count": 0.09701958106645418
+    },
+    "final_reassignment_count": {
+      "final_resolution_hours": 0.527812876361427,
+      "final_closure_hours": 0.4892930317619387,
+      "final_reassignment_count": 1.0,
+      "final_reopen_count": 0.08694189999234322
+    },
+    "final_reopen_count": {
+      "final_resolution_hours": 0.10530377640516844,
+      "final_closure_hours": 0.09701958106645418,
+      "final_reassignment_count": 0.08694189999234322,
+      "final_reopen_count": 1.0
+    }
+  },
+  "ticket_class_counts_by_split": {
+    "test": {
+      "Active Directory": 49,
+      "Computer-Services": 41,
+      "EOL": 58,
+      "Fileservice": 138,
+      "O365": 92,
+      "Software": 58,
+      "Support general": 221
+    },
+    "train": {
+      "Active Directory": 84,
+      "Computer-Services": 65,
+      "EOL": 45,
+      "Fileservice": 546,
+      "O365": 127,
+      "Software": 164,
+      "Support general": 541
+    }
+  },
+  "tests": {
+    "priority_and_recorded_flag": {
+      "n": 24912,
+      "chi_square": 799.4584022548197,
+      "df": 3,
+      "p": 5.671447447185576e-173,
+      "cramers_v": 0.1791404405968744,
+      "minimum_expected_count": 67.68926621708414
+    },
+    "reassignments_and_duration": {
+      "n": 23362,
+      "spearman_rho": 0.527812876361427,
+      "p": null,
+      "p_upper_bound": 1e-300,
+      "p_underflow": true
+    },
+    "priority_and_duration": {
+      "n": 23356,
+      "kruskal_h": 112.06625417602434,
+      "df": 3,
+      "p": 3.94116250763103e-24,
+      "epsilon_squared": 0.004670531610826667,
+      "group_sizes": {
+        "1 - Critical": 185,
+        "2 - High": 311,
+        "3 - Moderate": 22220,
+        "4 - Low": 640
+      }
+    }
+  }
+}

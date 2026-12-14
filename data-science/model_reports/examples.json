@@ -1,0 +1,37 @@
+{
+  "ticket": {
+    "request": "Outlook will not open",
+    "response": {
+      "model_version": "phase5-ca8cf0c9c307",
+      "predicted_category": "O365"
+    }
+  },
+  "sla": {
+    "request": {
+      "initial_opening_hour": 9,
+      "initial_day_of_week": 0,
+      "initial_month": 3,
+      "initial_priority": "3 - Moderate",
+      "initial_urgency": "2 - Medium",
+      "initial_impact": "2 - Medium"
+    },
+    "response": {
+      "model_version": "phase5-ca8cf0c9c307",
+      "predicted_recorded_sla_indicator": true
+    }
+  },
+  "duration": {
+    "request": {
+      "initial_opening_hour": 9,
+      "initial_day_of_week": 0,
+      "initial_month": 3,
+      "initial_priority": "3 - Moderate",
+      "initial_urgency": "2 - Medium",
+      "initial_impact": "2 - Medium"
+    },
+    "response": {
+      "model_version": "phase5-ca8cf0c9c307",
+      "predicted_resolution_hours": 13.616122072806094
+    }
+  }
+}

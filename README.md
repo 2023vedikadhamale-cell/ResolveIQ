@@ -2,7 +2,36 @@
 
 ResolveIQ is a planned enterprise IT operations, business intelligence and predictive analytics platform. It will use support tickets and incident histories to help service teams understand where work slows down, which tickets may need attention and what evidence supports a decision.
 
-**Project status.** Phase 1 requirements are documented. Phase 2 data engineering is complete. The local pipeline produces validated event, incident and labelled ticket tables plus separate synthetic demo data. The data guide contains reproducible commands, source credits and measured findings. [Data guide](data/README.md)
+**Project status.** Phases 1 through 5 are complete through training and evaluation of three local machine learning pipelines. The work includes 24 executed SQL analyses, a dashboard JSON export, an executable EDA notebook and ten charts. [Data guide](data/README.md) | [Business insights](business-intelligence/insights.md)
+
+## Reproduce the analytics module
+
+Run these commands from the repository root in PowerShell using the existing virtual environment. A fresh checkout first needs the Phase 2 CSVs. The [data guide](data/README.md) gives the download, profile and processing commands. SQLite comes with Python. The builder validates all ten CSVs against their table schemas and row counts, checks foreign keys and replaces the previous snapshot only after a successful build.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r data-science/requirements.txt
+.\.venv\Scripts\python.exe database/build_database.py
+.\.venv\Scripts\python.exe database/kpis.py
+.\.venv\Scripts\python.exe data-science/eda.py
+.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute data-science/incident_eda.ipynb --output incident_eda.executed.ipynb --output-dir data/reports
+.\.venv\Scripts\python.exe -m pytest -q data-engineering/tests database/tests
+```
+
+The local snapshot lives at `database/resolveiq.db`. Query outputs and dashboard metrics are saved in `business-intelligence/sql_results.json` and `dashboard.json` under the same directory. The analysis writes `eda_results.json` and PNGs in `business-intelligence/dashboards/`. The notebook calls the same analysis code. [Metric definitions](docs/data_dictionary.md) | [SQL questions](database/analytics.sql)
+
+## Reproduce the machine learning module
+
+From the repository root, generate the Phase 2 processed CSVs first. The training runner uses those CSVs directly. These commands train all twelve candidates, compare validation scores, write three fitted pipelines and evaluate the saved winners. The final command runs the tests for all completed modules.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r data-science/requirements.txt
+$env:PYTHONPATH = 'data-science'
+.\.venv\Scripts\python.exe -m resolveiq_ml.train
+.\.venv\Scripts\python.exe data-science/example_predictions.py
+.\.venv\Scripts\python.exe -m pytest -q data-engineering/tests database/tests data-science/tests
+```
+
+Load the inference functions from `resolveiq_ml.inference` with `data-science` on the Python path. The single-record functions accept ticket text or an intake feature dictionary. `predict_batch(task, records)` accepts a list for `ticket`, `sla`, or `duration`. Omit unavailable incident fields or send JSON null. Use actual opening values as documented in the examples. Each result includes the model version. Saved models live in `data-science/models/` and are ignored by Git. [Model cards](data-science/model_cards.md) | [Metrics](data-science/model_reports/metrics.json) | [Requests and responses](data-science/model_reports/examples.json)
 
 ## Objectives and planned features
 

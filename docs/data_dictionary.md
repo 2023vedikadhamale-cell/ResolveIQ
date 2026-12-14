@@ -57,3 +57,17 @@ All seven files in data/synthetic have source = synthetic_demo. IDs prefixed DEM
 | tickets.csv | ticket_id, employee_id (requester), engineer_id (owner), policy_id and state |
 | costs.csv | ticket_id, work_hours, hourly_rate, labor_cost (hours times rate) and currency |
 | feedback.csv | ticket_id and rating (1–5, at most one response per closed demo ticket) |
+
+## SQLite analytics snapshot
+
+The three historical and seven demo tables retain the Phase 2 CSV field names. SQLite STRICT tables store booleans as integers (0/1), timestamps as ISO text and missing values as SQL NULL. Every source is constrained per table. The event primary key is source_row, with number referencing incidents. Support tickets use their original text ID. Demo people, policies and tickets use their own IDs, and cost and feedback each permit one row per demo ticket. [Table definitions](../database/schema.sql)
+
+| View or dashboard field | Grain and definition |
+| --- | --- |
+| incident_analysis | One row per incident. opening_category and opening_group come from the first verified snapshot. Unknown includes missing values and unavailable snapshots. opening_priority is the initial priority with the same unknown bucket. |
+| historical_kpis, resolution_median | Full historical cohort. Mean and median use nonmissing final resolution hours. For an even sample the median averages the two middle durations. measured_resolutions exposes coverage. |
+| recorded_true_rate | Share of known final recorded SLA indicators equal to 1. The JSON value is a fraction. Historical breach and compliance targets remain unavailable. |
+| ever_reopened_rate, average_reassignments | Share with final reopen count above zero, and mean final reassignment count. Each denominator counts incidents with the respective counter. The reopen window is the entire observed history. The seven-day KPI in the planning dictionary requires additional event logic. |
+| daily_volume, monthly_volume | Incident counts by opening date in source-local time. Daily series includes zero-count dates between first and last recorded opening. Rolling averages require seven full calendar dates. Edge months may be partial. |
+| category_volume, priority_volume, support_group_workload | Intake counts, including Unknown, by opening category, priority and receiving group. A group count measures incoming volume. |
+| dashboard.demo | Fictional cost by currency and requester feedback on closed demo tickets. Favorable share counts ratings 4–5 among respondents. Track response coverage separately. |

@@ -1,0 +1,920 @@
+{
+  "version": "phase5-ca8cf0c9c307",
+  "seed": 42,
+  "packages": {
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.13.17",
+  "input_sha256": {
+    "incidents_clean.csv": "2064e3bccd9e8ab0bd579c2e7ff0736746255ed6f705f568e1692651ffc68ef5",
+    "incident_events_clean.csv": "b0bc7845958f190a153af1aa5503f50d90d6f2830b0da76ed99f0b41096eb334",
+    "support_tickets_clean.csv": "e2717c2fc1ddce8ec271de72705b499453298f56fd7183581e228725a604607a"
+  },
+  "cutoffs": [
+    "2016-04-18 00:00:00",
+    "2016-05-09 00:00:00"
+  ],
+  "ticket": {
+    "winner": "Linear SVM",
+    "selection": "highest mean grouped four-fold macro F1",
+    "validation": {
+      "Dummy": {
+        "fold_macro_f1": [
+          0.06708074534161491,
+          0.06964285714285715,
+          0.0694980694980695,
+          0.0636139292569235
+        ],
+        "mean_macro_f1": 0.06745890030986626
+      },
+      "Multinomial NB": {
+        "fold_macro_f1": [
+          0.381095210514616,
+          0.3550615648558274,
+          0.5403033114072076,
+          0.4158708331817576
+        ],
+        "mean_macro_f1": 0.42308272998985214
+      },
+      "Logistic regression": {
+        "fold_macro_f1": [
+          0.6358084265055332,
+          0.6408796690341093,
+          0.7519520712216158,
+          0.7031030539289489
+        ],
+        "mean_macro_f1": 0.6829358051725518
+      },
+      "Linear SVM": {
+        "fold_macro_f1": [
+          0.6788102552821982,
+          0.6377622988107625,
+          0.7864575570518365,
+          0.7582985359453128
+        ],
+        "mean_macro_f1": 0.7153321617725276
+      }
+    },
+    "test": {
+      "published": {
+        "n": 657,
+        "accuracy": 0.8417047184170472,
+        "macro_precision": 0.8200971049859687,
+        "macro_recall": 0.8019113626258009,
+        "macro_f1": 0.8099878533346396,
+        "weighted_f1": 0.8398395172061923,
+        "macro_f1_supported_classes": 0.8099878533346396,
+        "classes": {
+          "Active Directory": {
+            "precision": 0.5813953488372093,
+            "recall": 0.5102040816326531,
+            "f1-score": 0.5434782608695652,
+            "support": 49.0
+          },
+          "Computer-Services": {
+            "precision": 0.8947368421052632,
+            "recall": 0.8292682926829268,
+            "f1-score": 0.8607594936708861,
+            "support": 41.0
+          },
+          "EOL": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 58.0
+          },
+          "Fileservice": {
+            "precision": 0.9411764705882353,
+            "recall": 0.927536231884058,
+            "f1-score": 0.9343065693430657,
+            "support": 138.0
+          },
+          "O365": {
+            "precision": 0.7676767676767676,
+            "recall": 0.8260869565217391,
+            "f1-score": 0.7958115183246073,
+            "support": 92.0
+          },
+          "Software": {
+            "precision": 0.7115384615384616,
+            "recall": 0.6379310344827587,
+            "f1-score": 0.6727272727272727,
+            "support": 58.0
+          },
+          "Support general": {
+            "precision": 0.8441558441558441,
+            "recall": 0.8823529411764706,
+            "f1-score": 0.8628318584070797,
+            "support": 221.0
+          }
+        },
+        "labels": [
+          "Active Directory",
+          "Computer-Services",
+          "EOL",
+          "Fileservice",
+          "O365",
+          "Software",
+          "Support general"
+        ],
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            4,
+            2,
+            3,
+            15
+          ],
+          [
+            1,
+            34,
+            0,
+            0,
+            1,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            58,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            128,
+            4,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            0,
+            2,
+            76,
+            3,
+            6
+          ],
+          [
+            4,
+            1,
+            0,
+            0,
+            7,
+            37,
+            9
+          ],
+          [
+            8,
+            1,
+            0,
+            2,
+            9,
+            6,
+            195
+          ]
+        ]
+      },
+      "controlled": {
+        "n": 530,
+        "accuracy": 0.809433962264151,
+        "macro_precision": 0.6668710873224237,
+        "macro_recall": 0.6475003845970945,
+        "macro_f1": 0.6558696052781418,
+        "weighted_f1": 0.8068193036313944,
+        "macro_f1_supported_classes": 0.7651812061578321,
+        "classes": {
+          "Active Directory": {
+            "precision": 0.5555555555555556,
+            "recall": 0.46511627906976744,
+            "f1-score": 0.5063291139240507,
+            "support": 43.0
+          },
+          "Computer-Services": {
+            "precision": 0.8947368421052632,
+            "recall": 0.8292682926829268,
+            "f1-score": 0.8607594936708861,
+            "support": 41.0
+          },
+          "EOL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Fileservice": {
+            "precision": 0.9304347826086956,
+            "recall": 0.9145299145299145,
+            "f1-score": 0.9224137931034483,
+            "support": 117.0
+          },
+          "O365": {
+            "precision": 0.7553191489361702,
+            "recall": 0.8160919540229885,
+            "f1-score": 0.7845303867403315,
+            "support": 87.0
+          },
+          "Software": {
+            "precision": 0.7115384615384616,
+            "recall": 0.6379310344827587,
+            "f1-score": 0.6727272727272727,
+            "support": 58.0
+          },
+          "Support general": {
+            "precision": 0.8205128205128205,
+            "recall": 0.8695652173913043,
+            "f1-score": 0.8443271767810027,
+            "support": 184.0
+          }
+        },
+        "labels": [
+          "Active Directory",
+          "Computer-Services",
+          "EOL",
+          "Fileservice",
+          "O365",
+          "Software",
+          "Support general"
+        ],
+        "confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            4,
+            2,
+            3,
+            14
+          ],
+          [
+            1,
+            34,
+            0,
+            0,
+            1,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            107,
+            4,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            0,
+            2,
+            71,
+            3,
+            6
+          ],
+          [
+            4,
+            1,
+            0,
+            0,
+            7,
+            37,
+            9
+          ],
+          [
+            6,
+            1,
+            0,
+            2,
+            9,
+            6,
+            160
+          ]
+        ]
+      }
+    },
+    "baseline_test": {
+      "published": {
+        "n": 657,
+        "accuracy": 0.2100456621004566,
+        "macro_precision": 0.030006523157208087,
+        "macro_recall": 0.14285714285714285,
+        "macro_f1": 0.04959568733153639,
+        "weighted_f1": 0.07292151288015852,
+        "macro_f1_supported_classes": 0.04959568733153639,
+        "classes": {
+          "Active Directory": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 49.0
+          },
+          "Computer-Services": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 41.0
+          },
+          "EOL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "Fileservice": {
+            "precision": 0.2100456621004566,
+            "recall": 1.0,
+            "f1-score": 0.3471698113207547,
+            "support": 138.0
+          },
+          "O365": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 92.0
+          },
+          "Software": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "Support general": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 221.0
+          }
+        },
+        "labels": [
+          "Active Directory",
+          "Computer-Services",
+          "EOL",
+          "Fileservice",
+          "O365",
+          "Software",
+          "Support general"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            49,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            41,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            58,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            138,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            92,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            58,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            221,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "controlled": {
+        "n": 530,
+        "accuracy": 0.22075471698113208,
+        "macro_precision": 0.03153638814016173,
+        "macro_recall": 0.14285714285714285,
+        "macro_f1": 0.05166703466548907,
+        "weighted_f1": 0.07984019130384065,
+        "macro_f1_supported_classes": 0.06027820710973725,
+        "classes": {
+          "Active Directory": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 43.0
+          },
+          "Computer-Services": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 41.0
+          },
+          "EOL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Fileservice": {
+            "precision": 0.22075471698113208,
+            "recall": 1.0,
+            "f1-score": 0.3616692426584235,
+            "support": 117.0
+          },
+          "O365": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 87.0
+          },
+          "Software": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "Support general": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 184.0
+          }
+        },
+        "labels": [
+          "Active Directory",
+          "Computer-Services",
+          "EOL",
+          "Fileservice",
+          "O365",
+          "Software",
+          "Support general"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            43,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            41,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            117,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            87,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            58,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            184,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "train_n": 1572,
+    "distinct_training_groups": 951,
+    "limitations": "Normalization misses paraphrases. Confidence is withheld without calibration evidence."
+  },
+  "same_minute_severity_records": 11813,
+  "sla": {
+    "winner": "Random forest",
+    "selection": "average_precision",
+    "splits": {
+      "train": {
+        "n": 11042,
+        "purged": 2727,
+        "first_open": "2016-02-29 01:16:00",
+        "last_open": "2016-04-14 10:58:00",
+        "last_label": "2016-04-17 23:07:00",
+        "class_counts": {
+          "True": 6090,
+          "False": 4952
+        }
+      },
+      "validation": {
+        "n": 3577,
+        "purged": 1934,
+        "first_open": "2016-04-18 00:14:00",
+        "last_open": "2016-05-06 14:19:00",
+        "last_label": "2016-05-08 22:07:00",
+        "class_counts": {
+          "True": 3149,
+          "False": 428
+        }
+      },
+      "test": {
+        "n": 5638,
+        "purged": 0,
+        "first_open": "2016-05-09 00:01:00",
+        "last_open": "2017-02-16 14:17:00",
+        "last_label": "2017-02-18 15:00:00",
+        "class_counts": {
+          "True": 4335,
+          "False": 1303
+        }
+      }
+    },
+    "validation": {
+      "Dummy": {
+        "accuracy": 0.8803466592116299,
+        "precision": 0.8803466592116299,
+        "recall": 1.0,
+        "f1": 0.936366339577758,
+        "roc_auc": 0.5,
+        "average_precision": 0.8803466592116299,
+        "confusion_matrix": [
+          [
+            0,
+            428
+          ],
+          [
+            0,
+            3149
+          ]
+        ],
+        "brier": 0.21345647234217976,
+        "calibration_mean_score": [
+          0.5515305198333088
+        ],
+        "calibration_observed_fraction": [
+          0.8803466592116299
+        ]
+      },
+      "Logistic regression": {
+        "accuracy": 0.8884540117416829,
+        "precision": 0.8877608573040046,
+        "recall": 0.9996824388694824,
+        "f1": 0.940403286034354,
+        "roc_auc": 0.5698270924162246,
+        "average_precision": 0.9120770195444322,
+        "confusion_matrix": [
+          [
+            30,
+            398
+          ],
+          [
+            1,
+            3148
+          ]
+        ],
+        "brier": 0.11160279878189651,
+        "calibration_mean_score": [
+          0.6943161215428968,
+          0.8611423280854029,
+          0.9067153008799137,
+          0.9321921093327685,
+          0.9549617716061694
+        ],
+        "calibration_observed_fraction": [
+          0.9293628808864266,
+          0.7746478873239436,
+          0.853021978021978,
+          0.9071729957805907,
+          0.9376770538243626
+        ]
+      },
+      "Random forest": {
+        "accuracy": 0.8842605535364831,
+        "precision": 0.8840213423195732,
+        "recall": 0.9996824388694824,
+        "f1": 0.938301043219076,
+        "roc_auc": 0.6172739157661682,
+        "average_precision": 0.9221471646830274,
+        "confusion_matrix": [
+          [
+            15,
+            413
+          ],
+          [
+            1,
+            3148
+          ]
+        ],
+        "brier": 0.11513291873696238,
+        "calibration_mean_score": [
+          0.63716928045813,
+          0.7778177023906594,
+          0.8204740187242788,
+          0.880542603074526,
+          0.9088971041035949
+        ],
+        "calibration_observed_fraction": [
+          0.9162162162162162,
+          0.7215909090909091,
+          0.8648648648648649,
+          0.9403606102635229,
+          0.9548660084626234
+        ]
+      },
+      "XGBoost": {
+        "accuracy": 0.8881744478613364,
+        "precision": 0.887510572314632,
+        "recall": 0.9996824388694824,
+        "f1": 0.94026284348865,
+        "roc_auc": 0.5970772504548247,
+        "average_precision": 0.9168892327577631,
+        "confusion_matrix": [
+          [
+            29,
+            399
+          ],
+          [
+            1,
+            3148
+          ]
+        ],
+        "brier": 0.10385198146104813,
+        "calibration_mean_score": [
+          0.747254069879347,
+          0.8687841621895658,
+          0.8904590966280349,
+          0.9399908736816742,
+          0.9569690655799782
+        ],
+        "calibration_observed_fraction": [
+          0.9238095238095239,
+          0.7604306864064603,
+          0.8353293413173652,
+          0.9371069182389937,
+          0.9465408805031447
+        ]
+      }
+    },
+    "test": {
+      "accuracy": 0.775097552323519,
+      "precision": 0.7737903945723977,
+      "recall": 0.9997693194925029,
+      "f1": 0.8723832528180354,
+      "roc_auc": 0.6832600838628982,
+      "average_precision": 0.8657285855033593,
+      "confusion_matrix": [
+        [
+          36,
+          1267
+        ],
+        [
+          1,
+          4334
+        ]
+      ],
+      "brier": 0.1862835180952709,
+      "calibration_mean_score": [
+        0.5490328693193501,
+        0.5867286173739538,
+        0.6431001060720912,
+        0.6667569163706255,
+        0.6963954170223444
+      ],
+      "calibration_observed_fraction": [
+        0.5984455958549223,
+        0.6451327433628319,
+        0.8600896860986547,
+        0.8584310189359784,
+        0.8898756660746003
+      ]
+    },
+    "baseline_test": {
+      "accuracy": 0.7688896771904931,
+      "precision": 0.7688896771904931,
+      "recall": 1.0,
+      "f1": 0.8693472375413617,
+      "roc_auc": 0.5,
+      "average_precision": 0.7688896771904931,
+      "confusion_matrix": [
+        [
+          0,
+          1303
+        ],
+        [
+          0,
+          4335
+        ]
+      ],
+      "brier": 0.2249433447873938,
+      "calibration_mean_score": [
+        0.5515305198332873
+      ],
+      "calibration_observed_fraction": [
+        0.7688896771904931
+      ]
+    },
+    "features": [
+      "initial_priority",
+      "initial_urgency",
+      "initial_impact",
+      "initial_opening_hour",
+      "initial_day_of_week",
+      "initial_month"
+    ],
+    "eligible_before_purge": 24918,
+    "permutation_importance": {
+      "initial_priority": 0.022806749385649548,
+      "initial_urgency": 0.00572348343051865,
+      "initial_impact": 0.005087663027675227,
+      "initial_opening_hour": 0.00396625560810957,
+      "initial_day_of_week": 0.002589324744644039,
+      "initial_month": -0.013796738723772628
+    },
+    "positive_class": "final recorded flag True",
+    "limitations": "No historical policy deadline. Class output only."
+  },
+  "duration": {
+    "winner": "Ridge",
+    "selection": "mae",
+    "splits": {
+      "train": {
+        "n": 10095,
+        "purged": 2636,
+        "first_open": "2016-02-29 01:16:00",
+        "last_open": "2016-04-14 10:58:00",
+        "last_label": "2016-04-17 23:07:00"
+      },
+      "validation": {
+        "n": 3346,
+        "purged": 1846,
+        "first_open": "2016-04-18 00:14:00",
+        "last_open": "2016-05-06 14:19:00",
+        "last_label": "2016-05-08 22:07:00"
+      },
+      "test": {
+        "n": 5439,
+        "purged": 0,
+        "first_open": "2016-05-09 00:01:00",
+        "last_open": "2017-02-16 14:17:00",
+        "last_label": "2017-02-18 15:00:00"
+      }
+    },
+    "validation": {
+      "Dummy median": {
+        "mae": 39.26576509264794,
+        "rmse": 58.8834081699086,
+        "r2": -0.0017047490850097269,
+        "median_absolute_error": 29.23333333333333
+      },
+      "Ridge": {
+        "mae": 28.531999022925433,
+        "rmse": 62.32252827270415,
+        "r2": -0.12213208770881923,
+        "median_absolute_error": 7.282472708728681
+      },
+      "Random forest": {
+        "mae": 30.061994088655574,
+        "rmse": 62.42140828278705,
+        "r2": -0.12569562905251264,
+        "median_absolute_error": 9.03940903326244
+      },
+      "XGBoost": {
+        "mae": 29.834835052490234,
+        "rmse": 62.14199447631836,
+        "r2": -0.11564040184020996,
+        "median_absolute_error": 9.662763659159342
+      }
+    },
+    "test": {
+      "mae": 134.5854112319091,
+      "rmse": 462.2729631673544,
+      "r2": -0.05970617181552762,
+      "median_absolute_error": 15.985212275184928
+    },
+    "baseline_test": {
+      "mae": 140.43925353925357,
+      "rmse": 461.6265425103459,
+      "r2": -0.056744557931972084,
+      "median_absolute_error": 29.316666666666666
+    },
+    "features": [
+      "initial_priority",
+      "initial_urgency",
+      "initial_impact",
+      "initial_opening_hour",
+      "initial_day_of_week",
+      "initial_month"
+    ],
+    "eligible_before_purge": 23362,
+    "permutation_importance": {
+      "initial_priority": 0.19290116835537957,
+      "initial_urgency": 0.8822596397955202,
+      "initial_impact": 0.5849791191477557,
+      "initial_opening_hour": 0.16649472569412538,
+      "initial_day_of_week": 0.15748750366639683,
+      "initial_month": -0.5120811439713542
+    },
+    "train_p95_hours": 393.5166666666662,
+    "train_skew": 2.0770538378079073,
+    "test_errors": {
+      "long": {
+        "n": 447,
+        "mae": 1153.0746214870994,
+        "mean_signed_error": -1153.0746214870994
+      },
+      "other": {
+        "n": 4992,
+        "mae": 43.38655766939506,
+        "mean_signed_error": -23.59101662871919
+      }
+    },
+    "limitations": "Maturity filtering favors faster completed cases; extreme durations are underrepresented."
+  }
+}
