@@ -4,8 +4,10 @@
 !.env.example
 
 # Local datasets
-/data/*
-!/data/.gitkeep
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+!/data/README.md
 
 # JavaScript dependencies and build output
 node_modules/
@@ -18,9 +20,12 @@ build/
 
 # Python environments, caches and experiment output
 .venv/
+venv/
+env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+pytest-cache-files-*/
 .ipynb_checkpoints/
 mlruns/
 

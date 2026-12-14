@@ -2,7 +2,7 @@
 
 ResolveIQ is a planned enterprise IT operations, business intelligence and predictive analytics platform. It will use support tickets and incident histories to help service teams understand where work slows down, which tickets may need attention and what evidence supports a decision.
 
-**Project status.** Phase 1 has begun with repository setup. You can explore the folders and planning documents immediately. Application setup and run commands will be added as each service is built.
+**Project status.** Phase 1 requirements are documented. Phase 2 data engineering is complete. The local pipeline produces validated event, incident and labelled ticket tables plus separate synthetic demo data. The data guide contains reproducible commands, source credits and measured findings. [Data guide](data/README.md)
 
 ## Objectives and planned features
 
