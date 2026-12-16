@@ -2,7 +2,32 @@
 
 ResolveIQ is a planned enterprise IT operations, business intelligence and predictive analytics platform. It will use support tickets and incident histories to help service teams understand where work slows down, which tickets may need attention and what evidence supports a decision.
 
-**Project status.** Phases 1 through 5 and the local FastAPI backend are implemented. The API serves historical analytics, live synthetic tickets and the three trained pipelines. The work includes 24 executed SQL analyses, a dashboard JSON export, an executable EDA notebook and ten charts. [Data guide](data/README.md) | [Business insights](business-intelligence/insights.md)
+**Project status.** The local MVP includes the React frontend, FastAPI backend, historical analytics and three trained models. The API serves historical analytics, live synthetic tickets and the three trained pipelines. The work includes 24 executed SQL analyses, a dashboard JSON export, an executable EDA notebook and ten charts. [Data guide](data/README.md) | [Business insights](business-intelligence/insights.md)
+
+## Run the React frontend
+
+Start FastAPI using the command below in its own terminal. With Node.js 24 and npm installed, run these PowerShell commands from the repository root in another terminal.
+
+```powershell
+Set-Location frontend
+npm.cmd ci
+npm.cmd run dev
+```
+
+Open [ResolveIQ](http://127.0.0.1:5173). Vite uses port 5173. The default API origin is http://127.0.0.1:8000. To change it, set VITE_API_BASE_URL to the backend origin in frontend/.env.local before starting Vite. Vite variables are browser-visible. The backend must allow the frontend origin through CORS.
+
+React Router connects eight pages. Dashboard and Business analytics share Recharts views. Live tickets manages synthetic ticket activity. Incident explorer pages through read-only history. Prediction lab runs the three saved pipelines. Model performance compares validation and test results. AI assistant is a placeholder. System status checks the running service. The shared Fetch client in frontend/src/api.js surfaces network and validation errors. Shared components in ui.jsx handle loading, request cancellation, tables and dialogs. Tailwind and style.css supply responsive styling.
+
+Ticket search and status filtering cover the current page. Incident filters run on the server. The reassignment table uses the existing business-intelligence/sql_results.json snapshot at build time. Rebuild the frontend after refreshing that file. Historical SLA flags have unverified contractual meaning. Demo tickets use fictional employee IDs. No login is required for this local portfolio app.
+
+From frontend/, run the following with both servers running. The Chrome smoke test requires local Chrome, the Windows project virtual environment and a free port 18173 for a temporary API instance. Ticket writes use an isolated test database.
+
+```powershell
+npm.cmd run build
+npm.cmd run lint
+npm.cmd test
+npm.cmd run smoke
+```
 
 ## Run the FastAPI backend
 
