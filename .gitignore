@@ -38,3 +38,4 @@ Thumbs.db
 # Generated SQLite analytics snapshot
 /database/resolveiq.db*
 /data-science/models/*.joblib
+/backend/runtime/

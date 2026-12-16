@@ -2,7 +2,32 @@
 
 ResolveIQ is a planned enterprise IT operations, business intelligence and predictive analytics platform. It will use support tickets and incident histories to help service teams understand where work slows down, which tickets may need attention and what evidence supports a decision.
 
-**Project status.** Phases 1 through 5 are complete through training and evaluation of three local machine learning pipelines. The work includes 24 executed SQL analyses, a dashboard JSON export, an executable EDA notebook and ten charts. [Data guide](data/README.md) | [Business insights](business-intelligence/insights.md)
+**Project status.** Phases 1 through 5 and the local FastAPI backend are implemented. The API serves historical analytics, live synthetic tickets and the three trained pipelines. The work includes 24 executed SQL analyses, a dashboard JSON export, an executable EDA notebook and ten charts. [Data guide](data/README.md) | [Business insights](business-intelligence/insights.md)
+
+## Run the FastAPI backend
+
+From the repository root in Windows PowerShell, use the existing virtual environment. The historical SQLite database, validated reports, synthetic directory CSVs and Phase 5 Joblib artifacts must be present for full functionality. The backend loads the existing models on startup and checks their versions against the metrics report.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+```
+
+Use a second PowerShell window to inspect the service, try inference, or run the full test suite:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8000/health
+Invoke-RestMethod http://127.0.0.1:8000/api/v1/dashboard
+Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/api/v1/predict/category -ContentType application/json -Body '{"text":"Outlook will not open"}'
+# Use the project drive for temporary database rebuilds in this PowerShell session.
+$env:TMP = (Resolve-Path 'backend/runtime').Path
+$env:TEMP = $env:TMP
+.\.venv\Scripts\python.exe -m pytest -q data-engineering/tests database/tests data-science/tests backend/tests -o tmp_path_retention_policy=none
+```
+
+FastAPI route modules handle HTTP operations. Pydantic validates ticket and model inputs. The database layer opens the historical snapshot read-only and commits live ticket changes and activity together in a separate SQLite file. The model service calls the cached Phase 5 inference package. Tests use temporary databases for writes. [Frontend API contract](backend/API.md) | [Swagger UI](http://127.0.0.1:8000/docs)
+
+Environment overrides are `RESOLVEIQ_HISTORY_DB` (default `database/resolveiq.db`), `RESOLVEIQ_DEMO_DB` (default `backend/runtime/demo.db`) and comma-separated `RESOLVEIQ_CORS_ORIGINS` (defaults to localhost and 127.0.0.1 on port 5173). A new live database starts with the synthetic employee and engineer directory and an empty ticket queue. Historical rebuilds leave that file intact. This loopback portfolio service has no authentication. Historical distributions use generated snapshots, recorded SLA flags have unverified contractual meaning, and resolution estimates have large errors on long cases.
 
 ## Reproduce the analytics module
 
