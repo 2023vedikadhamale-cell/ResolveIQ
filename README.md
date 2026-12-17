@@ -1,154 +1,133 @@
 # ResolveIQ
 
-ResolveIQ is a planned enterprise IT operations, business intelligence and predictive analytics platform. It will use support tickets and incident histories to help service teams understand where work slows down, which tickets may need attention and what evidence supports a decision.
+A local IT service desk that combines ticket management, incident analytics, machine learning and cited troubleshooting guidance. **24,918 historical incidents · 29 API operations · 8 React pages**
 
-**Project status.** The local MVP includes the React frontend, FastAPI backend, historical analytics and three trained models. The API serves historical analytics, live synthetic tickets and the three trained pipelines. The work includes 24 executed SQL analyses, a dashboard JSON export, an executable EDA notebook and ten charts. [Data guide](data/README.md) | [Business insights](business-intelligence/insights.md)
+[Architecture](docs/architecture.md) · [Measured results](docs/project_summary.md) · [API contract](backend/API.md) · [90-second demo](docs/demo_script.md)
 
-## Run the React frontend
+![Executive dashboard with historical incident volume and SLA flag distribution](docs/screenshots/dashboard.png)
 
-Start FastAPI using the command below in its own terminal. With Node.js 24 and npm installed, run these PowerShell commands from the repository root in another terminal.
+## What problem does it solve?
+
+A single incident can generate dozens of updates. Counting each update as a new request inflates demand, while an average can hide how long most people wait. ResolveIQ preserves the event timeline, calculates metrics once per incident and gives operators a separate synthetic queue to demonstrate assignment, resolution and reopening.
+
+- **Explore demand.** Search read-only incident histories, compare opening groups and inspect statistical results.
+- **Manage work.** Assign synthetic tickets to the least-loaded engineer, record resolution notes and archive tickets with their history intact.
+- **Evaluate predictions.** Compare three fitted models with baselines and inspect the effect of duplicate text on evaluation.
+- **Find guidance.** Search 24 original demonstration articles and expand the source behind each response.
+
+| Live tickets · isolated synthetic examples | Prediction lab · illustrative inputs |
+| --- | --- |
+| [![Live tickets](docs/screenshots/tickets.png)](docs/screenshots/tickets.png) | [![Prediction lab](docs/screenshots/lab.png)](docs/screenshots/lab.png) |
+| **Historical incident explorer** | **Knowledge assistant** |
+| [![Incident explorer](docs/screenshots/incidents.png)](docs/screenshots/incidents.png) | [![Assistant](docs/screenshots/assistant.png)](docs/screenshots/assistant.png) |
+
+More screens · [Analytics](docs/screenshots/analytics.png) · [Model performance](docs/screenshots/models.png) · [System status](docs/screenshots/system.png) · [Swagger](docs/screenshots/swagger.png)
+
+## How it works
+
+React Router connects eight pages built with Vite, Tailwind CSS and Recharts. FastAPI validates requests with Pydantic and reads a SQLite snapshot plus generated analytics reports. A separate writable SQLite file stores live demo tickets. The backend loads saved scikit-learn pipelines through Joblib. [Six architecture diagrams](docs/architecture.md)
+
+| Repository path | Responsibility |
+| --- | --- |
+| `data-engineering/`, `data/` | Verify downloads, profile input, normalize types, order updates, derive incident summaries and flag overlapping texts |
+| `database/` | Build the read-only snapshot, run 24 SQL analyses and export dashboard KPIs |
+| `business-intelligence/` | Historical aggregates, SciPy test results, charts and business insights |
+| `data-science/` | Pandas and NumPy analysis, notebook, scikit-learn and XGBoost comparisons, inference and evaluation |
+| `backend/`, `frontend/` | HTTP services, retrieval, React interface and integration tests |
+| `docs/` | Requirements, diagrams, portfolio evidence and interview material |
+
+### Data and findings
+
+The UCI log has 141,712 events. Of 24,918 incidents, 23,362 have measured resolution times. Median resolution was **22.10 hours**, mean **178.17 hours** and the 95th percentile **710.52 hours**. Group 70 received 51.32% of openings. Reassignments and duration had Spearman ρ = 0.528. Missing durations cluster among cases with zero reassignments, limiting causal interpretation. The 63.42% recorded True rate has unverified contractual meaning. [Business analysis](business-intelligence/insights.md)
+
+| Task | Selected model | Held-out result and caveat |
+| --- | --- | --- |
+| Ticket category | Character TF-IDF + Linear SVM | 84.2% accuracy on 657 published tests and 80.9% on 530 overlap-controlled tests. The latter contains no EOL examples. |
+| Recorded SLA flag | Random forest | ROC-AUC 0.683. Only 36 of 1,303 False cases identified. |
+| Resolution hours | Ridge on log-transformed duration | MAE 134.59 h vs median baseline 140.44 h. Negative R² (−0.060) and large long-case errors limit scheduling use. |
+
+Twelve candidates were evaluated using grouped text folds or chronological validation with label-availability cutoffs. [Model cards](data-science/model_cards.md) · [Metrics](data-science/model_reports/metrics.json)
+
+The assistant searches 48 symptom and guidance chunks using MiniLM ONNX embeddings and NumPy cosine similarity, with TF-IDF fallback. The verified mode returns cited excerpts. Generation is optional. The tests mock OpenAI responses and provider failure. Live generation with Ollama or OpenAI remains unverified. All 24 labelled queries ranked the expected document first. Five unrelated examples returned no matches. This small in-house evaluation covers retrieval only. [Query results](backend/knowledge/evaluation.json)
+
+### Sources and attribution
+
+- Claudio Amaral, Marcelo Fantinato and Sarajane Peres, *Incident management process enriched event log* (2018). [UCI release](https://doi.org/10.24432/C57S4H)
+- Leonardo Santiago Benitez Pereira, *Classification of IT Support Tickets*, version 2 (2022). [Zenodo release](https://zenodo.org/records/7648117)
+
+Both datasets use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include cleaning, aggregation, normalized overlap checks, evaluation splits and derived reports. Retain attribution with the manifests, reports and screenshots. The two releases have independent identifiers. Demo employees, costs, feedback and live ticket examples are fictional. [Data guide](data/README.md)
+
+## Run locally on Windows
+
+Tested with Python 3.13, Node.js 24 and Windows PowerShell. From the repository root, an existing installation can run `.\start.ps1`. For a fresh clone, prepare dependencies first.
 
 ```powershell
-Set-Location frontend
-npm.cmd ci
-npm.cmd run dev
+py -3.13 -m venv .venv
+New-Item -ItemType Directory -Force backend/runtime | Out-Null
+$env:TEMP = (Resolve-Path backend/runtime).Path
+$env:TMP = $env:TEMP
+.\.venv\Scripts\python.exe -m pip install --no-cache-dir -r backend/requirements.txt
+npm.cmd --prefix frontend ci
 ```
 
-Open [ResolveIQ](http://127.0.0.1:5173). Vite uses port 5173. The default API origin is http://127.0.0.1:8000. To change it, set VITE_API_BASE_URL to the backend origin in frontend/.env.local before starting Vite. Vite variables are browser-visible. The backend must allow the frontend origin through CORS.
-
-React Router connects eight pages. Dashboard and Business analytics share Recharts views. Live tickets manages synthetic ticket activity. Incident explorer pages through read-only history. Prediction lab runs the three saved pipelines. Model performance compares validation and test results. AI assistant is a placeholder. System status checks the running service. The shared Fetch client in frontend/src/api.js surfaces network and validation errors. Shared components in ui.jsx handle loading, request cancellation, tables and dialogs. Tailwind and style.css supply responsive styling.
-
-Ticket search and status filtering cover the current page. Incident filters run on the server. The reassignment table uses the existing business-intelligence/sql_results.json snapshot at build time. Rebuild the frontend after refreshing that file. Historical SLA flags have unverified contractual meaning. Demo tickets use fictional employee IDs. No login is required for this local portfolio app.
-
-From frontend/, run the following with both servers running. The Chrome smoke test requires local Chrome, the Windows project virtual environment and a free port 18173 for a temporary API instance. Ticket writes use an isolated test database.
+Raw datasets, SQLite files, model binaries and encoder weights stay local. **Fresh checkout only** — use the following commands to reproduce missing artifacts. The training command produces new fitted artifacts and matching reports. Skip it on an existing installation with a matching release.
 
 ```powershell
-npm.cmd run build
-npm.cmd run lint
-npm.cmd test
-npm.cmd run smoke
+$python = '.\.venv\Scripts\python.exe'
+& $python data-engineering/download_datasets.py
+& $python data-engineering/profile_data.py
+& $python data-engineering/process_data.py
+& $python database/build_database.py
+& $python database/kpis.py
+& $python data-science/eda.py
+$env:PYTHONPATH = (Resolve-Path data-science).Path
+& $python -m resolveiq_ml.train
+& $python data-science/example_predictions.py
+& $python -m backend.app.download_encoder
+& $python -m backend.evaluate_assistant
 ```
 
-## Run the FastAPI backend
-
-From the repository root in Windows PowerShell, use the existing virtual environment. The historical SQLite database, validated reports, synthetic directory CSVs and Phase 5 Joblib artifacts must be present for full functionality. The backend loads the existing models on startup and checks their versions against the metrics report.
+Start both services in separate windows. The launcher checks required files, imports, dependencies and occupied ports. The first startup creates the live demo database from synthetic directory CSVs.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
+.\start.ps1 -CheckOnly
+.\start.ps1
+```
+
+Open [ResolveIQ](http://127.0.0.1:5173), [Swagger](http://127.0.0.1:8000/docs) or [health](http://127.0.0.1:8000/health). Press Ctrl+C in each server window to stop. Rerun `.\start.ps1` to restart. For manual startup, run each line in its own terminal from the root.
+
+```powershell
 .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+npm.cmd --prefix frontend run dev
 ```
 
-Use a second PowerShell window to inspect the service, try inference, or run the full test suite:
+### Configuration and REST API
+
+The default frontend origin is `http://127.0.0.1:5173`. Change `VITE_API_BASE_URL` in `frontend/.env.local` for a different API origin. Browser configuration is public. Backend overrides include `RESOLVEIQ_HISTORY_DB`, `RESOLVEIQ_DEMO_DB` and comma-separated `RESOLVEIQ_CORS_ORIGINS`. Keep database paths distinct.
 
 ```powershell
-Invoke-RestMethod http://127.0.0.1:8000/health
 Invoke-RestMethod http://127.0.0.1:8000/api/v1/dashboard
-Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/api/v1/predict/category -ContentType application/json -Body '{"text":"Outlook will not open"}'
-# Use the project drive for temporary database rebuilds in this PowerShell session.
-$env:TMP = (Resolve-Path 'backend/runtime').Path
-$env:TEMP = $env:TMP
+Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/api/v1/assistant/chat -ContentType application/json -Body '{"question":"Outlook will not open"}'
+```
+
+For optional local generation, set `RESOLVEIQ_LLM_PROVIDER` to `ollama` and `RESOLVEIQ_LLM_MODEL` to an installed local model before starting the API. OpenAI requires `RESOLVEIQ_LLM_PROVIDER=openai`, a compatible model, a private backend `OPENAI_API_KEY` and explicit `RESOLVEIQ_ALLOW_PAID=1` authorization to transmit the question and top article and incur charges. Default to retrieval-only for the demo. [Endpoints, inputs and responses](backend/API.md)
+
+## Verification
+
+Run from the repository root with both services running, Chrome installed and port 18173 free. Temporary files use the project drive to avoid exhausting the Windows system drive. Browser ticket writes use a temporary API database.
+
+```powershell
+$env:TEMP = (Resolve-Path backend/runtime).Path
+$env:TMP = $env:TEMP
 .\.venv\Scripts\python.exe -m pytest -q data-engineering/tests database/tests data-science/tests backend/tests -o tmp_path_retention_policy=none
+npm.cmd --prefix frontend test
+npm.cmd --prefix frontend run lint
+npm.cmd --prefix frontend run build
+npm.cmd --prefix frontend run smoke
 ```
 
-FastAPI route modules handle HTTP operations. Pydantic validates ticket and model inputs. The database layer opens the historical snapshot read-only and commits live ticket changes and activity together in a separate SQLite file. The model service calls the cached Phase 5 inference package. Tests use temporary databases for writes. [Frontend API contract](backend/API.md) | [Swagger UI](http://127.0.0.1:8000/docs)
+Final check passed 62 Python tests, four frontend unit tests and one Chrome smoke scenario. ESLint and Vite passed with a bundle-size warning from Vite. [Audit and limitations](docs/project_summary.md)
 
-Environment overrides are `RESOLVEIQ_HISTORY_DB` (default `database/resolveiq.db`), `RESOLVEIQ_DEMO_DB` (default `backend/runtime/demo.db`) and comma-separated `RESOLVEIQ_CORS_ORIGINS` (defaults to localhost and 127.0.0.1 on port 5173). A new live database starts with the synthetic employee and engineer directory and an empty ticket queue. Historical rebuilds leave that file intact. This loopback portfolio service has no authentication. Historical distributions use generated snapshots, recorded SLA flags have unverified contractual meaning, and resolution estimates have large errors on long cases.
+## Scope and roadmap
 
-## Reproduce the analytics module
-
-Run these commands from the repository root in PowerShell using the existing virtual environment. A fresh checkout first needs the Phase 2 CSVs. The [data guide](data/README.md) gives the download, profile and processing commands. SQLite comes with Python. The builder validates all ten CSVs against their table schemas and row counts, checks foreign keys and replaces the previous snapshot only after a successful build.
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r data-science/requirements.txt
-.\.venv\Scripts\python.exe database/build_database.py
-.\.venv\Scripts\python.exe database/kpis.py
-.\.venv\Scripts\python.exe data-science/eda.py
-.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute data-science/incident_eda.ipynb --output incident_eda.executed.ipynb --output-dir data/reports
-.\.venv\Scripts\python.exe -m pytest -q data-engineering/tests database/tests
-```
-
-The local snapshot lives at `database/resolveiq.db`. Query outputs and dashboard metrics are saved in `business-intelligence/sql_results.json` and `dashboard.json` under the same directory. The analysis writes `eda_results.json` and PNGs in `business-intelligence/dashboards/`. The notebook calls the same analysis code. [Metric definitions](docs/data_dictionary.md) | [SQL questions](database/analytics.sql)
-
-## Reproduce the machine learning module
-
-From the repository root, generate the Phase 2 processed CSVs first. The training runner uses those CSVs directly. These commands train all twelve candidates, compare validation scores, write three fitted pipelines and evaluate the saved winners. The final command runs the tests for all completed modules.
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r data-science/requirements.txt
-$env:PYTHONPATH = 'data-science'
-.\.venv\Scripts\python.exe -m resolveiq_ml.train
-.\.venv\Scripts\python.exe data-science/example_predictions.py
-.\.venv\Scripts\python.exe -m pytest -q data-engineering/tests database/tests data-science/tests
-```
-
-Load the inference functions from `resolveiq_ml.inference` with `data-science` on the Python path. The single-record functions accept ticket text or an intake feature dictionary. `predict_batch(task, records)` accepts a list for `ticket`, `sla`, or `duration`. Omit unavailable incident fields or send JSON null. Use actual opening values as documented in the examples. Each result includes the model version. Saved models live in `data-science/models/` and are ignored by Git. [Model cards](data-science/model_cards.md) | [Metrics](data-science/model_reports/metrics.json) | [Requests and responses](data-science/model_reports/examples.json)
-
-## Objectives and planned features
-
-| Question | Planned capability |
-| --- | --- |
-| Where do incidents spend the most time? | Use SQL and process mining to trace incident stages and identify bottlenecks. |
-| How is the support workload changing? | Build dashboards for ticket volume, backlog and resolution time. Document each metric so analysts and service managers interpret it consistently. |
-| Can incoming tickets be triaged more effectively? | Train and evaluate ticket classifiers using information available at intake. Keep records from the same incident together when splitting training and evaluation data to avoid misleading scores. |
-| Where can an operator find relevant guidance? | Retrieve relevant knowledge passages and use them to ground a generated answer. This approach is called retrieval-augmented generation (RAG). |
-| How can managers investigate a trend? | Build a Business Copilot that calls analysis tools and requests human approval before important actions. |
-
-## Repository guide
-
-| Location | What belongs here |
-| --- | --- |
-| `frontend/` | The web interface where users will explore tickets, charts and dashboards. |
-| `backend/` | The Java service that will check access, apply business rules and answer requests from the interface. |
-| `ai-service/` | The Python service that will make trained models and knowledge retrieval available to the application. |
-| `data/` | Local datasets for development. Keep real source records separate from clearly labelled synthetic examples. Dataset contents are ignored by Git by default. |
-| `data-science/` | Analyses and experiments used to understand the data, train models and evaluate predictions. |
-| `data-engineering/` | Repeatable steps for importing source records, checking their quality and preparing them for analysis. |
-| `database/` | Table definitions, changes to database structure and SQL queries. |
-| `business-intelligence/` | Reporting work such as Power BI dashboards, Excel analyses and definitions of business metrics. |
-| `docs/` | Project requirements, design decisions and guides for developers and users. |
-| `infrastructure/` | Future configuration for packaging the services and deploying them. |
-| `.github/workflows/` | GitHub Actions looks in this folder for instructions that automate tasks such as running tests. |
-| `README.md` | This introduction, folder guide and development roadmap. |
-| `AGENTS.md` | The project's development rules, technology choices and phase boundaries. |
-| `ResolveIQ_Master_Blueprint.docx` | The existing project blueprint. |
-| `.gitignore` | Rules telling Git which local files to leave out, including private settings and generated files. |
-| `.env.example` | A shareable template listing planned configuration names. Private values belong in a local environment or an ignored `.env` file. |
-| `.gitkeep` | An empty placeholder in each scaffold folder. Git tracks files, so the placeholder makes the folder appear in a fresh checkout. |
-| `.git/` | Git's internal history and settings for this local checkout. Git manages this directory. |
-
-## Planned technology stack
-
-| Area | Technologies |
-| --- | --- |
-| Web interface | React, JavaScript, Tailwind CSS, Recharts |
-| Application and model APIs | Java, Spring Boot, Spring Security, REST APIs, Python, FastAPI |
-| Storage | PostgreSQL for structured records and Qdrant for similarity searches over text representations |
-| Data exploration and statistics | pandas, NumPy, Matplotlib, Seaborn, SciPy, statsmodels |
-| Prediction and model interpretation | scikit-learn, XGBoost, SHAP, PyTorch, Hugging Face Transformers |
-| Knowledge retrieval and AI tools | Sentence Transformers, LLM APIs, LangChain, LangGraph, tool calling |
-| Business analysis and reporting | SQL, Excel, Power Query, Power BI, DAX, PM4Py |
-| Testing | pytest, JUnit, Mockito, Postman |
-| Experiment tracking and delivery | MLflow, Docker, GitHub Actions, AWS EC2, S3, IAM and CloudWatch |
-
-## Planned data sources
-
-- Incident lifecycle analysis will use the [UCI Incident Management Process Enriched Event Log](https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log).
-- Ticket classification will use [Classification of IT Support Tickets on Zenodo](https://zenodo.org/records/7648117).
-- Demonstrations that need invented records will use separately labelled synthetic data.
-
-## Development roadmap
-
-1. Set up the project and define business requirements. The initial scaffold is the first deliverable.
-2. Collect and preprocess the datasets.
-3. Design PostgreSQL tables and develop SQL analyses.
-4. Explore the data, run statistical analyses and build Power BI reports.
-5. Train and evaluate machine learning models.
-6. Build the Spring Boot backend.
-7. Build the React frontend.
-8. Connect models through FastAPI.
-9. Build the RAG knowledge assistant.
-10. Extend the project with advanced data science.
-11. Build the Business Copilot with tool calling and human approval.
-12. Test the integrated system and establish machine learning operations (MLOps).
-13. Set up AWS deployment and automated build, test and delivery workflows (CI/CD).
-14. Prepare portfolio materials and interview explanations.
+This local portfolio MVP has no authentication or role enforcement. Live search covers the current page. Historical dashboards require report regeneration when inputs change. Future work includes access controls, broader retrieval evaluation, calibration and better treatment of unresolved cases. Earlier requirements describe proposed components such as Spring Boot, PostgreSQL, Power BI and AWS. The running stack is documented above.

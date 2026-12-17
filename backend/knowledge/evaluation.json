@@ -1,0 +1,222 @@
+{
+  "retrieval_mode": "MiniLM",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "documents": 24,
+  "chunks": 48,
+  "k": 3,
+  "hit_rate": 1.0,
+  "precision_at_k": 0.3333333333333333,
+  "mrr": 1.0,
+  "unrelated_matches": {
+    "How do I bake banana bread?": [],
+    "Who won the football match?": [],
+    "What is the capital of Peru?": [],
+    "How should I water my orchids?": [],
+    "Write a poem about the sea": []
+  },
+  "queries": [
+    {
+      "question": "Outlook will not open",
+      "expected": "KB-001",
+      "ids": [
+        "KB-001",
+        "KB-002"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "My emails are stuck in Outbox",
+      "expected": "KB-002",
+      "ids": [
+        "KB-002"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Word says unlicensed product",
+      "expected": "KB-003",
+      "ids": [
+        "KB-003"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Nobody hears me in Teams",
+      "expected": "KB-004",
+      "ids": [
+        "KB-004"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "How do I reset a forgotten password?",
+      "expected": "KB-005",
+      "ids": [
+        "KB-005",
+        "KB-006",
+        "KB-007"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Account locked after too many tries",
+      "expected": "KB-006",
+      "ids": [
+        "KB-006",
+        "KB-005"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "MFA notifications have stopped arriving",
+      "expected": "KB-007",
+      "ids": [
+        "KB-007"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Domain controller unavailable at login",
+      "expected": "KB-008",
+      "ids": [
+        "KB-008",
+        "KB-007",
+        "KB-006"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "New AD group membership is missing",
+      "expected": "KB-009",
+      "ids": [
+        "KB-009",
+        "KB-008"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "I cannot access my shared folder",
+      "expected": "KB-010",
+      "ids": [
+        "KB-010",
+        "KB-011"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "My mapped drive is gone",
+      "expected": "KB-011",
+      "ids": [
+        "KB-011"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "OneDrive files have red crosses",
+      "expected": "KB-012",
+      "ids": [
+        "KB-012"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "My Wi-Fi keeps disconnecting",
+      "expected": "KB-013",
+      "ids": [
+        "KB-013"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "No web access over Ethernet",
+      "expected": "KB-014",
+      "ids": [
+        "KB-014"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "I am unable to connect to the VPN",
+      "expected": "KB-015",
+      "ids": [
+        "KB-015",
+        "KB-011"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "My print jobs stay queued",
+      "expected": "KB-016",
+      "ids": [
+        "KB-016",
+        "KB-017"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Printer has a paper jam",
+      "expected": "KB-017",
+      "ids": [
+        "KB-017",
+        "KB-016"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Installing software requires administrator privileges",
+      "expected": "KB-018",
+      "ids": [
+        "KB-018"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "How can I troubleshoot a slow computer?",
+      "expected": "KB-019",
+      "ids": [
+        "KB-019"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Windows update keeps failing",
+      "expected": "KB-020",
+      "ids": [
+        "KB-020"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Second screen has no signal",
+      "expected": "KB-021",
+      "ids": [
+        "KB-021"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "My laptop battery won't charge",
+      "expected": "KB-022",
+      "ids": [
+        "KB-022"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Is this suspicious email phishing?",
+      "expected": "KB-023",
+      "ids": [
+        "KB-023"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "How do I escalate an unresolved ticket?",
+      "expected": "KB-024",
+      "ids": [
+        "KB-024"
+      ],
+      "rank": 1
+    }
+  ]
+}

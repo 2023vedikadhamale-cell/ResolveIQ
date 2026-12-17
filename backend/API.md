@@ -81,3 +81,15 @@ For the structured example in /models/examples, the recorded flag response was t
 ## Error handling
 
 Missing records return 404. Invalid or unsupported inputs return 422. Invalid ticket state transitions return 409. A database or required model/report outage returns 503. Errors include detail (a string or a list of field validation errors). The local demo has no authentication or role-based authorization. Keep the server bound to loopback and use fictional text in live tickets.
+
+## IT support assistant
+
+| Route | Contract |
+| --- | --- |
+| GET /api/v1/assistant/status | Returns documents, chunks, retrieval_mode, embedding_model, configured generation_mode and limitations. Provider selection does not verify provider uptime. |
+| GET /api/v1/assistant/sources | Returns the local demonstration articles in items, including symptoms, ordered steps, category and escalation guidance. |
+| POST /api/v1/assistant/chat | Accepts a trimmed question of 1–600 characters and optional integer top_k from 1 to 5 (default 3). Each request stands alone. |
+
+Example body: `{"question":"Outlook will not open.","top_k":3}`. The response echoes question and returns answer, escalation, sufficient, citations, related, retrieval_mode, actual generation_mode and limitations. The top document grounds the response. Other relevant matches appear separately under related. Each source includes its id, title, source label, category, matched section, similarity score and full guidance. The Outlook example cites KB-001.
+
+Unknown questions return HTTP 200 with sufficient=false and no citations. The service skips generation in that case. Validation errors return 422. Missing or invalid articles return 503. When a configured provider fails, the response identifies retrieval-only mode and the fallback reason. The backend receives no provider key from the browser.

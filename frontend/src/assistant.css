@@ -1,0 +1,21 @@
+.assistant h2,.assistant a,.assistant form{display:flex;align-items:center;gap:10px}
+.assistant svg,.assistant a{color:var(--blue);flex-shrink:0}
+.assistant a{margin:10px 0;font-weight:500}
+.assistant .primary svg{color:white}
+.assistant form{border-top:1px solid var(--line);padding:18px 0 10px}
+.assistant input{flex:1;padding:13px;min-width:0}
+.assistant .primary{padding:13px 16px}
+.conversation{height:clamp(365px,55vh,670px);overflow:auto;border-top:1px solid var(--line);padding:15px 4px;overflow-wrap:anywhere}
+.suggestions{max-width:560px;margin:15px auto;text-align:center}
+.suggestions h3{font-size:22px;letter-spacing:-.6px;margin:0 0 5px}
+.suggestions p{margin-bottom:18px}
+.suggestions button{width:100%;justify-content:flex-start;margin:9px 0;text-align:left;padding:12px;gap:14px}
+.suggestions button svg:last-child{margin-left:auto}
+.question,.guidance{padding:14px 18px;max-width:min(90%,740px);width:fit-content;margin-bottom:14px;border-radius:14px}
+.question{margin-left:auto;background:var(--blue);color:white}
+.guidance{background:#f4f7fc}
+.guidance .answer-text{white-space:pre-line;color:#16294a;font-size:14px;margin-top:8px}
+.guidance ol{padding-left:20px;list-style:decimal}
+.guidance h3{margin:12px 0 2px}
+.guidance summary{font-size:13px}
+@media(max-width:600px){.assistant .primary{padding:12px}.guidance{max-width:100%}.conversation{height:49vh}}

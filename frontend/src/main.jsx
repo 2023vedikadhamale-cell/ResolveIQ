@@ -27,23 +27,14 @@ import {
 import { Dashboard, Analytics } from "./Dashboard";
 import { Tickets, Incidents } from "./Records";
 import { Lab, Performance, System } from "./Models";
-import { Card, useData } from "./ui";
+import { useData } from "./ui";
 import "@fontsource/inter/latin-400.css";
 import "@fontsource/inter/latin-500.css";
 import "@fontsource/inter/latin-600.css";
 import "@fontsource/inter/latin-700.css";
 import "./style.css";
 
-function Assistant() {
-  return (
-    <Card title="Knowledge assistant">
-      <p>
-        Planned for Prompt 9. The knowledge assistant has not yet been
-        integrated.
-      </p>
-    </Card>
-  );
-}
+import Assistant from "./Assistant";
 const pages = [
   ["/", "Dashboard", LayoutDashboard, Dashboard, "Workspace"],
   ["/tickets", "Live tickets", Ticket, Tickets],

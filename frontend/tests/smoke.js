@@ -69,6 +69,12 @@ try {
   await wait("Recorded SLA flag · Random forest");
   await go("/assistant");
   await wait("Knowledge assistant");
+  await button("Outlook will not open.");
+  await page.getByText(/KB-001 .*Outlook will not open/).first().waitFor();
+  await page.getByLabel("Support question").fill("How do I bake banana bread?");
+  await button("Send");
+  await page.getByText(/enough relevant guidance/).waitFor();
+  await button("Clear chat");
   await go("/system");
   await wait("Backend connected · healthy");
   await go("/tickets");

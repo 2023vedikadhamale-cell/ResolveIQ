@@ -9,7 +9,7 @@ from fastapi.responses import JSONResponse, RedirectResponse
 
 from .config import Settings
 from .database import database, initialize
-from .routes import analytics, incidents, models, tickets
+from .routes import analytics, assistant, incidents, models, tickets
 from .services import TASKS, insights, model_status, report
 
 logger = logging.getLogger("uvicorn.error")
@@ -88,7 +88,7 @@ def create_app(settings=None):
         return {**readiness(settings),"api_version":app.version,"sqlite_version":sqlite3.sqlite_version,
                 "authentication":"none; local demonstration"}
 
-    for router in (analytics.router,incidents.router,tickets.router,models.router):
+    for router in (assistant.router,analytics.router,incidents.router,tickets.router,models.router):
         app.include_router(router)
     return app
 

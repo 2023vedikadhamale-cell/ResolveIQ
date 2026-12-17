@@ -1,0 +1,290 @@
+[
+  {
+    "id": "KB-001",
+    "title": "Outlook will not open",
+    "category": "Microsoft 365",
+    "symptoms": "Outlook crashes on launch or stays on the loading screen.",
+    "steps": [
+      "Save other work and restart the computer. Try Outlook once more.",
+      "Check whether mail opens in the browser using your usual trusted Microsoft 365 bookmark."
+    ],
+    "escalation": "If desktop launch still fails, send IT the error text and whether web mail works.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-002",
+    "title": "Outlook mail stuck in the outbox",
+    "category": "Microsoft 365",
+    "symptoms": "Email is not sending or receiving and folders are not syncing.",
+    "steps": [
+      "Check connectivity and whether Outlook shows Work Offline. Switch online if appropriate.",
+      "Inspect the oldest unsent attachment size. Save a draft before making changes."
+    ],
+    "escalation": "Report repeated send failures with the time and error code. Avoid including message contents.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-003",
+    "title": "Office activation issues",
+    "category": "Microsoft 365",
+    "symptoms": "Word or Excel says unlicensed product or asks to activate Office.",
+    "steps": [
+      "Check the signed-in work account in the Office account screen.",
+      "Verify whether the same account can use the web app from a trusted bookmark."
+    ],
+    "escalation": "Ask the license administrator to verify entitlement if activation remains blocked.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-004",
+    "title": "Teams microphone or camera unavailable",
+    "category": "Microsoft 365",
+    "symptoms": "Meeting participants cannot hear me or see my video.",
+    "steps": [
+      "Check the meeting mute control and select the intended microphone and camera.",
+      "Close competing call apps and use the Teams test call if available."
+    ],
+    "escalation": "Report the device model and whether other approved apps can use it.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-005",
+    "title": "Forgotten work password",
+    "category": "Accounts",
+    "symptoms": "Forgot password or need a password reset.",
+    "steps": [
+      "Use the password recovery link on your usual verified work sign-in page.",
+      "Complete identity verification privately. Never share recovery codes with anyone."
+    ],
+    "escalation": "If recovery options are outdated, contact the help desk through a known channel.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-006",
+    "title": "Locked work account",
+    "category": "Accounts",
+    "symptoms": "Too many wrong passwords or sign-in attempts caused an account lockout.",
+    "steps": [
+      "Stop repeated sign-in attempts. Check Caps Lock and keyboard language.",
+      "Identify devices or mail apps still prompting for an old password."
+    ],
+    "escalation": "Ask the identity team to verify the lockout. Report unfamiliar attempts immediately.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-007",
+    "title": "Missing authentication prompt",
+    "category": "Accounts",
+    "symptoms": "MFA code never arrives or the authenticator app stopped working.",
+    "steps": [
+      "Check phone connectivity, automatic clock settings and notification permissions.",
+      "Use a previously enrolled backup method on the official sign-in page if available."
+    ],
+    "escalation": "Contact identity support if the phone was replaced. Deny unexpected prompts.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-008",
+    "title": "Active Directory domain sign-in",
+    "category": "Active Directory",
+    "symptoms": "Windows says domain controller unavailable or cannot contact domain.",
+    "steps": [
+      "Confirm the computer is on the expected work network.",
+      "Check the displayed domain and account spelling. Record the exact sign-in message."
+    ],
+    "escalation": "Ask IT to check domain connectivity and device trust. Leave domain membership unchanged.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-009",
+    "title": "Active Directory group membership",
+    "category": "Active Directory",
+    "symptoms": "New role or group membership has not taken effect.",
+    "steps": [
+      "Verify the requested group name and whether the change was approved.",
+      "Save work and sign out and back in once to refresh the session."
+    ],
+    "escalation": "Ask directory support to confirm membership and record the approval reference.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-010",
+    "title": "Shared folder access denied",
+    "category": "File sharing",
+    "symptoms": "Cannot access my shared folder or open a file share due to permissions.",
+    "steps": [
+      "Verify the folder path and work account. Check whether the required work network is connected.",
+      "Try opening the parent folder to narrow down the affected location. Leave access controls unchanged."
+    ],
+    "escalation": "Send the folder owner the path and requested access level for review.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-011",
+    "title": "Mapped network drive missing",
+    "category": "File sharing",
+    "symptoms": "A network drive disappeared from File Explorer or shows disconnected.",
+    "steps": [
+      "Confirm the expected office network or approved VPN is connected.",
+      "Reopen File Explorer and try the known share path without removing the mapping."
+    ],
+    "escalation": "Tell IT the missing drive letter and whether the direct path works.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-012",
+    "title": "OneDrive sync conflict",
+    "category": "File sharing",
+    "symptoms": "Cloud files have red crosses or duplicate versions and cannot sync.",
+    "steps": [
+      "Check the OneDrive status icon for paused sync and storage warnings.",
+      "Preserve both copies of any conflicting file before resuming sync."
+    ],
+    "escalation": "Ask storage support to review persistent conflicts before deleting any copy.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-013",
+    "title": "Wi-Fi keeps disconnecting",
+    "category": "Connectivity",
+    "symptoms": "Wireless internet drops repeatedly or WiFi signal is unstable.",
+    "steps": [
+      "Move closer to a trusted access point and check whether other devices also drop.",
+      "Turn Wi-Fi off and back on, then reconnect to the known network."
+    ],
+    "escalation": "Report the location, time and affected devices if disconnections continue.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-014",
+    "title": "No internet on wired network",
+    "category": "Connectivity",
+    "symptoms": "Ethernet cable connected but websites will not load.",
+    "steps": [
+      "Check the cable seating and dock connection without disturbing shared equipment.",
+      "Try a known public website and a work site to establish scope."
+    ],
+    "escalation": "Report the port location and whether nearby computers are offline.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-015",
+    "title": "VPN connection fails",
+    "category": "Remote access",
+    "symptoms": "Unable to connect to the VPN or remote access times out.",
+    "steps": [
+      "Confirm ordinary internet access works before starting the approved VPN client.",
+      "Check the selected work profile and retry once. Approve only a sign-in you initiated."
+    ],
+    "escalation": "Send the exact VPN error and time to remote access support. Keep security controls enabled.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-016",
+    "title": "Printer queue stalled",
+    "category": "Printing",
+    "symptoms": "Printer is offline or print jobs are stuck in the queue.",
+    "steps": [
+      "Check the selected printer, display and paper supply.",
+      "Cancel only your own stalled job and try a single test page."
+    ],
+    "escalation": "Report the printer asset label and error if the queue remains blocked.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-017",
+    "title": "Printer paper jam",
+    "category": "Printing",
+    "symptoms": "Paper is stuck or the printer reports a jam.",
+    "steps": [
+      "Stop sending jobs and follow the printer display instructions for accessible trays.",
+      "Avoid hot areas and never force paper or open internal components."
+    ],
+    "escalation": "Contact the equipment team if paper tears or the jam returns.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-018",
+    "title": "Software installation blocked",
+    "category": "Software",
+    "symptoms": "Cannot install an application because administrator approval is required.",
+    "steps": [
+      "Check the approved software catalog for the application and version.",
+      "Record the installation error. Avoid third-party installers or bypassing permission prompts."
+    ],
+    "escalation": "Request installation from IT with the business purpose and application name.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-019",
+    "title": "Slow computer performance",
+    "category": "Performance",
+    "symptoms": "Laptop runs slowly, freezes or takes too long to respond.",
+    "steps": [
+      "Save work and close unused apps and browser tabs.",
+      "Check free disk space and Task Manager for heavy resource use. Restart when safe."
+    ],
+    "escalation": "Share the timing and affected applications with desktop support if slowness persists.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-020",
+    "title": "Operating system update failed",
+    "category": "Updates",
+    "symptoms": "Windows Update fails to install or keeps retrying.",
+    "steps": [
+      "Connect power and check available storage and network access.",
+      "Save work and use the normal restart option if prompted. Avoid interrupting an active update."
+    ],
+    "escalation": "Report the update identifier and error code if the failure repeats.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-021",
+    "title": "External monitor blank",
+    "category": "Hardware",
+    "symptoms": "Second display shows no signal or is not detected.",
+    "steps": [
+      "Check monitor power, input selection and the external video cable.",
+      "Use display settings to detect the monitor and verify the intended display mode."
+    ],
+    "escalation": "Report the dock and monitor models and any visible cable damage.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-022",
+    "title": "Laptop battery not charging",
+    "category": "Hardware",
+    "symptoms": "Charger plugged in but battery level keeps falling.",
+    "steps": [
+      "Check the approved adapter and outlet. Stop using equipment that is damaged, swollen or unusually hot.",
+      "Check the charging indicator without opening the device."
+    ],
+    "escalation": "Contact hardware support immediately for damage or heat, or if charging still fails.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-023",
+    "title": "Suspicious email or phishing",
+    "category": "Security",
+    "symptoms": "Unexpected email asks for credentials or contains a suspicious link.",
+    "steps": [
+      "Do not follow links, open attachments or reply. Use the approved phishing report control if available.",
+      "Verify the sender through an independent trusted channel."
+    ],
+    "escalation": "If you entered credentials or opened an attachment, contact security immediately through a known channel.",
+    "source": "ResolveIQ demonstration guidance"
+  },
+  {
+    "id": "KB-024",
+    "title": "Escalate an unresolved support ticket",
+    "category": "Service desk",
+    "symptoms": "Existing ticket is unresolved or an outage affects multiple users.",
+    "steps": [
+      "Add a concise impact summary, start time and attempted fixes to the existing ticket.",
+      "Include the affected service and a redacted error message. Avoid passwords or private data."
+    ],
+    "escalation": "Contact the service desk with the ticket reference and business impact for priority review.",
+    "source": "ResolveIQ demonstration guidance"
+  }
+]
